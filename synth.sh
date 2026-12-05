@@ -7,5 +7,8 @@ i=0
 while IFS= read -r line; do
   [ -z "$line" ] && continue
   i=$((i+1)); n=$(printf "%02d" $i)
-  tts --voice tr-TR-EmelNeural --pitch=-7Hz --rate=-10% --text "$line" --write-media out/l$n.mp3
+  voice=tr-TR-EmelNeural; pitch=-7Hz; rate=-10%
+  # isteğe bağlı karakter sesi: "@ahmet:-4Hz:-8%|metin" (önek yoksa Sıcak Masalcı ayarları)
+  if [ "${line:0:1}" = "@" ]; then spec="${line%%|*}"; line="${line#*|}"; IFS=: read -r v pitch rate <<< "${spec#@}"; voice=tr-TR-${v^}Neural; fi
+  tts --voice $voice --pitch=$pitch --rate=$rate --text "$line" --write-media out/l$n.mp3
 done < script.txt

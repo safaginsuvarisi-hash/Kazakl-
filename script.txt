@@ -1,16 +1,38 @@
 Patronların sözlüğünde zamanın iki birimi vardır: Beş dakika… ve "hemen".
 
+@emel:+40Hz:+8%|Baba, akşam gösterim var! Ben güneşim! Saat altı buçukta, en önde otur, tamam mı?
+
+@ahmet:-4Hz:-8%|Söz kızım. En önde olacağım.
+
 Hayri verdiği sözü hep tutar.
 O gün de tutmak için bütün gün koştu.
 
 Saat beşi kırk geçiyordu.
 Hayri ceketini çoktan giymişti.
 
+@ahmet:-12Hz:+0%|Evladım, giderken beş dakikalık bir işimiz var.
+
+@ahmet:-4Hz:-8%|Abi, kızımın gösterisi var. Altı buçukta…
+
+@ahmet:-12Hz:+0%|Yetişirsin evladım! Beş dakika dedim, beş dakika!
+
 Birinci beş dakika.
 
 İkinci beş dakika.
 
+@ahmet:+2Hz:+5%|Hayri Bey, bir dosya daha gönderiyorum. Akşama lazım, siz olmasanız ne yaparız!
+
 Üçüncü beş dakika.
+
+@ahmet:-12Hz:+0%|Aa, bir de şuna bakıver evladım. Senin elin değince bitiyor.
+
+@ahmet:+8Hz:+8%|Abi, sen git, ben hallederim!
+
+@ahmet:-12Hz:+0%|Cengiz, sen git evladım. Bu iş Hayri'nin işi. Ben Hayri'ye güveniyorum.
+
+@emel:+0Hz:+0%|Hayri, perde açıldı… Neredesin?
+
+@ahmet:-4Hz:-8%|Geliyorum, geliyorum. Beş dakika.
 
 Hayri o cümleyi söylerken durdu.
 Beş dakika…
@@ -19,7 +41,15 @@ Kendisi de söylemeye başlamıştı.
 Patronun beş dakikası hep böyle uzar.
 Çünkü o beş dakikayı ödeyen hep başkasıdır.
 
+@ahmet:-4Hz:-8%|Abi, bitti. Ben çıkıyorum.
+
+@ahmet:-12Hz:+0%|Helal olsun evladım! Gördün mü, beş dakikada bitti!
+
 Saat sekizi kırk geçiyordu.
+
+@ahmet:-15Hz:-14%|Gösteri bitti beyim. Herkes gitti.
+
+@ahmet:-4Hz:-8%|Biliyorum… Biraz oturabilir miyim?
 
 Ön sıra boştu.
 Hayri o sırada oturmak için bütün gün koşmuştu.
@@ -29,6 +59,18 @@ Hayri ona baktı.
 Güneş de ona baktı.
 
 Eve geldiğinde, salonun ışığı hâlâ yanıyordu.
+
+@emel:+40Hz:+8%|Baba! Gösteri bitti ama… ben senin için bir daha oynayacağım!
+
+@emel:+0Hz:+0%|Seni bekledi. Uyumadı.
+
+@emel:+40Hz:+8%|Ben güneşim! Herkesi ısıtırım! Bir tek babam üşümesin diye… en çok ona parlarım!
+
+@ahmet:-4Hz:-8%|Bravo kızım… Bravo!
+
+@emel:+0Hz:+0%|Videoya da çektim. İstersen bir daha izleriz.
+
+@ahmet:-4Hz:-8%|Bin kere izleriz.
 
 Patronun beş dakikası, Hayri'nin dört saatiydi.
 

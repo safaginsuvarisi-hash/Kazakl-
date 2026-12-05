@@ -26,7 +26,7 @@ def trim(x):
 lines, para_end = [], []
 for block in open(SCRIPT, encoding='utf-8').read().strip().split('\n\n'):
     ls = [l.strip() for l in block.split('\n') if l.strip()]
-    for k, l in enumerate(ls): lines.append(l); para_end.append(k == len(ls) - 1)
+    for k, l in enumerate(ls): lines.append(l.split('|', 1)[1] if l.startswith('@') and '|' in l else l); para_end.append(k == len(ls) - 1)
 
 files = sorted(glob.glob(os.path.join(OUT, 'l*.mp3')), key=lambda p: int(os.path.basename(p)[1:-4]))
 assert len(files) == len(lines), f'{len(files)} ses dosyası, {len(lines)} cümle — eşleşmiyor'
