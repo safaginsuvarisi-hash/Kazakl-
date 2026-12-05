@@ -1,80 +1,214 @@
-Patronların sözlüğünde zamanın iki birimi vardır: Beş dakika… ve "hemen".
+@ahmet:-6Hz:-10%|Köydeki ilk ders günümde, bir öğrencimi okula çağırmak için bir avluya girdim.
+@ahmet:-6Hz:-10%|Kimseyi göremedim.
+@ahmet:-6Hz:-10%|Sadece arkamdan gelen tuhaf bir takırtı duydum.
 
-@emel:+40Hz:+8%|Baba, akşam gösterim var! Ben güneşim! Saat altı buçukta, en önde otur, tamam mı?
+@ahmet:-6Hz:-10%|Adı Kocabey'di.
+@ahmet:-6Hz:-10%|Köyün en huysuz koçu.
+@ahmet:-6Hz:-10%|Ve beni, İzmir'den gelmiş üniversite mezunu öğretmeni, tam ortasından bir çamur birikintisine gönderdi.
 
-@ahmet:-4Hz:-8%|Söz kızım. En önde olacağım.
+@ahmet:-6Hz:-10%|Herkes gülüyordu.
+@ahmet:-6Hz:-10%|Bir kişi hariç.
 
-Hayri verdiği sözü hep tutar.
-O gün de tutmak için bütün gün koştu.
+@ahmet:-6Hz:-10%|O gün köyün en büyük rezaleti bendim.
+@ahmet:-6Hz:-10%|Ama çok sonra anlayacaktım ki o çamur, bana okulu doldurmayı öğretecekti.
+@ahmet:-6Hz:-10%|Hikâyeyi o sabahtan anlatayım.
 
-Saat beşi kırk geçiyordu.
-Hayri ceketini çoktan giymişti.
+@ahmet:-6Hz:-10%|Ertesi sabah gün doğmadan kalktım.
+@ahmet:-6Hz:-10%|Hatçe Nine'nin getirdiği süpürgeyle sınıfı süpürdüm.
+@ahmet:-6Hz:-10%|Kırık camları naylonla kapattım.
+@ahmet:-6Hz:-10%|Sobayı, önce küçükten başlayarak yaktım.
+@ahmet:-6Hz:-10%|Tek seferde yandı.
+@ahmet:-6Hz:-10%|O sabah kendimi dünyanın en başarılı adamı gibi hissettim.
 
-@ahmet:-12Hz:+0%|Evladım, giderken beş dakikalık bir işimiz var.
+@ahmet:-6Hz:-10%|Tahtaya tarihi yazdım.
+@ahmet:-6Hz:-10%|Altına da en güzel el yazımla:
+@ahmet:-6Hz:-10%|Hoş geldiniz çocuklar.
 
-@ahmet:-4Hz:-8%|Abi, kızımın gösterisi var. Altı buçukta…
+@ahmet:-6Hz:-10%|Okulun çanı, bir ipe asılmış eski bir ray parçasıydı.
+@ahmet:-6Hz:-10%|Ona çekiçle vurdum.
+@ahmet:-6Hz:-10%|Ses dağlara çarpıp geri döndü.
+@ahmet:-6Hz:-10%|Sonra bekledim.
+@ahmet:-6Hz:-10%|Bekledim.
+@ahmet:-6Hz:-10%|Bir karga geldi, bana baktı, gitti.
 
-@ahmet:-12Hz:+0%|Yetişirsin evladım! Beş dakika dedim, beş dakika!
+@ahmet:-6Hz:-10%|Sonra yokuşun başında bir kafa belirdi.
+@ahmet:-6Hz:-10%|Kocaman, meraklı iki göz.
+@ahmet:-6Hz:-10%|Ali'ydi.
+@ahmet:-6Hz:-10%|Peşinden kuzeni Memo geldi; burnu akmıştı, karnı açtı, ama gülüyordu.
+@ahmet:-6Hz:-10%|Sonra ikizler, Döndü ile Dönüş.
+@ahmet:-6Hz:-10%|İkisi birlikte günaydın dediler, ikisi birlikte sustular.
 
-Birinci beş dakika.
+@ahmet:-6Hz:-10%|Altı yaşındaki Elif, ablasının eteğini bırakmadan geldi.
+@ahmet:-6Hz:-10%|Şakacı Recep, daha kapıdan girmeden beni taklit etmeye başladı.
+@ahmet:-6Hz:-10%|En son Hasan geldi.
+@ahmet:-6Hz:-10%|On iki yaşındaydı, benden sadece bir karış kısaydı.
+@ahmet:-6Hz:-10%|Bana öyle bir baktı ki sanki ben onun okuluna gelmiştim.
 
-İkinci beş dakika.
+@ahmet:-6Hz:-10%|Defterde yirmi üç isim vardı.
+@ahmet:-6Hz:-10%|Tek tek okudum.
+@ahmet:-6Hz:-10%|Ali, burada.
+@ahmet:-6Hz:-10%|Memo, burada.
+@ahmet:-6Hz:-10%|Sonra bir isim; sessizlik.
+@ahmet:-6Hz:-10%|Bir isim daha; yine sessizlik.
+@ahmet:-6Hz:-10%|Yirmi üç isimden yedisi cevap verdi.
+@ahmet:-6Hz:-10%|On altı sıra boş kaldı.
+@ahmet:-6Hz:-10%|O on altı boş sıra, o gün bana karşımdaki yedi çocuktan daha kalabalık geldi.
 
-@ahmet:+2Hz:+5%|Hayri Bey, bir dosya daha gönderiyorum. Akşama lazım, siz olmasanız ne yaparız!
+@ahmet:-6Hz:-10%|İlk dersin ilk beş dakikasında anladım ki ben onların dilini, onlar da benimkini tam anlamıyordu.
+@ahmet:-6Hz:-10%|Ben İzmir'in yumuşak ağzıyla konuştukça kıkırdıyorlardı.
+@ahmet:-6Hz:-10%|Recep, ben görmeden beni taklit ediyordu.
+@ahmet:-6Hz:-10%|Ben gördükçe daha çok taklit ediyordu.
 
-Üçüncü beş dakika.
+@ahmet:-6Hz:-10%|Sonra Ali parmağını kaldırdı.
+@ahmet:-6Hz:-10%|Hocam, dedi, uçaklar nereden geçer?
+@ahmet:-6Hz:-10%|Tahtaya ezberimden bir dünya haritası çizdim.
+@ahmet:-6Hz:-10%|İstanbul'u, Ankara'yı gösterdim.
+@ahmet:-6Hz:-10%|Sonra Paris'i, Londra'yı.
+@ahmet:-6Hz:-10%|Ali kalktı, tebeşiri aldı ve haritanın tam üstüne küçük bir uçak çizdi.
+@ahmet:-6Hz:-10%|Ben bir gün bunu uçuracağım hocam, dedi.
+@ahmet:-6Hz:-10%|Kimse gülmedi.
+@ahmet:-6Hz:-10%|Hasan bile.
 
-@ahmet:-12Hz:+0%|Aa, bir de şuna bakıver evladım. Senin elin değince bitiyor.
+@ahmet:-6Hz:-10%|Öğlen Muhtar Bekir Emmi'nin kapısını çaldım.
+@ahmet:-6Hz:-10%|On altı çocuk nerede, diye sordum.
+@ahmet:-6Hz:-10%|Sırtındaki patates çuvalını indirdi, tarlayı gösterdi.
+@ahmet:-6Hz:-10%|Hepsi oradaydı.
+@ahmet:-6Hz:-10%|Kimi patates söküyor, kimi kuzu güdüyor, kimi kardeşine bakıyordu.
 
-@ahmet:+8Hz:+8%|Abi, sen git, ben hallederim!
+@ahmet:-6Hz:-10%|Okul karın doyurmaz hoca, dedi muhtar.
+@ahmet:-6Hz:-10%|Kışın ne yiyeceklerini bu topraktan çıkaracaklar.
+@ahmet:-6Hz:-10%|Sen bekle; kar yağıp tarla bitince gelirler.
+@ahmet:-6Hz:-10%|Ama ben beklemek istemiyordum.
+@ahmet:-6Hz:-10%|Yirmi üç yaşındaydım ve sabır, o yaşta insanın en son öğrendiği şeydir.
 
-@ahmet:-12Hz:+0%|Cengiz, sen git evladım. Bu iş Hayri'nin işi. Ben Hayri'ye güveniyorum.
+@ahmet:-6Hz:-10%|Öğleden sonra yoklama defterini koltuğumun altına aldım ve kapı kapı dolaştım.
+@ahmet:-6Hz:-10%|İlk kapıda yorgun bir anne açtı.
+@ahmet:-6Hz:-10%|Çocuklar tarlada, dedi.
+@ahmet:-6Hz:-10%|Ben de tarladayım, sen de tarlaya gel istersen.
+@ahmet:-6Hz:-10%|Kapıyı kapattı.
 
-@emel:+0Hz:+0%|Hayri, perde açıldı… Neredesin?
+@ahmet:-6Hz:-10%|İkinci kapıda ak sakallı bir dede vardı.
+@ahmet:-6Hz:-10%|Beni tepeden tırnağa süzdü.
+@ahmet:-6Hz:-10%|Okuyup da ne olacak, dedi.
+@ahmet:-6Hz:-10%|Senin gibi şehirli mi olacak?
+@ahmet:-6Hz:-10%|Toprak bekler mi?
+@ahmet:-6Hz:-10%|Hayvan bekler mi?
+@ahmet:-6Hz:-10%|Ben bir şey diyemeden kapı öyle bir kapandı ki saçlarım havalandı.
 
-@ahmet:-4Hz:-8%|Geliyorum, geliyorum. Beş dakika.
+@ahmet:-6Hz:-10%|Üçüncü kapıda kimse yoktu.
+@ahmet:-6Hz:-10%|Sadece bir köpek bana uzun uzun havladı.
+@ahmet:-6Hz:-10%|Galiba o da okumaya karşıydı.
 
-Hayri o cümleyi söylerken durdu.
-Beş dakika…
-Kendisi de söylemeye başlamıştı.
+@ahmet:-6Hz:-10%|Ve işte, dördüncü kapı.
+@ahmet:-6Hz:-10%|Hasan'ın evi.
+@ahmet:-6Hz:-10%|Kapı aralıktı, içeri girdim.
+@ahmet:-6Hz:-10%|Gerisini biliyorsunuz.
+@ahmet:-6Hz:-10%|Kocabey, çamur, altı küçük kafa ve kahkahalar.
 
-Patronun beş dakikası hep böyle uzar.
-Çünkü o beş dakikayı ödeyen hep başkasıdır.
+@ahmet:-6Hz:-10%|Çamurun içinde otururken kendime sordum:
+@ahmet:-6Hz:-10%|Selim, ne işin var senin burada?
+@ahmet:-6Hz:-10%|Tam o sırada biri duvardan atladı.
+@ahmet:-6Hz:-10%|Hasan'dı.
+@ahmet:-6Hz:-10%|Kocabey'i boynuzlarından yakalayıp bir kenara çekti.
+@ahmet:-6Hz:-10%|Sonra bana elini uzattı.
+@ahmet:-6Hz:-10%|Hiçbir şey söylemedi.
+@ahmet:-6Hz:-10%|Sadece, bir an, gülümser gibi oldu.
 
-@ahmet:-4Hz:-8%|Abi, bitti. Ben çıkıyorum.
+@ahmet:-6Hz:-10%|Kalktım.
+@ahmet:-6Hz:-10%|Başımdan aşağı çamur akıyordu.
+@ahmet:-6Hz:-10%|Ben de güldüm.
+@ahmet:-6Hz:-10%|Ne yapabilirdim ki?
+@ahmet:-6Hz:-10%|Ve o gün ilk kez, Hasan da güldü.
 
-@ahmet:-12Hz:+0%|Helal olsun evladım! Gördün mü, beş dakikada bitti!
+@ahmet:-6Hz:-10%|O gece anneme ilk mektubumu yazdım.
+@ahmet:-6Hz:-10%|Anneciğim, dedim, burada her şey yolunda.
+@ahmet:-6Hz:-10%|Okulum çok güzel.
+@ahmet:-6Hz:-10%|Çocuklar çok terbiyeli.
+@ahmet:-6Hz:-10%|Köylüler beni çok sıcak karşıladı.
+@ahmet:-6Hz:-10%|Sobayı da ilk günden yaktım.
 
-Saat sekizi kırk geçiyordu.
+@ahmet:-6Hz:-10%|Kalemi bırakıp çamurlu ceketime baktım.
+@ahmet:-6Hz:-10%|Sonra bir satır daha ekledim:
+@ahmet:-6Hz:-10%|Burada bir koç var, adı Kocabey.
+@ahmet:-6Hz:-10%|Seninle tanışmasını hiç istemem.
 
-@ahmet:-15Hz:-14%|Gösteri bitti beyim. Herkes gitti.
+@ahmet:-6Hz:-10%|Mektubu katladım, zarfın üstüne Aylin için bir kar tanesi çizdim.
+@ahmet:-6Hz:-10%|Cafer bir hafta sonra gelecekti.
+@ahmet:-6Hz:-10%|Mektup bir hafta masamda bekledi.
+@ahmet:-6Hz:-10%|Ben her gece ona bir satır daha ekledim.
 
-@ahmet:-4Hz:-8%|Biliyorum… Biraz oturabilir miyim?
+@ahmet:-6Hz:-10%|Ertesi sabah, Recep sayesinde, bütün köy Kocabey'in İzmirli öğretmeni nasıl uçurduğunu biliyordu.
+@ahmet:-6Hz:-10%|Recep olayı çeşme başında tam on bir kez canlandırmış.
+@ahmet:-6Hz:-10%|Her seferinde ben biraz daha yükseğe uçmuşum.
 
-Ön sıra boştu.
-Hayri o sırada oturmak için bütün gün koşmuştu.
+@ahmet:-6Hz:-10%|Ve sonra tuhaf bir şey oldu.
+@ahmet:-6Hz:-10%|Ertesi sabah çanı çaldığımda yedi değil, dokuz çocuk geldi.
+@ahmet:-6Hz:-10%|Ondan sonraki sabah on iki.
+@ahmet:-6Hz:-10%|Yeni gelenler sıraya oturmadan önce beni tepeden tırnağa süzüyordu.
+@ahmet:-6Hz:-10%|Sonradan anladım:
+@ahmet:-6Hz:-10%|Koçun uçurduğu öğretmeni kendi gözleriyle görmeye gelmişlerdi.
 
-Sahnede karton bir güneş unutulmuştu.
-Hayri ona baktı.
-Güneş de ona baktı.
+@ahmet:-6Hz:-10%|Babam bana derdi ki, insan bazen en büyük zaferi en büyük rezaletinden kazanır.
+@ahmet:-6Hz:-10%|Çocukken bunun ne demek olduğunu hiç anlamamıştım.
+@ahmet:-6Hz:-10%|Kocabey bana anlattı.
 
-Eve geldiğinde, salonun ışığı hâlâ yanıyordu.
+@ahmet:-6Hz:-10%|Hasan, bir hafta sonra arka sıradan en ön sıraya taşındı.
+@ahmet:-6Hz:-10%|Kimse bir şey demedi; o da açıklamadı.
+@ahmet:-6Hz:-10%|Elif ilk kez parmağını kaldırdı ve beşe kadar saydı.
+@ahmet:-6Hz:-10%|İkizler ilk harflerini aynı anda yazdılar.
+@ahmet:-6Hz:-10%|Memo her sabah aç gelirdi.
+@ahmet:-6Hz:-10%|Ben de her sabah ekmeğimin yarısını onun sırasına bırakmayı alışkanlık edindim.
 
-@emel:+40Hz:+8%|Baba! Gösteri bitti ama… ben senin için bir daha oynayacağım!
+@ahmet:-6Hz:-10%|Her sabah aynı şeyi fark ettim.
+@ahmet:-6Hz:-10%|Okulun üstündeki tepede, kuzuların arasında kırmızı bir yemeni.
+@ahmet:-6Hz:-10%|Koç günü damdan bana bakan kızdı.
+@ahmet:-6Hz:-10%|Ben pencereden baktığımda arkasını dönüyordu.
+@ahmet:-6Hz:-10%|Ama ders bitene kadar oradan hiç ayrılmıyordu.
 
-@emel:+0Hz:+0%|Seni bekledi. Uyumadı.
+@ahmet:-6Hz:-10%|Recep'e sordum.
+@ahmet:-6Hz:-10%|Gülizar, dedi.
+@ahmet:-6Hz:-10%|Hüseyin Emmi'nin kızı.
+@ahmet:-6Hz:-10%|On bir yaşında.
+@ahmet:-6Hz:-10%|Babası okula göndermiyor hocam, dedi.
+@ahmet:-6Hz:-10%|Kız kısmı okuyup ne yapacak, diyor.
 
-@emel:+40Hz:+8%|Ben güneşim! Herkesi ısıtırım! Bir tek babam üşümesin diye… en çok ona parlarım!
+@ahmet:-6Hz:-10%|Bir akşamüstü Hüseyin Emmi'nin kapısını çaldım.
+@ahmet:-6Hz:-10%|Sert ama terbiyeli bir adamdı.
+@ahmet:-6Hz:-10%|Kapıda bana bir bardak çay ikram etti, ama içeri buyur etmedi.
+@ahmet:-6Hz:-10%|Gülizar'ı sordum.
 
-@ahmet:-4Hz:-8%|Bravo kızım… Bravo!
+@ahmet:-6Hz:-10%|Hocam, dedi, sen iyi adamsın.
+@ahmet:-6Hz:-10%|Ama benim beş kuzum var, bir de kızım.
+@ahmet:-6Hz:-10%|Kız okursa kuzu kime kalır?
+@ahmet:-6Hz:-10%|Okuyunca ne olacak?
+@ahmet:-6Hz:-10%|Gelin gidecek, okuduğu kitabı kocasının evine mi götürecek?
+@ahmet:-6Hz:-10%|Sonra çayımı bitirmemi bekledi.
+@ahmet:-6Hz:-10%|Kapıyı kapatmadı; ben gidene kadar açık tuttu.
+@ahmet:-6Hz:-10%|Bu, bir hayırın en kibar halinin ta kendisiydi.
 
-@emel:+0Hz:+0%|Videoya da çektim. İstersen bir daha izleriz.
+@ahmet:-6Hz:-10%|Tartışmadım.
+@ahmet:-6Hz:-10%|Fikret Hocam derdi ki, köyde inat kapıyı kapatır, sabır açar.
+@ahmet:-6Hz:-10%|Ben de sabır etmeye karar verdim.
+@ahmet:-6Hz:-10%|Ama Gülizar'ı beklemeye razı olmadım.
 
-@ahmet:-4Hz:-8%|Bin kere izleriz.
+@ahmet:-6Hz:-10%|Ertesi sabah gün doğmadan tepeye çıktım.
+@ahmet:-6Hz:-10%|Kuzuların otladığı yolun kenarındaki düz bir kayanın üstüne küçük bir taş tahta ve bir tebeşir bıraktım.
+@ahmet:-6Hz:-10%|Tahtaya da üç harf yazdım:
+@ahmet:-6Hz:-10%|A, B, C.
+@ahmet:-6Hz:-10%|Başka hiçbir şey yazmadım.
 
-Patronun beş dakikası, Hayri'nin dört saatiydi.
+@ahmet:-6Hz:-10%|İlk gün tahta yerindeydi.
+@ahmet:-6Hz:-10%|İkinci gün de.
+@ahmet:-6Hz:-10%|Üçüncü sabah tepeye çıktığımda kayanın üstü boştu.
+@ahmet:-6Hz:-10%|Tahta da tebeşir de gitmişti.
 
-Ama kızının gözünde, Hayri hiç geç kalmadı.
+@ahmet:-6Hz:-10%|Dördüncü sabah, tahtanın yerinde düz bir taş buldum.
+@ahmet:-6Hz:-10%|Üstüne çarpık, titrek harflerle bir isim kazınmıştı.
+@ahmet:-6Hz:-10%|Gülizar.
 
-Senin sayacın yüzde kaç?
-Yorumlara yaz.
+@ahmet:-6Hz:-10%|Başımı kaldırdım.
+@ahmet:-6Hz:-10%|Tepede, kuzuların arasında, kırmızı yemeni.
+@ahmet:-6Hz:-10%|Bu kez arkasını dönmedi.
+@ahmet:-6Hz:-10%|Sadece baktı.
+@ahmet:-6Hz:-10%|O sabah köye kar yağmaya başladı; bu kez gerçekten.
+@ahmet:-6Hz:-10%|Ve ben o taşı, kırk yıldır masamın üstünde saklarım.
