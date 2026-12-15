@@ -1,0 +1,18 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="o" width="1080" height="1920"></canvas><script src="anim.js"></script><script>
+const big=document.createElement('canvas');big.width=3414;big.height=1920;const g=big.getContext('2d');KAZAK.initCanvas(big);
+const o=document.getElementById('o').getContext('2d');const SHI={};for(const e of SH)SHI[e[0]]=e;
+window.go=(fr,cx,k)=>{BASE=1920/1080;g.clearRect(0,0,3414,1920);const e=SHI[fr];g.save();e[1](g,fr+k,k,0.5);g.restore();gradeL(g,e[2]);
+ // pale crying boy
+ screen(g); V(g,1,0,0); const PB={...BOYB,skin:'#f4efe6'};
+ const z=3.1, bx=cx, by=1080; g.save(); screen(g); g.translate((bx)*1,0); g.restore();
+ BASE=1920/1080; screen(g); g.translate(cx,0); g.scale(1,1); g.translate(-cx,0);
+ V(g,2.2,cx,563); PP(g,cx+40,1000,0.62,PB,{seed:1,blink:0,mouth:'flat',brows:'worry',wet:true,lookX:0,lookY:0},fr+k);
+ film7(g,fr+k);
+ const sx=cx*BASE-540; o.drawImage(big,sx,-0,1080,1920,0,0,1080,1920);
+ // tears
+ o.fillStyle='rgba(120,195,255,0.9)';
+ const T=(t,y,size,fill)=>{o.save();o.textAlign='center';o.textBaseline='middle';o.lineJoin='round';o.font=`900 ${size}px "DejaVu Sans",sans-serif`;const mw=o.measureText(t).width;if(mw>1000){size*=1000/mw;o.font=`900 ${size}px "DejaVu Sans",sans-serif`;}
+  o.lineWidth=size*0.42;o.strokeStyle='#1a0e08';o.strokeText(t,540,y);o.lineWidth=size*0.26;o.strokeStyle='#ffffff';o.strokeText(t,540,y);o.fillStyle=fill;o.fillText(t,540,y);o.restore();};
+ T('BENİ',230,210,'#1c1816');T('HIRSIZ YAPTI…',430,170,'#d3221d');
+ return document.getElementById('o').toDataURL('image/jpeg',0.93);};
+</script></body></html>
