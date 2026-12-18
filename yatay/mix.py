@@ -20,7 +20,7 @@ vr=rms(V[act]); mr=rms(M.mean(1)); xr=rms(X.mean(1))
 base=vr/mr*10**(-4.5/20)              # konuşma yokken müzik sese yakın (-4.5 dB)
 g=base*10**(-7.5*env/20)              # konuşurken toplam -12 dB
 mix=V[:,None]*1.0+M*g[:,None]
-xg=vr/xr*10**(-9/20); Xs=X*xg
+xg=vr/xr*10**(-14/20); Xs=X*xg
 pk=np.abs(V).max(); lim=0.7*pk
 Xs=np.clip(Xs,-lim,lim)
 mix+=Xs

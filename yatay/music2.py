@@ -85,7 +85,7 @@ drone(T[28], T[33], D2, 0.4)
 hit(T[33] + 1.4, 1.3, (D3, D3 + 1, D3 + 6))
 pad(T[34], T[36], (D3, D3 + 3, D3 + 8), 0.12, 'o', 0.8)
 ney([(hj(5), 0, 1.0), (hj(4), 1.0, 0.5), (hj(1), 1.5, 1.5)], T[34] + 0.2, 0.2)
-cut(T[36] - 0.03, T[36] + 0.02); put(impact(0.7), T[36], 0.7); put(lp(rng.standard_normal(int((T[37] - T[36]) * sr)), 90) * 0.8, T[36], 0.6); put(choir(hz(D2 + 12), T[37] - T[36], a=0.5, rel=0.5, vowel='o'), T[36], 0.15)
+cut(T[36] - 0.03, T[36] + 0.02); put(impact(0.7), T[36], 0.7); put(lp(rng.standard_normal(int((T[37] - T[36]) * sr)), 90) * 0.4, T[36], 0.6); put(choir(hz(D2 + 12), T[37] - T[36], a=0.5, rel=0.5, vowel='o'), T[36], 0.15)
 # H on gün
 dd = (T[38] - T[37]) / 10
 for k in range(10): put(dum(), T[37] + k * dd, 0.4, 0); 
@@ -149,20 +149,18 @@ hit(END - 3.2, 1.1); pad(END - 3.2, END - 0.5, (D3, D3 + 7, D3 + 12), 0.15)
 
 # ---- efektler ----
 SH = [T[i] for i in (5, 6, 12, 13, 15, 19, 21, 33, 37, 39, 40, 45, 48, 53, 54, 55, 56, 57, 59, 62, 65, 66, 69, 72, 73, 74, 75)]
-for sh in SH: put(whoosh(0.45), sh - 0.25, 0.25, 0, True)
+for sh in SH: put(whoosh(0.45), sh - 0.25, 0.12, 0, True)
 for k in range(6): m = int(0.12 * sr); put(bp(rng.standard_normal(m), 800, 3000) * np.exp(-np.arange(m) / sr * 30), T[27] + 1.1 + k * 0.33, 0.5, 0.1, True)
 for k in range(3): m = int(0.4 * sr); tt = np.arange(m) / sr; put((np.sin(2 * np.pi * 75 * tt) + lp(rng.standard_normal(m), 600)) * np.exp(-tt * 16), T[33] + 1.4 + k * 0.3, 0.8, -0.2, True)
 for a_, b_ in ((T[12], T[15]), (T[33] + 2.4, T[34]), (T[39], T[40]), (T[74], T[75])):
-    for k in range(int((b_ - a_) / 0.31)): m = int(0.07 * sr); put(bp(rng.standard_normal(m), 300, 1600) * np.exp(-np.arange(m) / sr * 50), a_ + k * 0.31, 0.22, 0.3, True)
+    for k in range(int((b_ - a_) / 0.31)): m = int(0.07 * sr); put(bp(rng.standard_normal(m), 300, 1600) * np.exp(-np.arange(m) / sr * 50), a_ + k * 0.31, 0.1, 0.3, True)
 for a_, b_ in ((T[54], T[55]), (T[36], T[37])):
-    m = int((b_ - a_) * sr); tt = np.arange(m) / sr; cr = np.sin(2 * np.pi * 4300 * tt) * (np.sin(2 * np.pi * 28 * tt) > 0.6) * (np.sin(2 * np.pi * 1.3 * tt) > 0); put(cr * 0.1, a_, 0.5, 0.5, True)
+    m = int((b_ - a_) * sr); tt = np.arange(m) / sr; cr = np.sin(2 * np.pi * 4300 * tt) * (np.sin(2 * np.pi * 28 * tt) > 0.6) * (np.sin(2 * np.pi * 1.3 * tt) > 0); put(cr * 0.035, a_, 0.5, 0.5, True)
 for a_, b_ in ((T[62], T[63]), (T[69], T[69] + 2.5)):
-    m = int((b_ - a_) * sr); tt = np.arange(m) / sr; put(bp(rng.standard_normal(m), 2000, 7000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 7 * tt))) * 0.22, a_, 0.5, 0.2, True)
+    m = int((b_ - a_) * sr); tt = np.arange(m) / sr; put(bp(rng.standard_normal(m), 2000, 7000) * (0.5 + 0.5 * np.sign(np.sin(2 * np.pi * 7 * tt))) * 0.12, a_, 0.5, 0.2, True)
 for a_, b_ in ((T[2], T[4]), (T[48], T[50]), (T[51], T[53]), (T[70], T[72]), (T[72], T[73])):
     m = int((b_ - a_) * sr); c = np.zeros(m)
     for _ in range(int(40 * (b_ - a_))): p_ = rng.integers(0, max(1, m - 2000)); l = rng.integers(200, 1500); c[p_:p_ + l] += rng.standard_normal(l) * np.exp(-np.arange(l) / 200) * rng.uniform(0.1, 0.4)
-    put(c * 0.35 + lp(rng.standard_normal(m), 300) * 0.1, a_, 0.5, 0.4, True)
-for a_, b_ in ((T[5], T[12]), (T[13], T[34]), (T[37], T[40])):
-    m = int((b_ - a_) * sr); put(lp(rng.standard_normal(m), 500) * 0.12 * np.minimum(1, np.arange(m) / sr), a_, 0.5, 0, True)
+    put(c * 0.12, a_, 0.5, 0.4, True)
 for k in range(4): m = int(0.3 * sr); tt = np.arange(m) / sr; put(bp(rng.standard_normal(m), 1500, 5000) * np.exp(-tt * 8) * 0.5, T[11] + 1 + k * 1.1, 0.4, 0.3, True)  # yük
 exec(open('mtail.py').read())

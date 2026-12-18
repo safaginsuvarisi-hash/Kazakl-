@@ -47,12 +47,30 @@ function leg(g, hx, hy, a, bend, skin, o) {
   g.beginPath(); g.ellipse(ax + 26, ay + 30, 50, 7, 0, 0, PI * 2); g.fillStyle = '#6b4a2a'; g.fill();
   return [kx, ky, ax, ay];
 }
+function handPath(kind) {
+  const P = new Path2D();
+  if (kind === 'fist') {
+    P.addPath(rr(-27, -8, 54, 60, 18)); P.addPath(rr(-25, 34, 50, 34, 15)); P.addPath(tp(19, 6, 24, 44, 17, 14));
+  } else if (kind === 'point') {
+    P.addPath(rr(-24, -8, 48, 58, 16)); P.addPath(tp(14, 44, 15, 112, 14, 11));
+    for (let i = 0; i < 3; i++) P.addPath(rr(-22 + i * 12, 40, 12, 26, 6)); P.addPath(tp(20, 8, 30, 42, 16, 12));
+  } else {
+    P.addPath(rr(-24, -8, 48, 60, 16));
+    const L = [50, 60, 57, 46]; for (let i = 0; i < 4; i++) { const x = -18 + i * 12; P.addPath(tp(x, 46, x + (i - 1.5) * 3.5, 46 + L[i], 13.5, 11)); }
+    P.addPath(tp(20, 8, 38, 50, 16, 12));
+  }
+  return P;
+}
+function rr(x, y, w, h, r) { const P = new Path2D(); P.roundRect(x, y, w, h, r); return P; }
+function placed(P, x, y, phi, sc = 1) { const Q = new Path2D(); Q.addPath(P, new DOMMatrix().translate(x, y).rotate(-phi * 180 / PI).scale(sc, sc)); return Q; }
+function hand(g, x, y, phi, sc, col, kind = 'open') { const P = placed(handPath(kind), x, y, phi, sc); g.fillStyle = col; g.fill(P); g.stroke(P); }
 function arm(g, sx, sy, a, e, skin, o = {}) {
-  const [ex, ey] = pt(sx, sy, a, 228), [hx, hy] = pt(ex, ey, a + e, 205);
-  const Hd = new Path2D(); Hd.arc(hx, hy, 30, 0, PI * 2);
-  limbs(g, [tp(sx, sy, ex, ey, 70, 52), tp(ex, ey, hx, hy, 52, 40), Hd], skin);
+  const [ex, ey] = pt(sx, sy, a, 228), [hx, hy] = pt(ex, ey, a + e, 190);
+  const Hd = placed(handPath(o.hand || 'open'), hx, hy, a + e, 0.95);
+  limbs(g, [tp(sx, sy, ex, ey, 68, 50), tp(ex, ey, hx, hy, 50, 36), Hd], skin);
   if (o.band) { g.save(); g.lineWidth = 12; g.strokeStyle = '#d9a72e'; const [bx, by] = pt(sx, sy, a, 120); g.beginPath(); g.moveTo(bx - 26, by); g.lineTo(bx + 26, by); g.stroke(); g.restore(); }
-  return [hx, hy];
+  const [gx, gy] = pt(hx, hy, a + e, 30);
+  return [gx, gy];
 }
 
 // baş: merkez (0,0), sağa bakar
@@ -183,7 +201,7 @@ function fig(g, x, y, s, kind, o = {}) {
   const shY = hipY - 262, sx = 4, sy = shY + 22;
   // arka kol
   const aBk = o.armB || [-0.15, 0.25];
-  arm(g, sx - 8, sy, aBk[0], aBk[1], dark, { band: k.body === 'rich' || k.body === 'pharaoh' });
+  arm(g, sx - 8, sy, aBk[0], aBk[1], dark, { band: k.body === 'rich' || k.body === 'pharaoh', hand: o.handB });
   g.restore();
   // ön bacak
   if (cross) {
@@ -234,8 +252,8 @@ function fig(g, x, y, s, kind, o = {}) {
   g.save(); g.translate(0, shY); g.rotate(o.headTilt || 0); g.translate(12, -128); g.scale(1.18, 1.18); head(g, k, o); g.restore();
   // ön kol
   const aFr = o.armF || [0.1, 0.2];
-  const hand = arm(g, sx + 6, sy, aFr[0], aFr[1], skin, { band: k.body === 'rich' || k.body === 'pharaoh' });
-  if (o.hold) o.hold(g, hand[0], hand[1]);
+  const hp_ = arm(g, sx + 6, sy, aFr[0], aFr[1], skin, { band: k.body === 'rich' || k.body === 'pharaoh', hand: o.hold ? 'fist' : (o.handF || 'open') });
+  if (o.hold) o.hold(g, hp_[0], hp_[1]);
   g.restore();
   g.restore();
 }
