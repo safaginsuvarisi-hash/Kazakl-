@@ -162,5 +162,4 @@ for a_, b_ in ((T[2], T[4]), (T[48], T[50]), (T[51], T[53]), (T[70], T[72]), (T[
     m = int((b_ - a_) * sr); c = np.zeros(m)
     for _ in range(int(40 * (b_ - a_))): p_ = rng.integers(0, max(1, m - 2000)); l = rng.integers(200, 1500); c[p_:p_ + l] += rng.standard_normal(l) * np.exp(-np.arange(l) / 200) * rng.uniform(0.1, 0.4)
     put(c * 0.12, a_, 0.5, 0.4, True)
-for k in range(4): m = int(0.3 * sr); tt = np.arange(m) / sr; put(bp(rng.standard_normal(m), 1500, 5000) * np.exp(-tt * 8) * 0.5, T[11] + 1 + k * 1.1, 0.4, 0.3, True)  # yük
 exec(open('mtail.py').read())
