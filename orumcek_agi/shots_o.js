@@ -156,11 +156,20 @@ const AUX = mkC(W, H), ax = AUX.getContext('2d');
 S.sort((a, b) => a[0] - b[0]);
 function shotAt(t) { let i = 0; while (i + 1 < S.length && S[i + 1][0] <= t) i++; return i; }
 function drawShot(g, i, t) { const [t0, f] = S[i], t1 = i + 1 < S.length ? S[i + 1][0] : END; g.save(); f(g, t - t0, t1 - t0, t); g.restore(); }
+// sürekli kamera hareketi + uzun çekimlerde ortada açı değişimi
+function moving(g, i, t, draw) {
+  const t0 = S[i][0], t1 = i + 1 < S.length ? S[i + 1][0] : END, d = t1 - t0, lt = t - t0;
+  const sgn = i % 2 ? 1 : -1, cut = d > 5.0 && lt > d * 0.52;
+  let z = 1.03 + 0.05 * (lt / d), px = sgn * 30 * (lt / d - 0.5), py = 10 * Math.sin(lt * 0.6 + i);
+  if (cut) { z += 0.13; px += sgn * -90; py -= 30; }
+  g.save(); g.translate(W / 2 + px, H / 2 + py); g.scale(z, z); g.translate(-W / 2, -H / 2); draw(); g.restore();
+}
 function renderAt(g, t) {
   const i = shotAt(t), [t0, , x] = S[i];
   g.save(); g.fillStyle = '#000'; g.fillRect(0, 0, W, H);
-  drawShot(g, i, t);
-  if (i > 0 && x > 0 && t - t0 < x) { ax.save(); ax.fillStyle = '#000'; ax.fillRect(0, 0, W, H); drawShot(ax, i - 1, t); ax.restore(); g.globalAlpha = 1 - (t - t0) / x; g.drawImage(AUX, 0, 0); g.globalAlpha = 1; }
+  moving(g, i, t, () => drawShot(g, i, t));
+  const xf = Math.min(x, 0.18);
+  if (i > 0 && xf > 0 && t - t0 < xf) { ax.save(); ax.fillStyle = '#000'; ax.fillRect(0, 0, W, H); moving(ax, i - 1, t, () => drawShot(ax, i - 1, t)); ax.restore(); g.globalAlpha = 1 - (t - t0) / xf; g.drawImage(AUX, 0, 0); g.globalAlpha = 1; }
   post(g, t, 0.7);
   subs(g, t);
   if (t < 0.35) { g.fillStyle = `rgba(0,0,0,${1 - t / 0.35})`; g.fillRect(0, 0, W, H); }

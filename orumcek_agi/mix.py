@@ -5,7 +5,7 @@ def dec(p,ch):
     raw=subprocess.run(['ffmpeg','-v','error','-i',p,'-ac',str(ch),'-ar',str(sr),'-f','f32le','-'],capture_output=True,check=True).stdout
     return np.frombuffer(raw,np.float32).astype(np.float64).reshape(-1,ch)
 V=dec('voice.mp3',1)[:,0]; M=dec('music_c.wav',2); X=dec('sfx.wav',2)
-N=max(len(V),len(M)); N=int(476.586*sr)
+N=max(len(V),len(M)); N=int(418.696*sr)
 pad=lambda a:np.pad(a,[(0,max(0,N-len(a)))]+[(0,0)]*(a.ndim-1))[:N]
 V,M,X=pad(V),pad(M),pad(X)
 rms=lambda x:np.sqrt(np.mean(x**2))
