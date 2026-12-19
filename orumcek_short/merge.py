@@ -8,11 +8,11 @@ SR = 48000
 SCRIPT = sys.argv[1] if len(sys.argv) > 1 else 'script.txt'
 OUT = sys.argv[2] if len(sys.argv) > 2 else 'out'
 NAME = sys.argv[3] if len(sys.argv) > 3 else 'voice'
-HEAD, SENT_GAP, PARA_GAP, TAIL = 0.3, 0.28, 0.4, 2.6
+HEAD, SENT_GAP, PARA_GAP, TAIL = 0.15, 0.12, 0.4, 1.5
 FPS = 30
 
 def decode(p):
-    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-af', 'atempo=1.15', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
+    raw = subprocess.run(['ffmpeg', '-v', 'error', '-i', p, '-af', 'atempo=1.22', '-ac', '1', '-ar', str(SR), '-f', 'f32le', '-'], capture_output=True, check=True).stdout
     return np.frombuffer(raw, np.float32).astype(np.float64)
 
 def trim(x):

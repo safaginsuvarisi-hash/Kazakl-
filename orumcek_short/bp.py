@@ -1,5 +1,5 @@
 import base64
-js='\n'.join(open(f).read() for f in ['core.js','props.js','greek.js','tim.js','helpers.js','shots_v.js'])
+js='\n'.join(open(f).read() for f in ['core.js','props.js','greek.js','tim.js','helpers.js','shots_v2.js'])
 font=base64.b64encode(open('Anton.ttf','rb').read()).decode()
 aud=base64.b64encode(open('mix.m4a','rb').read()).decode()
 html=f'''<!DOCTYPE html><html lang="tr"><head><meta charset="utf-8"><meta name="viewport" content="width=device-width,initial-scale=1">
