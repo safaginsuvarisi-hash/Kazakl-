@@ -1,0 +1,44 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="c" width="1920" height="1080"></canvas><script src="anim.js"></script><script>
+const c=document.getElementById('c');KAZAK.initCanvas(c);const g=c.getContext('2d');BASE=1;const f=40;
+window.go=(blink)=>{
+ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1920,1080);
+ // background: room, nene leaving through door with bohça, father sitting pleased
+ haladoor(g,f,1.0,960,560); screen(g); g.fillStyle='rgba(10,14,30,0.5)'; g.fillRect(0,0,W,H); V(g,1.0,960,560);
+ g.save(); g.translate(330,560); g.rotate(-0.12); kilim(g,0,0,520,300,0,1); g.restore(); tapu(g,360,820,0.55,0.15,1);
+ gradeL(g,'night');
+ // dark vignette for menace
+ screen(g); let vg=g.createRadialGradient(1100,420,200,1100,420,1100); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(10,4,2,0.6)'); g.fillStyle=vg; g.fillRect(0,0,W,H);
+ // kuma big, center
+ screen(g); V(g,2.3,890,760);
+ PP(g,960,1000,0.62,KUMA,{seed:400,blink:blink,mouth:'smile',brows:'angry',lookX:0.85,lookY:0.35},f);
+ // sinister face overlay (screen coords)
+ screen(g); g.save(); g.translate(252,0); const SK=KUMA.skin, INKC='#1e0f0c';
+ g.fillStyle=SK; g.beginPath(); g.ellipse(818,395,52,48,0,0,7); g.fill(); g.beginPath(); g.ellipse(945,395,52,48,0,0,7); g.fill();
+ g.beginPath(); g.ellipse(818,338,62,22,0,0,7); g.fill(); g.beginPath(); g.ellipse(940,338,62,22,0,0,7); g.fill();
+ g.beginPath(); g.ellipse(868,478,62,30,0,0,7); g.fill(); g.beginPath(); g.ellipse(866,426,22,16,0,0,7); g.fill();
+ // narrowed eyes: white almond + pupil looking right + heavy upper lid
+ for (const [ex,dir] of [[818,1],[945,-1]]) {
+   g.save(); g.beginPath(); g.moveTo(ex-34,400); g.quadraticCurveTo(ex,382-dir*0,ex+34,400); g.quadraticCurveTo(ex,414,ex-34,400); g.closePath(); g.fillStyle='#f6efe4'; g.fill(); g.clip();
+   g.fillStyle=INKC; g.beginPath(); g.arc(ex+14,401,13,0,7); g.fill(); g.fillStyle='#c0201a'; g.beginPath(); g.arc(ex+14,401,5,0,7); g.fill(); g.restore();
+   g.lineCap='round'; g.strokeStyle=INKC; g.lineWidth=9; g.beginPath(); g.moveTo(ex-38,dir>0?392:402); g.quadraticCurveTo(ex,383,ex+38,dir>0?402:392); g.stroke();
+   g.lineWidth=4; g.beginPath(); g.moveTo(ex-30,409); g.quadraticCurveTo(ex,416,ex+30,409); g.stroke(); }
+ // angry V brows
+ g.lineWidth=15; g.strokeStyle=INKC; g.beginPath(); g.moveTo(766,334); g.lineTo(852,374); g.stroke(); g.beginPath(); g.moveTo(997,334); g.lineTo(911,374); g.stroke();
+ // sly smirk (one side up)
+ g.lineWidth=8; g.beginPath(); g.moveTo(828,480); g.quadraticCurveTo(870,492,902,470); g.lineTo(912,462); g.stroke();
+ // nose
+ g.lineWidth=5; g.beginPath(); g.moveTo(860,428); g.quadraticCurveTo(870,436,878,428); g.stroke();
+ g.restore();
+ // underlight + red eye glint
+
+ g.save(); g.globalCompositeOperation='screen'; glow(g,1130,760,520,'rgba(255,140,40,A)',0.45); g.restore();
+
+
+ screen(g); V(g,2.3,1150,700); const PB={...BOYB,skin:'#f4efe6'}; PP(g,1400,1080,0.62,PB,{seed:1,blink:0,mouth:'o',open:0.2,brows:'worry',wet:true,lookX:-0.5,lookY:0},f);
+ screen(g); V(g,2.3,890,760); lantern(g,800,860,0.35,f,1); screen(g); g.save(); g.globalCompositeOperation='screen'; glow(g,1000,780,300,'rgba(255,190,90,A)',0.5); g.restore();
+ film7(g,f);
+ const T=(t,x,y,size,c1,c2)=>{g.save();g.setTransform(1,0,0,1,0,0);g.textAlign='left';g.textBaseline='middle';g.lineJoin='round';g.font=`900 ${size}px "DejaVu Sans",sans-serif`;
+  g.lineWidth=size*0.42;g.strokeStyle='#120a06';g.strokeText(t,x,y+8);g.lineWidth=size*0.26;g.strokeStyle='#ffffff';g.strokeText(t,x,y);const gr=g.createLinearGradient(0,y-size/2,0,y+size/2);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.fillText(t,x,y);g.restore();};
+ T('KİLİMDEN',50,130,140,'#3a3a3a','#050505'); T('TAPU ÇIKTI…',50,300,112,'#ff4a3a','#b00e0e');
+ window.out=c.toDataURL('image/jpeg',0.9);};
+</script></body></html>
