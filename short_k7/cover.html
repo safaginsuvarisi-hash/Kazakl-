@@ -1,0 +1,22 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="o" width="1080" height="1920"></canvas><script src="anim.js"></script><script>
+const big=document.createElement('canvas');big.width=3414;big.height=1920;const g=big.getContext('2d');KAZAK.initCanvas(big);
+const o=document.getElementById('o').getContext('2d');const SHI={};for(const e of SH)SHI[e[0]]=e;
+window.go=(fr,cx,k)=>{BASE=1920/1080;g.clearRect(0,0,3414,1920);mudYard(g,fr,0.95,960,780);
+ PP(g,760,1010,0.5,HALA,{seed:175,blink:0,mouth:'flat',brows:'worry',lookX:0.8},fr); PP(g,1120,1010,0.48,KADIN2,{seed:172,blink:0,mouth:'flat',brows:'worry',lookX:-0.8},fr);
+ g.save(); g.translate(940,880); rr(g,-200,-40,400,90,40); fs(g,'#6a3a4a',6); g.restore(); lying(g,920,860,0.42,ANNES,{seed:300,blink:0.6,mouth:'flat',brows:'worry',wet:true},fr,'#6a3a4a');
+ gradeL(g,'sun');
+ // pale crying boy
+ screen(g); V(g,1,0,0); const PB={...BOYB,skin:'#f4efe6'};
+ const z=3.1, bx=cx, by=1080; g.save(); screen(g); g.translate((bx)*1,0); g.restore();
+ BASE=1920/1080; screen(g); g.translate(cx,0); g.scale(1,1); g.translate(-cx,0);
+ V(g,2.2,cx,563); PP(g,cx+40,1000,0.62,PB,{seed:1,blink:0,mouth:'flat',brows:'worry',wet:true,lookX:0,lookY:0},fr+k);
+ film7(g,fr+k);
+ const sx=cx*BASE-540; o.drawImage(big,sx,-0,1080,1920,0,0,1080,1920);
+ // tears
+ o.fillStyle='rgba(120,195,255,0.9)';
+ const T=(t,y,size,c1,c2)=>{o.save();o.textAlign='center';o.textBaseline='middle';o.lineJoin='round';o.font=`900 ${size}px "DejaVu Sans",sans-serif`;const mw=o.measureText(t).width;if(mw>1010){size*=1010/mw;o.font=`900 ${size}px "DejaVu Sans",sans-serif`;}
+  o.lineWidth=size*0.5;o.strokeStyle='#120a06';o.strokeText(t,540,y+8);o.lineWidth=size*0.3;o.strokeStyle='#ffffff';o.strokeText(t,540,y);const gr=o.createLinearGradient(0,y-size/2,0,y+size/2);gr.addColorStop(0,c1);gr.addColorStop(1,c2);o.fillStyle=gr;o.fillText(t,540,y);o.restore();};
+ o.save();o.strokeStyle='#ffd21e';o.lineWidth=14;o.lineCap='round';for(const [x1,y1,x2,y2] of [[300,1240,230,1170],[280,1380,180,1370],[860,1130,900,1050],[960,1200,1040,1150]]){o.beginPath();o.moveTo(x1,y1);o.lineTo(x2,y2);o.stroke();}o.restore();
+ T('ANNEMİ',190,200,'#3a3a3a','#050505');T('EVDEN ÇIKARDI…',400,150,'#ff4a3a','#b00e0e');
+ return document.getElementById('o').toDataURL('image/jpeg',0.93);};
+</script></body></html>
