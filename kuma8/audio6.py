@@ -8,8 +8,9 @@ assert len(starts)==len(t)
 subprocess.run('ffmpeg -loglevel error -y -i voice.mp3 -ar 48000 -ac 1 work/v.wav',shell=True)
 w=wave.open('work/v.wav'); a=np.frombuffer(w.readframes(w.getnframes()),np.int16)/32768
 V=np.zeros(N)
-for s,st in zip(t,starts):
-    seg=a[int((s['start']-0.05)*sr):int((s['end']+0.12)*sr)]
+fx=wave.open('work/fix40.wav'); FIX=np.frombuffer(fx.readframes(fx.getnframes()),np.int16)/32768
+for idx,(s,st) in enumerate(zip(t,starts)):
+    seg=FIX if idx==39 else a[int((s['start']-0.05)*sr):int((s['end']+0.12)*sr)]
     i=int((st-0.05)*sr); V[i:i+len(seg)]+=seg[:max(0,N-i)]
 rng=np.random.default_rng(6); hz=lambda m:440*2**((m-69)/12)
 M=np.zeros(N)
