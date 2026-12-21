@@ -1,0 +1,33 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body style="margin:0;background:#000">
+<canvas id="o" width="1080" height="1920"></canvas>
+<script src="anim.js"></script>
+<script>
+const FPSS = 30, END = 29.47, NS = Math.round(END * FPSS);
+const SUB = [[0.12, 3.173, "Kazaklı Çocuk'un kazağının altında bir sır vardı."], [3.233, 5.66, "Düğün kiliminin içinden çıkan bir tapu."], [5.72, 8.593, "Dere boyundaki tarla, annesinin adınaymış."], [8.653, 11.132, "Ama kapının ardından bir fısıltı geldi."], [11.492, 12.434, "\"Kızım biliyor.\""], [12.744, 16.168, "Üvey annesi, baştan beri o tarlanın peşindeymiş."], [16.228, 19.41, "Kazaklı Çocuk tapuyu sakladı ve karanlıkta koştu."], [19.47, 22.727, "Halasının kapısına vardığında, biri onu bekliyordu."], [22.787, 24.268, "Elinde fener vardı."], [24.528, 26.266, "Gözleri, kazağındaydı."], [26.676, 28.106, "Tam bölüm sayfada."]];
+const C = [3.233, 5.72, 8.653, 11.492, 12.744, 16.228, 19.47, 22.787, 24.528, 26.676];
+const big = document.createElement('canvas'); big.width = 3414; big.height = 1920; const g = big.getContext('2d');
+KAZAK.initCanvas(big);
+const oc = document.getElementById('o'), o = oc.getContext('2d');
+const SHI = {}; for (const e of SH) SHI[e[0]] = e;
+function run(fr, t, t0, t1, f) { const e = SHI[fr]; g.save(); e[1](g, f, Math.round((t - t0) * 30), clamp((t - t0) / (t1 - t0))); g.restore(); g.globalAlpha = 1; if (e[2] !== 'title') gradeL(g, e[2]); }
+const desat = a => { screen(g); g.save(); g.globalCompositeOperation = 'saturation'; g.fillStyle = `rgba(128,128,128,${a})`; g.fillRect(0, 0, W, H); g.restore(); };
+// [startTime, frameOfShot, cx]
+const PLAN = [
+ [0, 11342, 960], [C[0], 9391, 960], [C[1], 9510, 960], [C[2], 10351, 960], [C[3], 10436, 960], [C[4], 1553, 960],
+ [C[5], 11210, 960], [C[5]+1.6, 11711, 960], [C[6], 11816, 700], [C[7], 11910, 1010], [C[8], 12245, 960] ];
+function shot(t, f) { let i = 0; while (i + 1 < PLAN.length && PLAN[i + 1][0] <= t) i++; const [a, fr, cx] = PLAN[i]; const b = i + 1 < PLAN.length ? PLAN[i + 1][0] : END; run(fr, t, a, b, f); if (i === PLAN.length - 1) desat(0.4); return [cx]; }
+// subtitle chunks (<=4 words)
+const chunks = []; for (const [a, b, s] of SUB) { const w = s.replace(/["“”]/g, '').split(' '); const n = Math.ceil(w.length / 3); const per = Math.ceil(w.length / n); for (let j = 0; j < n; j++) chunks.push([a + (b - a) * j / n, a + (b - a) * (j + 1) / n + (j === n - 1 ? 0.06 : 0), w.slice(j * per, (j + 1) * per).join(' ')]); }
+function txt(t, x, y, size, col, lw = 0.16) { o.save(); o.textAlign = 'center'; o.textBaseline = 'middle'; o.lineJoin = 'round'; o.font = `900 ${size}px "DejaVu Sans", sans-serif`; const mw = o.measureText(t).width; if (mw > 1000) { size *= 1000 / mw; o.font = `900 ${size}px "DejaVu Sans", sans-serif`; } o.lineWidth = size * lw; o.strokeStyle = '#0c0806'; o.strokeText(t, x, y); o.fillStyle = col; o.fillText(t, x, y); o.restore(); }
+function renderS(f) { const t = f / FPSS; BASE = 1920 / 1080; g.setTransform(1, 0, 0, 1, 0, 0); g.clearRect(0, 0, 3414, 1920); g.filter = 'none'; const [cx] = shot(t, f); film7(g, f); BASE = 1920 / 1080;
+  const sx = Math.max(0, Math.min(3414 - 1080, cx * BASE - 540)); o.drawImage(big, sx, 0, 1080, 1920, 0, 0, 1080, 1920);
+  for (const p of PLAN.slice(1)) { const d = Math.abs(t - p[0]); if (d < 0.1) { o.fillStyle = `rgba(0,0,0,${0.55 * (1 - d / 0.1)})`; o.fillRect(0, 0, 1080, 1920); } }
+  if (t < 0.12) { o.fillStyle = `rgba(0,0,0,${1 - t / 0.12})`; o.fillRect(0, 0, 1080, 1920); }
+  const E = C[9] - 0.25;
+  if (t >= E) { const a = clamp((t - E) / 0.4); o.fillStyle = `rgba(0,0,0,${0.35 * a})`; o.fillRect(0, 0, 1080, 1920); o.globalAlpha = a; txt('TAPUYU', 540, 330, 140, '#ffffff'); txt('GÖRDÜ MÜ?', 540, 490, 140, '#ffd23a');
+    if (t > C[9]) { o.globalAlpha = clamp((t - C[9]) / 0.35); o.fillStyle = '#e0241c'; o.beginPath(); o.roundRect(70, 1600, 940, 170, 34); o.fill(); txt('TAM BÖLÜM', 540, 1655, 70, '#ffffff', 0.08); txt('SAYFADA 👇', 540, 1730, 70, '#ffffff', 0.08); }
+    o.globalAlpha = 1; }
+  const ch = chunks.find(([a, b]) => t >= a && t < b); if (ch && t < C[9]) txt(ch[2], 540, t < E ? 1460 : 1400, t < E ? 78 : 64, '#ffffff', 0.18);
+}
+window.SHORTR = { renderS, NS };
+</script></body></html>
