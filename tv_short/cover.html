@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="o" width="1080" height="1920"></canvas><script src="anim.js"></script><script src="scenes.js"></script><script>
+const big=document.createElement('canvas');big.width=3414;big.height=1920;const g=big.getContext('2d');KAZAK.initCanvas(big);const o=document.getElementById('o').getContext('2d');
+window.go=()=>{BASE=1920/1080;g.clearRect(0,0,3414,1920);
+ nineRoom(g,0,{z:1.25,cy:800,cx:960,dim:0.55}); tvSet(g,1060,760,0.42,3,'static'); lying(g,900,1010,0.62,NINE,{seed:500,blink:1,mouth:'flat',lookY:-0.3},0,'#5a4a6a'); tespih(g,1040,1010,0.2,0);
+ screen(g); g.save(); g.globalCompositeOperation='screen'; glow(g,(1060-960)*1.25+960,(760-800)*1.25+540,520,'rgba(160,185,240,A)',0.45); g.restore();
+ gradeL(g,'night'); screen(g); g.save(); g.globalCompositeOperation='saturation'; g.fillStyle='rgba(128,128,128,0.45)'; g.fillRect(0,0,W,H); g.restore(); film7(g,3);
+ const cx=990; o.drawImage(big,cx*BASE-540,0,1080,1920,0,0,1080,1920);
+ const T=(t,y,size,c1,c2)=>{o.save();o.textAlign='center';o.textBaseline='middle';o.lineJoin='round';o.font=`900 ${size}px "DejaVu Sans",sans-serif`;const mw=o.measureText(t).width;if(mw>1010){size*=1010/mw;o.font=`900 ${size}px "DejaVu Sans",sans-serif`;}
+  o.lineWidth=size*0.5;o.strokeStyle='#120a06';o.strokeText(t,540,y+8);o.lineWidth=size*0.3;o.strokeStyle='#ffffff';o.strokeText(t,540,y);const gr=o.createLinearGradient(0,y-size/2,0,y+size/2);gr.addColorStop(0,c1);gr.addColorStop(1,c2);o.fillStyle=gr;o.fillText(t,540,y);o.restore();};
+ T('MARŞ ÇALDI,',200,150,'#3a3a3a','#050505'); T('NENE KALKMADI…',390,130,'#ff4a3a','#b00e0e');
+ return document.getElementById('o').toDataURL('image/jpeg',0.93);};
+</script></body></html>
