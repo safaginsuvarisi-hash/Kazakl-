@@ -1,32 +1,23 @@
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Boşta mı, birde mi, geride mi?
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Yanlış seçim, arabanı sensiz yola çıkarabilir.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Bin iki yüz kiloluk bir arabayı, dik bir yokuşta yerçekimi yaklaşık iki yüz otuz beş kiloluk bir güçle aşağı çeker.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Sen uyurken de çeker, hiç yorulmaz.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Bütün yükü tek başına el freni taşır.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Teli gevşerse, araba kayar.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Vitese takınca zincir tamamlanır: tekerlek, şanzıman, debriyaj, motor.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Araba kaymak için artık motoru da çevirmek zorundadır.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Peki neden beşinci vites değil?
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Birinci viteste tekerlek bir tur dönsün diye, motor yaklaşık on beş tur dönmek zorundadır.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Beşinci viteste ise yalnızca üç tur.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Yani düşük vites, arabayı çok daha sıkı tutar.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Kural basit: Burun yukarı bakıyorsa, bir.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Burun aşağı bakıyorsa, geri.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Ama sıra önemli: Önce ayak freni, sonra el freni, en son vites.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Direksiyonu da kır; kayarsa yola değil, kaldırıma dayansın.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Otomatikte de aynı: Önce el freni, sonra pe.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|El freni arabayı tutar, vites onu yedekler.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Boşta bırakma, şansa bırakma.
-@en-US-AvaMultilingualNeural:-6Hz:+0%|Peki sen yokuşta hangi viteste bırakıyorsun? Yorumlara yaz!
-@en-US-EmmaMultilingualNeural:-6Hz:+0%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
-@en-US-EmmaMultilingualNeural:-6Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
-@en-US-EmmaMultilingualNeural:-6Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
-@de-DE-SeraphinaMultilingualNeural:-4Hz:+0%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
-@de-DE-SeraphinaMultilingualNeural:-4Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
-@de-DE-SeraphinaMultilingualNeural:-4Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
-@tr-TR-AhmetNeural:-6Hz:+0%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
-@tr-TR-AhmetNeural:-6Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
-@tr-TR-AhmetNeural:-6Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
+@tr-TR-EmelNeural:-9Hz:+2%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
+@tr-TR-EmelNeural:-7Hz:+0%|Boşta mı, birde mi, geride mi?
+@tr-TR-EmelNeural:-14Hz:-8%|Yanlış seçim, arabanı sensiz yola çıkarabilir.
+@tr-TR-EmelNeural:-11Hz:+3%|Bin iki yüz kiloluk bir arabayı, dik bir yokuşta yerçekimi yaklaşık iki yüz otuz beş kiloluk bir güçle aşağı çeker.
+@tr-TR-EmelNeural:-14Hz:-8%|Sen uyurken de çeker, hiç yorulmaz.
+@tr-TR-EmelNeural:-11Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
+@tr-TR-EmelNeural:-12Hz:-4%|Bütün yükü tek başına el freni taşır.
+@tr-TR-EmelNeural:-14Hz:-8%|Teli gevşerse, araba kayar.
+@tr-TR-EmelNeural:-10Hz:+2%|Vitese takınca zincir tamamlanır: tekerlek, şanzıman, debriyaj, motor.
+@tr-TR-EmelNeural:-11Hz:+0%|Araba kaymak için artık motoru da çevirmek zorundadır.
+@tr-TR-EmelNeural:-10Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
+@tr-TR-EmelNeural:-6Hz:+3%|Peki neden beşinci vites değil?
+@tr-TR-EmelNeural:-11Hz:+2%|Birinci viteste tekerlek bir tur dönsün diye, motor yaklaşık on beş tur dönmek zorundadır.
+@tr-TR-EmelNeural:-12Hz:-5%|Beşinci viteste ise yalnızca üç tur.
+@tr-TR-EmelNeural:-12Hz:-4%|Yani düşük vites, arabayı çok daha sıkı tutar.
+@tr-TR-EmelNeural:-9Hz:-4%|Kural basit: Burun yukarı bakıyorsa, bir.
+@tr-TR-EmelNeural:-9Hz:-4%|Burun aşağı bakıyorsa, geri.
+@tr-TR-EmelNeural:-11Hz:+0%|Ama sıra önemli: Önce ayak freni, sonra el freni, en son vites.
+@tr-TR-EmelNeural:-10Hz:+2%|Direksiyonu da kır; kayarsa yola değil, kaldırıma dayansın.
+@tr-TR-EmelNeural:-10Hz:+0%|Otomatikte de aynı: Önce el freni, sonra pe.
+@tr-TR-EmelNeural:-12Hz:-5%|El freni arabayı tutar, vites onu yedekler.
+@tr-TR-EmelNeural:-14Hz:-8%|Boşta bırakma, şansa bırakma.
+@tr-TR-EmelNeural:-6Hz:+2%|Peki sen yokuşta hangi viteste bırakıyorsun? Yorumlara yaz!
