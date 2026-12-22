@@ -1,6 +1,6 @@
-@tr-TR-EmelNeural:-9Hz:+2%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
-@tr-TR-EmelNeural:-7Hz:+0%|Boşta mı, birde mi, geride mi?
-@tr-TR-EmelNeural:-14Hz:-8%|Yanlış seçim, arabanı sensiz yola çıkarabilir.
+@tr-TR-EmelNeural:-3Hz:+10%|Araban, şu an yokuştan aşağı kayıyor!
+@tr-TR-EmelNeural:-11Hz:+0%|El freni çekiliydi. Ama vites, boştaydı!
+@tr-TR-EmelNeural:-8Hz:+2%|Onu tek bir şey tutabilirdi: Doğru vites!
 @tr-TR-EmelNeural:-11Hz:+3%|Bin iki yüz kiloluk bir arabayı, dik bir yokuşta yerçekimi yaklaşık iki yüz otuz beş kiloluk bir güçle aşağı çeker.
 @tr-TR-EmelNeural:-14Hz:-8%|Sen uyurken de çeker, hiç yorulmaz.
 @tr-TR-EmelNeural:-11Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
