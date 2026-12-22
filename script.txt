@@ -1,7 +1,22 @@
-Annesini öldürdü.
-Peşinde, onu asla bırakmayacak üç intikam tanrıçası vardı.
-Ve hayatı, bir avuç taşa bağlıydı.
-Taşlar sayıldı.
-Oylar, eşitti!
-Son oyu, bir tanrıça verecekti.
-Kararı ne oldu? Tamamı sayfada.
+@tr-TR-EmelNeural:-11Hz:+0%|Arabayı yokuşa park ettin. Vitesi nerede bırakırsın?
+@tr-TR-EmelNeural:-11Hz:+0%|Boşta mı, birde mi, geride mi?
+@tr-TR-EmelNeural:-11Hz:+0%|Yanlış seçim, arabanı sensiz yola çıkarabilir.
+@tr-TR-EmelNeural:-11Hz:+0%|Bin iki yüz kiloluk bir arabayı, dik bir yokuşta yerçekimi yaklaşık iki yüz otuz beş kiloluk bir güçle aşağı çeker.
+@tr-TR-EmelNeural:-11Hz:+0%|Sen uyurken de çeker, hiç yorulmaz.
+@tr-TR-EmelNeural:-11Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
+@tr-TR-EmelNeural:-11Hz:+0%|Bütün yükü tek başına el freni taşır.
+@tr-TR-EmelNeural:-11Hz:+0%|Teli gevşerse, araba kayar.
+@tr-TR-EmelNeural:-11Hz:+0%|Vitese takınca zincir tamamlanır: tekerlek, şanzıman, debriyaj, motor.
+@tr-TR-EmelNeural:-11Hz:+0%|Araba kaymak için artık motoru da çevirmek zorundadır.
+@tr-TR-EmelNeural:-11Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
+@tr-TR-EmelNeural:-11Hz:+0%|Peki neden beşinci vites değil?
+@tr-TR-EmelNeural:-11Hz:+0%|Birinci viteste tekerlek bir tur dönsün diye, motor yaklaşık on beş tur dönmek zorundadır.
+@tr-TR-EmelNeural:-11Hz:+0%|Beşinci viteste ise yalnızca üç tur.
+@tr-TR-EmelNeural:-11Hz:+0%|Yani düşük vites, arabayı çok daha sıkı tutar.
+@tr-TR-EmelNeural:-11Hz:+0%|Kural basit: Burun yukarı bakıyorsa, bir.
+@tr-TR-EmelNeural:-11Hz:+0%|Burun aşağı bakıyorsa, geri.
+@tr-TR-EmelNeural:-11Hz:+0%|Ama sıra önemli: Önce ayak freni, sonra el freni, en son vites.
+@tr-TR-EmelNeural:-11Hz:+0%|Direksiyonu da kır; kayarsa yola değil, kaldırıma dayansın.
+@tr-TR-EmelNeural:-11Hz:+0%|Otomatikte de aynı: Önce el freni, sonra pe.
+@tr-TR-EmelNeural:-11Hz:+0%|El freni arabayı tutar, vites onu yedekler.
+@tr-TR-EmelNeural:-11Hz:+0%|Boşta bırakma, şansa bırakma.
