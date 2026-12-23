@@ -4,6 +4,9 @@ on:
     branches: [edge-tts]
     paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
   workflow_dispatch:
+concurrency:
+  group: tts
+  cancel-in-progress: false
 permissions:
   contents: write
 jobs:
@@ -28,6 +31,9 @@ jobs:
       - name: Commit audio back
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
+          mkdir -p /tmp/o && cp -r out out_ses* /tmp/o/ 2>/dev/null || true
+          git fetch -q origin edge-tts && git reset -q --hard origin/edge-tts
+          rm -rf out out_ses* && cp -r /tmp/o/* .
           git add -A out; git add -A out_ses* 2>/dev/null || true
           git diff --cached --quiet && exit 0
-          git commit -m "voice output"; git pull --rebase; git push
+          git commit -m "voice output" && git push
