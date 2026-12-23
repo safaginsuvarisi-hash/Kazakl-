@@ -52,5 +52,9 @@ json.dump({'fps': FPS, 'duration': round(len(ham) / SR, 3), 'sentences': timings
 AF = ('aresample=48000:resampler=soxr,equalizer=f=200:t=h:w=200:g=2,equalizer=f=3000:t=q:w=1.2:g=1,'
       'aexciter=amount=0.6:drive=4:blend=0:freq=8000:ceil=18000,aecho=0.9:0.6:24|41:0.12|0.07,highpass=f=70,'
       'deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=140:makeup=2,alimiter=limit=0.89')
+if os.environ.get('SOFT'):  # klon ses için: exciter/eko yok (metalik tınıyı büyütüyorlar), yumuşak üst bant
+    AF = ('aresample=48000:resampler=soxr,afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=2,'
+          'equalizer=f=4200:t=q:w=1.5:g=-2.5,equalizer=f=7500:t=q:w=1:g=-2,lowpass=f=10500,'
+          'deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2:attack=10:release=160:makeup=2,alimiter=limit=0.89')
 subprocess.run(['ffmpeg', '-y', '-v', 'error', '-i', 'ham.wav', '-af', AF, '-ar', '44100', '-b:a', '256k', f'{NAME}.mp3'], check=True)
 print(f'{len(lines)} cümle, {len(ham) / SR:.1f} sn -> ham.wav, {NAME}.mp3, timings.json')

@@ -54,14 +54,29 @@ for s in srcs:
     w = f'{tmp}/{os.path.basename(s)[:-4]}.wav'
     sh('ffmpeg', '-v', 'error', '-y', '-i', s, '-ac', '1', '-ar', str(SR), w)
     wavs.append(w)
-src_se = conv.extract_se(wavs)
+cal = []
+if os.path.exists('ref/base.conf') and os.path.exists('ref/kalibrasyon.txt'):
+    for j, l in enumerate([l.strip() for l in open('ref/kalibrasyon.txt', encoding='utf-8') if l.strip()]):
+        m = f'{tmp}/cal{j:02d}.mp3'; w = m[:-4] + '.wav'
+        for k in range(5):
+            if subprocess.run(['edge-tts', '--voice', voice, f'--pitch={pitch}', f'--rate={rate}', '--text', l, '--write-media', m]).returncode == 0: break
+            time.sleep(3 * (k + 1))
+        sh('ffmpeg', '-v', 'error', '-y', '-i', m, '-ac', '1', '-ar', str(SR), w); cal.append(w)
+src_se = conv.extract_se(wavs + cal)
 
-os.makedirs('out_ses', exist_ok=True)
-for f in glob.glob('out_ses/*'):
-    os.remove(f)
-for w in wavs:
-    name = os.path.basename(w)[:-4]
-    o = f'{tmp}/{name}_ses.wav'
-    conv.convert(audio_src_path=w, src_se=src_se, tgt_se=tgt_se, output_path=o, tau=TAU)
-    sh('ffmpeg', '-v', 'error', '-y', '-i', o, '-ar', '24000', '-b:a', '128k', f'out_ses/{name}.mp3')
-    print('ok', name)
+# TAU: base.conf 4. alan; deneme için ref/taus.txt (ör. 0.5 0.7 0.9) -> out_ses_05/ ...
+if os.path.exists('ref/base.conf') and len(open('ref/base.conf').read().split()) > 3:
+    TAU = float(open('ref/base.conf').read().split()[3])
+targets = [('out_ses', TAU)]
+if os.path.exists('ref/taus.txt'):
+    targets = [(f'out_ses_{t.replace(".", "")[:2]}', float(t)) for t in open('ref/taus.txt').read().split()]
+for d in glob.glob('out_ses*'):
+    for f in glob.glob(f'{d}/*'): os.remove(f)
+for d, tau in targets:
+    os.makedirs(d, exist_ok=True)
+    for w in wavs:
+        name = os.path.basename(w)[:-4]
+        o = f'{tmp}/{name}_ses.wav'
+        conv.convert(audio_src_path=w, src_se=src_se, tgt_se=tgt_se, output_path=o, tau=tau)
+        sh('ffmpeg', '-v', 'error', '-y', '-i', o, '-ar', '24000', '-b:a', '192k', f'{d}/{name}.mp3')
+    print('ok', d, tau)
