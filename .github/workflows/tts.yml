@@ -20,6 +20,7 @@ jobs:
       - name: Clone voice (OpenVoice V2)
         if: hashFiles('ref/ses.*') != ''
         run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
           pip install "numpy<2" librosa==0.10.1 soundfile pydub eng_to_ipa inflect unidecode pypinyin cn2an jieba langid huggingface_hub
           pip install --no-deps git+https://github.com/myshell-ai/OpenVoice.git
