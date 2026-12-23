@@ -75,7 +75,8 @@ for d in glob.glob('out_ses*'):
     for f in glob.glob(f'{d}/*'): os.remove(f)
 for d, tau in targets:
     os.makedirs(d, exist_ok=True)
-    for w in wavs:
+    SH,NS=int(os.environ.get('SHARD','0')),int(os.environ.get('SHARDS','1'))  # paralel parçalar; renk vektörü hepsinde aynı
+    for w in wavs[SH::NS]:
         name = os.path.basename(w)[:-4]
         o = f'{tmp}/{name}_ses.wav'
         conv.convert(audio_src_path=w, src_se=src_se, tgt_se=tgt_se, output_path=o, tau=tau)

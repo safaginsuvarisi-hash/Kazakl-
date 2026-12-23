@@ -10,30 +10,44 @@ concurrency:
 permissions:
   contents: write
 jobs:
-  tts:
+  klon:
     runs-on: ubuntu-latest
+    strategy:
+      matrix:
+        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with:
           python-version: '3.10'
-      - run: pip install edge-tts
-      - name: Synthesize
-        run: bash synth.sh
-      - name: Clone voice (OpenVoice V2)
-        if: hashFiles('ref/ses.*') != ''
+      - name: Kur
         run: |
+          pip install edge-tts
           sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
           pip install torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
           pip install "numpy<2" librosa==0.10.1 soundfile pydub eng_to_ipa inflect unidecode pypinyin cn2an jieba langid huggingface_hub
           pip install --no-deps git+https://github.com/myshell-ai/OpenVoice.git
-          python clone.py
-      - name: Commit audio back
-        run: |
+      - name: Klonla
+        env:
+          SHARD: ${{ matrix.shard }}
+          SHARDS: 6
+        run: python clone.py
+      - uses: actions/upload-artifact@v4
+        with:
+          name: ses-${{ matrix.shard }}
+          path: out_ses/*.mp3
+  topla:
+    needs: klon
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with:
+          pattern: ses-*
+          merge-multiple: true
+          path: /tmp/o
+      - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          mkdir -p /tmp/o && cp -r out out_ses* /tmp/o/ 2>/dev/null || true
-          git fetch -q origin yanlis-vites && git reset -q --hard origin/yanlis-vites
-          rm -rf out out_ses* && cp -r /tmp/o/* .
-          git add -A out; git add -A out_ses* 2>/dev/null || true
-          git diff --cached --quiet && exit 0
+          rm -rf out_ses && mkdir out_ses && cp /tmp/o/*.mp3 out_ses/
+          git add -A out_ses && git diff --cached --quiet && exit 0
           git commit -m "voice output" && git push
