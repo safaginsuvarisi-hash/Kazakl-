@@ -1,0 +1,17 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="c" width="1920" height="1080"></canvas><script src="anim.js"></script><script>
+const c=document.getElementById('c');KAZAK.initCanvas(c);const g=c.getContext('2d');BASE=1;const f=40;
+window.go=()=>{ g.setTransform(1,0,0,1,0,0);g.clearRect(0,0,1920,1080);
+ shopInt(g,f,{car:'murat',z:1.0,cx:760,cy:560,pit:1});
+ const bob=-8; PP(g,300,1040,0.62,KALFA,{seed:601,blink:0.6,mouth:'smile',brows:'angry',lookX:0.8,headDy:bob,armR:[160,-150]},f); PP(g,500,1040,0.5,BEKIR,{seed:5,blink:0.7,mouth:'smile',lookX:0.8,headDy:bob},f); PP(g,640,1046,0.47,HUSO,{seed:6,blink:0.7,mouth:'smile',lookX:0.8,headDy:bob},f);
+ wrench(g,180,880,110,-0.6);
+ gradeL(g,'day');
+ screen(g); let vg=g.createRadialGradient(1300,560,200,1300,560,1100); vg.addColorStop(0,'rgba(0,0,0,0)'); vg.addColorStop(1,'rgba(10,4,2,0.55)'); g.fillStyle=vg; g.fillRect(0,0,W,H);
+ screen(g); V(g,2.3,1150,700); const PB={...BOYB,skin:'#f4efe6',topCol:OILK}; PP(g,1400,1080,0.62,PB,{seed:1,blink:0,mouth:'o',open:0.2,brows:'worry',wet:true,lookX:-0.5,lookY:0},f);
+ // oil on face/hair: face center in screen ≈ ((1400-1150)*2.3+960, (1080-420*0.62-700)*2.3+540)
+ const fx=(1400-1150)*2.3+960, fy=(1080-420*0.62-700)*2.3+540; oilFace(g,fx,fy-55,165*0.62*2.3*0.8,0.55,0);
+ film7(g,f);
+ const T=(t,x,y,size,c1,c2)=>{g.save();g.setTransform(1,0,0,1,0,0);g.textAlign='left';g.textBaseline='middle';g.lineJoin='round';g.font=`900 ${size}px "DejaVu Sans",sans-serif`;
+  g.lineWidth=size*0.42;g.strokeStyle='#120a06';g.strokeText(t,x,y+8);g.lineWidth=size*0.26;g.strokeStyle='#ffffff';g.strokeText(t,x,y);const gr=g.createLinearGradient(0,y-size/2,0,y+size/2);gr.addColorStop(0,c1);gr.addColorStop(1,c2);g.fillStyle=gr;g.fillText(t,x,y);g.restore();};
+ T('SANAYİDE',50,130,120,'#3a3a3a','#050505'); T('İLK GÜNÜM…',50,300,130,'#ff4a3a','#b00e0e');
+ window.out=c.toDataURL('image/jpeg',0.92);};
+</script></body></html>
