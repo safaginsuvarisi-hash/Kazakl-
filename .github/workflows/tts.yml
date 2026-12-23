@@ -2,7 +2,8 @@ name: edge-tts
 on:
   push:
     branches: [edge-tts]
-    paths: [script.txt, synth.sh, .github/workflows/tts.yml]
+    paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
+  workflow_dispatch:
 permissions:
   contents: write
 jobs:
@@ -10,10 +11,20 @@ jobs:
     runs-on: ubuntu-latest
     steps:
       - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with:
+          python-version: '3.10'
       - run: pip install edge-tts
       - name: Synthesize
         run: bash synth.sh
+      - name: Clone voice (OpenVoice V2)
+        if: hashFiles('ref/ses.*') != ''
+        run: |
+          pip install torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+          pip install "numpy<2" librosa==0.10.1 soundfile pydub eng_to_ipa inflect unidecode pypinyin cn2an jieba langid huggingface_hub
+          pip install --no-deps git+https://github.com/myshell-ai/OpenVoice.git
+          python clone.py
       - name: Commit audio back
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -A out && git commit -m "voice output" && git push
+          git add -A out out_ses 2>/dev/null; git add -A out && git commit -m "voice output" && git push
