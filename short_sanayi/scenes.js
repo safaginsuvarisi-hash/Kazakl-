@@ -1,0 +1,26 @@
+const USTA = Object.assign({}, BABA, { topCol: '#3a4a6a', botCol: '#3a4a6a', hairCol: '#5a5a5a', cap: '#2e2e34', mustache: true });
+function sanayiFront(ctx, f, o = {}) { sky(ctx, '#8e9ab0', '#d8d8dc'); V(ctx, o.z ?? 1, o.cx ?? 960, o.cy ?? 540);
+  ctx.fillStyle = '#5c544c'; ctx.fillRect(-900, 330, 3700, 760); for (let i = 0; i < 40; i++) { rr(ctx, -900 + i * 95, 300, 90, 60, 4); fs(ctx, i % 2 ? '#7a7e84' : '#6a6e74', 3); }
+  ctx.fillStyle = '#eef2f6'; ctx.fillRect(-900, 290, 3700, 18);
+  for (const bx of [-500, 760, 2000]) { rr(ctx, bx, 560, 580, 500, 4); fs(ctx, '#1e1a18', 6); rr(ctx, bx, 450, 580, 90, 6); fs(ctx, '#e8c23a', 6); ctx.fillStyle = '#2a2420'; ctx.font = '900 54px "DejaVu Sans"'; ctx.textAlign = 'center'; ctx.textBaseline = 'middle'; ctx.fillText(bx === 760 ? 'OTO TAMİR' : bx < 0 ? 'KAPORTA' : 'LASTİKÇİ', bx + 290, 497); }
+  // car rear inside
+  rr(ctx, 860, 760, 380, 230, 40); fs(ctx, '#8a3a2e', 6); rr(ctx, 900, 790, 300, 80, 12); fs(ctx, '#2e3a4a', 4); for (const x of [900, 1160]) { rr(ctx, x, 900, 50, 26, 6); fs(ctx, '#e89a3a', 3); } for (const x of [920, 1180]) { ctx.beginPath(); ctx.ellipse(x, 1000, 48, 48, 0, 0, 7); fs(ctx, '#151515', 5); }
+  // bulb
+  ctx.beginPath(); ctx.moveTo(1050, 560); ctx.lineTo(1050, 640); ctx.strokeStyle = '#111'; ctx.lineWidth = 3; ctx.stroke(); circ(ctx, 1050, 655, 16); fs(ctx, '#ffe6a0', 3);
+  // tires stack + barrel + oil stains
+  for (let i = 0; i < 5; i++) { ell(ctx, 1520, 1040 - i * 46, 110, 30); fs(ctx, '#1c1c1e', 5); ell(ctx, 1520, 1040 - i * 46, 50, 13); fs(ctx, '#3a3a3c', 3); }
+  rr(ctx, 560, 880, 130, 180, 10); fs(ctx, '#2f5a8a', 6); for (const y of [930, 1010]) { rr(ctx, 556, y, 138, 10, 3); fs(ctx, '#1e3a5a', 0); }
+  ctx.fillStyle = '#7a7470'; ctx.fillRect(-900, 1060, 3700, 600); ctx.fillStyle = 'rgba(230,234,240,0.85)'; for (let i = 0; i < 30; i++) { ctx.beginPath(); ctx.ellipse(-800 + i * 130 + (i % 3) * 30, 1080 + (i % 4) * 30, 90, 14, 0, 0, 7); ctx.fill(); }
+  ctx.fillStyle = 'rgba(20,16,30,0.55)'; for (const [x, y, r] of [[1000, 1120, 120], [700, 1180, 70], [1350, 1140, 90]]) { ctx.beginPath(); ctx.ellipse(x, y, r, r * 0.22, 0, 0, 7); ctx.fill(); }
+}
+const SC = {
+ uyan: (ctx, f, k, p) => { RM(ctx, f, 0.6, { fire: 0.3 }); V(ctx, 1.5, 960, 760); lying(ctx, 880, 990, 0.62, BOYB, { seed: 1, blink: k < 20 ? 1 : blinkAt(f, 1), mouth: 'flat', brows: 'worry', lookX: 0.6, lookY: -0.4 }, f, '#7a5a6a'); PP(ctx, 1100, 1000, 0.62, KUMA, { seed: 400, blink: 0, mouth: 'flat', brows: 'angry', lookX: -0.6, lookY: 0.4, armR: [60, -260] }, f); lantern(ctx, 1170, 760, 0.3, f, 1); lanternGlow(ctx, (1170 - 960) * 1.5 + 960, (760 - 760) * 1.5 + 540, 0.4); },
+ bohca: (ctx, f, k, p) => { RM(ctx, f, 0.45, { fire: 0.5 }); V(ctx, 1.6, 960, 760); PP(ctx, 960, 1000, 0.62, KUMA, { seed: 400, blink: 0, mouth: 'smile', brows: 'angry', lookX: 0.5, lookY: 0.6, armR: [120, -120], armL: [-120, -120] }, f); bohca(ctx, 960, 980, 0.32, 0); },
+ kuma: (ctx, f, k, p) => { kumaCU(ctx, f, p, { mouth: talkM(f), lookX: 0.5, lookY: 0.3 }, () => RM(ctx, f, 0.4, { fire: 0.5 }), 2.4, 2.6); sinsi(ctx, 960, 470 + lerp(0, 30, p), 330 * lerp(2.4, 2.6, p) / 2.4, 1); },
+ baba: (ctx, f, k, p) => CU(ctx, f, p, BABAK, 90, { mouth: 'flat', brows: 'worry', lookX: -0.4, lookY: 0.6, blink: blinkAt(f, 90) }, () => RM(ctx, f, 0.4, { fire: 0.5 }), 960, 2.2, 2.4),
+ anne: (ctx, f, k, p) => { haladoor(ctx, f, 1.2, 960, 700, { dawn: 1 }); V(ctx, 1.2, 960, 700); PP(ctx, 960, 1000, 0.6, ANNES, { seed: 300, blink: 1, mouth: 'flat', brows: 'worry', wet: true, lookY: 0.6, armR: [40, -330], armL: [-40, -330] }, f); const t = clamp(k / 90); PP(ctx, lerp(760, 560, t), 1110, 0.5, BABAK, { seed: 90, walk: f * 0.15, blink: blinkAt(f, 90), mouth: 'flat', lookX: -0.8 }, f); PP(ctx, lerp(880, 680, t), 1120, 0.4, BOYB, { seed: 1, walk: f * 0.15, blink: blinkAt(f, 1), mouth: 'flat', brows: 'worry', wet: true, lookX: 0.8, bundle: true }, f); },
+ dukkan: (ctx, f, k, p) => { sanayiFront(ctx, f, { z: 1.05, cx: 960, cy: 600 }); PP(ctx, 900, 1110, 0.62, BABAK, { seed: 90, blink: blinkAt(f, 90), mouth: 'flat', lookX: 0.6 }, f); PP(ctx, 1080, 1120, 0.48, BOYB, { seed: 1, blink: blinkAt(f, 1), mouth: 'flat', brows: 'worry', lookX: -0.5, lookY: -0.3, bundle: true }, f); PP(ctx, 1280, 1100, 0.62, USTA, { seed: 600, blink: blinkAt(f, 600), mouth: 'flat', lookX: -0.7, lookY: 0.3 }, f); },
+ usta: (ctx, f, k, p) => CU(ctx, f, p, USTA, 600, { mouth: k > 40 ? talkM(f) : 'flat', brows: 'worry', lookX: -0.3, lookY: 0.6, blink: blinkAt(f, 600) }, () => sanayiFront(ctx, f, { z: 1.4, cx: 1050, cy: 700 }), 960, 2.2, 2.4),
+ gidis: (ctx, f, k, p) => { sanayiFront(ctx, f, { z: 1.1, cx: 1000, cy: 600 }); const t = clamp(k / 75); PP(ctx, lerp(900, 380, t), 1110, 0.62, BABAK, { seed: 90, walk: f * 0.15, blink: blinkAt(f, 90), mouth: 'flat', lookX: -0.9 }, f); PP(ctx, 1080, 1120, 0.48, BOYB, { seed: 1, blink: blinkAt(f, 1), mouth: 'flat', brows: 'worry', wet: true, lookX: -0.9, lookY: -0.2, bundle: true }, f); PP(ctx, 1290, 1100, 0.62, USTA, { seed: 600, blink: blinkAt(f, 600), mouth: 'flat', lookX: -0.6, lookY: 0.4 }, f); },
+ son: (ctx, f, k, p) => CU(ctx, f, p, BOYB, 1, { mouth: 'flat', brows: 'worry', wet: true, lookX: -0.4, lookY: -0.1, blink: blinkAt(f, 1) }, () => sanayiFront(ctx, f, { z: 1.4, cx: 1000, cy: 700 }), 960, 2.2, 2.6),
+};

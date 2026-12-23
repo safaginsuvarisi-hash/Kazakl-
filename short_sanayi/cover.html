@@ -1,0 +1,12 @@
+<!DOCTYPE html><html><head><meta charset="utf-8"></head><body><canvas id="o" width="1080" height="1920"></canvas><script src="anim.js"></script><script src="scenes.js"></script><script>
+const big=document.createElement('canvas');big.width=3414;big.height=1920;const g=big.getContext('2d');KAZAK.initCanvas(big);const o=document.getElementById('o').getContext('2d');
+window.go=()=>{BASE=1920/1080;g.clearRect(0,0,3414,1920);
+ sanayiFront(g,0,{z:1.15,cx:1000,cy:620}); PP(g,820,1110,0.6,BABAK,{seed:90,walk:2,blink:0,mouth:'flat',lookX:-0.9},0); PP(g,1200,1100,0.62,USTA,{seed:600,blink:0,mouth:'flat',brows:'worry',lookX:-0.6,lookY:0.3},0);
+ PP(g,1060,1330,0.95,BOYB,{seed:1,blink:0,mouth:'flat',brows:'worry',wet:true,lookX:-0.4,lookY:-0.1,bundle:true},0); screen(g);
+ gradeL(g,'day'); screen(g); g.save(); g.globalCompositeOperation='saturation'; g.fillStyle='rgba(128,128,128,0.15)'; g.fillRect(0,0,W,H); g.restore(); film7(g,3);
+ const cx=980; o.drawImage(big,cx*BASE-540,0,1080,1920,0,0,1080,1920);
+ const T=(t,y,size,c1,c2)=>{o.save();o.textAlign='center';o.textBaseline='middle';o.lineJoin='round';o.font=`900 ${size}px "DejaVu Sans",sans-serif`;const mw=o.measureText(t).width;if(mw>1010){size*=1010/mw;o.font=`900 ${size}px "DejaVu Sans",sans-serif`;}
+  o.lineWidth=size*0.5;o.strokeStyle='#120a06';o.strokeText(t,540,y+8);o.lineWidth=size*0.3;o.strokeStyle='#ffffff';o.strokeText(t,540,y);const gr=o.createLinearGradient(0,y-size/2,0,y+size/2);gr.addColorStop(0,c1);gr.addColorStop(1,c2);o.fillStyle=gr;o.fillText(t,540,y);o.restore();};
+ T('BENİ SANAYİYE',200,120,'#3a3a3a','#050505'); T('VERDİLER…',380,150,'#ff4a3a','#b00e0e');
+ return document.getElementById('o').toDataURL('image/jpeg',0.93);};
+</script></body></html>
