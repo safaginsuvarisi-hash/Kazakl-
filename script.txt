@@ -1,23 +1,15 @@
-@tr-TR-EmelNeural:-3Hz:+10%|Araban, şu an yokuştan aşağı kayıyor!
-@tr-TR-EmelNeural:-11Hz:+0%|El freni çekiliydi. Ama vites, boştaydı!
-@tr-TR-EmelNeural:-8Hz:+2%|Onu tek bir şey tutabilirdi: Doğru vites!
-@tr-TR-EmelNeural:-11Hz:+3%|Bin iki yüz kiloluk bir arabayı, dik bir yokuşta yerçekimi yaklaşık iki yüz otuz beş kiloluk bir güçle aşağı çeker.
-@tr-TR-EmelNeural:-14Hz:-8%|Sen uyurken de çeker, hiç yorulmaz.
-@tr-TR-EmelNeural:-11Hz:+0%|Vites boştaysa, tekerlekle motorun bağı kopuktur.
-@tr-TR-EmelNeural:-12Hz:-4%|Bütün yükü tek başına el freni taşır.
-@tr-TR-EmelNeural:-14Hz:-8%|Teli gevşerse, araba kayar.
-@tr-TR-EmelNeural:-10Hz:+2%|Vitese takınca zincir tamamlanır: tekerlek, şanzıman, debriyaj, motor.
-@tr-TR-EmelNeural:-11Hz:+0%|Araba kaymak için artık motoru da çevirmek zorundadır.
-@tr-TR-EmelNeural:-10Hz:+0%|Motorun içinde sıkışan hava, ucu kapalı bir şırınga gibi direnir.
-@tr-TR-EmelNeural:-6Hz:+3%|Peki neden beşinci vites değil?
-@tr-TR-EmelNeural:-11Hz:+2%|Birinci viteste tekerlek bir tur dönsün diye, motor yaklaşık on beş tur dönmek zorundadır.
-@tr-TR-EmelNeural:-12Hz:-5%|Beşinci viteste ise yalnızca üç tur.
-@tr-TR-EmelNeural:-12Hz:-4%|Yani düşük vites, arabayı çok daha sıkı tutar.
-@tr-TR-EmelNeural:-9Hz:-4%|Kural basit: Burun yukarı bakıyorsa, bir.
-@tr-TR-EmelNeural:-9Hz:-4%|Burun aşağı bakıyorsa, geri.
-@tr-TR-EmelNeural:-11Hz:+0%|Ama sıra önemli: Önce ayak freni, sonra el freni, en son vites.
-@tr-TR-EmelNeural:-10Hz:+2%|Direksiyonu da kır; kayarsa yola değil, kaldırıma dayansın.
-@tr-TR-EmelNeural:-10Hz:+0%|Otomatikte de aynı: Önce el freni, sonra pe.
-@tr-TR-EmelNeural:-12Hz:-5%|El freni arabayı tutar, vites onu yedekler.
-@tr-TR-EmelNeural:-14Hz:-8%|Boşta bırakma, şansa bırakma.
-@tr-TR-EmelNeural:-6Hz:+2%|Peki sen yokuşta hangi viteste bırakıyorsun? Yorumlara yaz!
+@tr-TR-EmelNeural:-3Hz:+8%|Dur! Motorunu korumuyorsun, yıpratıyorsun!
+@tr-TR-EmelNeural:-9Hz:+3%|On dakikadır çalışıyor. Ama araba, bir metre bile gitmedi!
+@tr-TR-EmelNeural:-10Hz:+0%|Bu alışkanlık, dedenin arabasından kaldı.
+@tr-TR-EmelNeural:-10Hz:+2%|Eski karbüratörlü motor, soğukta tekler, dururdu. Isıtmak şarttı.
+@tr-TR-EmelNeural:-9Hz:+0%|Bugünkü motorda, yakıtı bilgisayar ayarlıyor.
+@tr-TR-EmelNeural:-10Hz:+2%|Benzinli motor soğukken, içeriye fazladan yakıt püskürtülür.
+@tr-TR-EmelNeural:-11Hz:+0%|O yakıtın bir kısmı, silindir duvarındaki yağı yıkar.
+@tr-TR-EmelNeural:-14Hz:-7%|Yağ azalırsa, metal metale sürtünür.
+@tr-TR-EmelNeural:-10Hz:+2%|Üstelik rölantide motor, çok yavaş ısınır.
+@tr-TR-EmelNeural:-8Hz:+0%|Yürüyünce ısınırsın ya, motor da öyle: Yola çıkınca ısınır.
+@tr-TR-EmelNeural:-9Hz:+2%|Her sabah on dakika, bir kışta yaklaşık on beş litre yakıt demek!
+@tr-TR-EmelNeural:-9Hz:-3%|Çalıştır. Otuz saniye bekle. Camların temizse, yola çık.
+@tr-TR-EmelNeural:-11Hz:+0%|İlk dakikalarda gaza yüklenme. Motor ısınana kadar, sakin sür.
+@tr-TR-EmelNeural:-13Hz:-5%|Ve sakın, kapalı garajda çalıştırma! Egzozdaki kokusuz gaz, öldürür.
+@tr-TR-EmelNeural:-6Hz:+2%|Peki sen kaç dakika ısıtıyorsun? Yorumlara yaz!
