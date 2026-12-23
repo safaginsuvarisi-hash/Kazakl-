@@ -1,11 +1,11 @@
 name: edge-tts
 on:
   push:
-    branches: [edge-tts]
+    branches: [yanlis-vites]
     paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
   workflow_dispatch:
 concurrency:
-  group: tts
+  group: tts-yanlis-vites
   cancel-in-progress: false
 permissions:
   contents: write
@@ -32,7 +32,7 @@ jobs:
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
           mkdir -p /tmp/o && cp -r out out_ses* /tmp/o/ 2>/dev/null || true
-          git fetch -q origin edge-tts && git reset -q --hard origin/edge-tts
+          git fetch -q origin yanlis-vites && git reset -q --hard origin/yanlis-vites
           rm -rf out out_ses* && cp -r /tmp/o/* .
           git add -A out; git add -A out_ses* 2>/dev/null || true
           git diff --cached --quiet && exit 0
