@@ -2,7 +2,13 @@
 OpenVoice V2 tone color converter (MIT lisansı). Ayar: TAU (0.0-1.0, düşük = sana daha çok benzer, yüksek = daha temiz/stabil)."""
 import glob, os, subprocess, tempfile, time
 from huggingface_hub import snapshot_download
-from openvoice.api import ToneColorConverter
+from openvoice.api import ToneColorConverter, OpenVoiceBaseClass
+
+class TCC(ToneColorConverter):  # filigransız (wavmark gerekmez)
+    def __init__(self, cfg, device='cpu'):
+        OpenVoiceBaseClass.__init__(self, cfg, device=device)
+        self.watermark_model = None
+        self.version = getattr(self.hps, '_version_', 'v1')
 
 TAU = float(os.environ.get('TAU', '0.3'))
 SR = 22050
@@ -22,7 +28,7 @@ sh('ffmpeg', '-v', 'error', '-y', '-i', f'{tmp}/ref.wav', '-f', 'segment', '-seg
 ref_parts = sorted(glob.glob(f'{tmp}/refpart_*.wav'))
 
 ck = snapshot_download('myshell-ai/OpenVoiceV2', allow_patterns=['converter/*'])
-conv = ToneColorConverter(f'{ck}/converter/config.json', device='cpu', enable_watermark=False)
+conv = TCC(f'{ck}/converter/config.json', device='cpu')
 conv.load_ckpt(f'{ck}/converter/checkpoint.pth')
 
 tgt_se = conv.extract_se(ref_parts)
