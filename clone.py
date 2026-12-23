@@ -1,6 +1,6 @@
 """Sesini klonla: out/lNN.mp3 (Edge TTS) dosyalarının ses rengini ref/ses.* kaydına çevirir -> out_ses/lNN.mp3
 OpenVoice V2 tone color converter (MIT lisansı). Ayar: TAU (0.0-1.0, düşük = sana daha çok benzer, yüksek = daha temiz/stabil)."""
-import glob, os, subprocess, tempfile
+import glob, os, subprocess, tempfile, time
 from huggingface_hub import snapshot_download
 from openvoice.api import ToneColorConverter
 
@@ -27,7 +27,22 @@ conv.load_ckpt(f'{ck}/converter/checkpoint.pth')
 
 tgt_se = conv.extract_se(ref_parts)
 
+# Temel ses: ref/base.conf (VOICE PITCH RATE) varsa metin o sesle yeniden okunur; yoksa out/ kullanılır.
+# Metin: ref/metin.txt varsa o (deneme için), yoksa script.txt.
 srcs = sorted(glob.glob('out/l*.mp3'))
+if os.path.exists('ref/base.conf'):
+    voice, pitch, rate = open('ref/base.conf').read().split()[:3]
+    txt = 'ref/metin.txt' if os.path.exists('ref/metin.txt') else 'script.txt'
+    lines = [l.strip() for l in open(txt, encoding='utf-8') if l.strip()]
+    lines = [l.split('|', 1)[1] if l.startswith('@') and '|' in l else l for l in lines]
+    srcs = []
+    for i, l in enumerate(lines, 1):
+        m = f'{tmp}/l{i:02d}.mp3'
+        for k in range(5):
+            if subprocess.run(['edge-tts', '--voice', voice, f'--pitch={pitch}', f'--rate={rate}', '--text', l, '--write-media', m]).returncode == 0: break
+            time.sleep(3 * (k + 1))
+        srcs.append(m)
+        print('base', i, l[:40])
 wavs = []
 for s in srcs:
     w = f'{tmp}/{os.path.basename(s)[:-4]}.wav'
