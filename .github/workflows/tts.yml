@@ -27,4 +27,6 @@ jobs:
       - name: Commit audio back
         run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -A out out_ses 2>/dev/null; git add -A out && git commit -m "voice output" && git push
+          git add -A out; if [ -d out_ses ]; then git add -A out_ses; fi
+          git diff --cached --quiet && exit 0
+          git commit -m "voice output"; git pull --rebase; git push
