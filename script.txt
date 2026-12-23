@@ -1,15 +1,10 @@
-@tr-TR-EmelNeural:-3Hz:+8%|Dur! Motorunu korumuyorsun, yıpratıyorsun!
-@tr-TR-EmelNeural:-9Hz:+3%|On dakikadır çalışıyor. Ama araba, bir metre bile gitmedi!
-@tr-TR-EmelNeural:-10Hz:+0%|Bu alışkanlık, dedenin arabasından kaldı.
-@tr-TR-EmelNeural:-10Hz:+2%|Eski karbüratörlü motor, soğukta tekler, dururdu. Isıtmak şarttı.
-@tr-TR-EmelNeural:-9Hz:+0%|Bugünkü motorda, yakıtı bilgisayar ayarlıyor.
-@tr-TR-EmelNeural:-10Hz:+2%|Benzinli motor soğukken, içeriye fazladan yakıt püskürtülür.
-@tr-TR-EmelNeural:-11Hz:+0%|O yakıtın bir kısmı, silindir duvarındaki yağı yıkar.
-@tr-TR-EmelNeural:-14Hz:-7%|Yağ azalırsa, metal metale sürtünür.
-@tr-TR-EmelNeural:-10Hz:+2%|Üstelik rölantide motor, çok yavaş ısınır.
-@tr-TR-EmelNeural:-8Hz:+0%|Yürüyünce ısınırsın ya, motor da öyle: Yola çıkınca ısınır.
-@tr-TR-EmelNeural:-9Hz:+2%|Her sabah on dakika, bir kışta yaklaşık on beş litre yakıt demek!
-@tr-TR-EmelNeural:-9Hz:-3%|Çalıştır. Otuz saniye bekle. Camların temizse, yola çık.
-@tr-TR-EmelNeural:-11Hz:+0%|İlk dakikalarda gaza yüklenme. Motor ısınana kadar, sakin sür.
-@tr-TR-EmelNeural:-13Hz:-5%|Ve sakın, kapalı garajda çalıştırma! Egzozdaki kokusuz gaz, öldürür.
-@tr-TR-EmelNeural:-6Hz:+2%|Peki sen kaç dakika ısıtıyorsun? Yorumlara yaz!
+Kazaklı Çocuk'u o sabah gün doğmadan uyandırdılar.
+Kuma, bohçasını çoktan hazırlamıştı.
+"Okumuyor, boş geziyor. Kasabadaki sanayide çırak arıyorlarmış."
+Babası tek kelime etmedi.
+Annesi kapının ağzında, yüzünü yemenisine sakladı.
+Kasabada babası onu yağ kokulu bir dükkânın önüne bıraktı.
+Usta, çocuğun ellerine baktı. "Bu eller daha kalem tutacak eller."
+Babası arkasını dönüp gitti.
+O an anladı. Tapu günü, onu köyde istemiyorlardı.
+Devamı sayfada.
