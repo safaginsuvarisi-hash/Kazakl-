@@ -1,4 +1,5 @@
 """Sesini klonla: out/lNN.mp3 (Edge TTS) dosyalarının ses rengini ref/ses.* kaydına çevirir -> out_ses/lNN.mp3
+# "Masalcı C" = kullanıcının klon sesi: ref/ses.mp3 + ref/base.conf (Ahmet -2Hz -10%, TAU 0.9) -> out_ses/, birleştirme: SOFT=1 python3 merge.py script.txt out_ses
 OpenVoice V2 tone color converter (MIT lisansı). Ayar: TAU (0.0-1.0, düşük = sana daha çok benzer, yüksek = daha temiz/stabil)."""
 import glob, os, subprocess, tempfile, time
 from huggingface_hub import snapshot_download
