@@ -1,11 +1,11 @@
 name: edge-tts
 on:
   push:
-    branches: [yanlis-vites]
+    branches: [little-lantern]
     paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
   workflow_dispatch:
 concurrency:
-  group: tts-yanlis-vites
+  group: tts-little-lantern
   cancel-in-progress: false
 permissions:
   contents: write
@@ -14,7 +14,7 @@ jobs:
     runs-on: ubuntu-latest
     strategy:
       matrix:
-        shard: [0, 1, 2, 3, 4, 5]
+        shard: [0, 1, 2]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
@@ -30,7 +30,7 @@ jobs:
       - name: Klonla
         env:
           SHARD: ${{ matrix.shard }}
-          SHARDS: 6
+          SHARDS: 3
         run: python clone.py
       - uses: actions/upload-artifact@v4
         with:
