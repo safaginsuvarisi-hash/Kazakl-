@@ -1,0 +1,522 @@
+{
+ "fps": 30,
+ "duration": 45.948,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "On yumurtanın dokuzu, buzun üstünde kırıldı.",
+   "start": 0.15,
+   "end": 2.773,
+   "f0": 4,
+   "f1": 83,
+   "para_end": true,
+   "words": [
+    {
+     "w": "On",
+     "f0": 4,
+     "f1": 9
+    },
+    {
+     "w": "yumurtanın",
+     "f0": 9,
+     "f1": 29
+    },
+    {
+     "w": "dokuzu,",
+     "f0": 29,
+     "f1": 43
+    },
+    {
+     "w": "buzun",
+     "f0": 43,
+     "f1": 53
+    },
+    {
+     "w": "üstünde",
+     "f0": 53,
+     "f1": 67
+    },
+    {
+     "w": "kırıldı.",
+     "f0": 67,
+     "f1": 83
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Bakkal, on yumurtaya bir defter veriyordu.",
+   "start": 3.373,
+   "end": 5.885,
+   "f0": 101,
+   "f1": 177,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Bakkal,",
+     "f0": 101,
+     "f1": 115
+    },
+    {
+     "w": "on",
+     "f0": 115,
+     "f1": 120
+    },
+    {
+     "w": "yumurtaya",
+     "f0": 120,
+     "f1": 138
+    },
+    {
+     "w": "bir",
+     "f0": 138,
+     "f1": 144
+    },
+    {
+     "w": "defter",
+     "f0": 144,
+     "f1": 156
+    },
+    {
+     "w": "veriyordu.",
+     "f0": 156,
+     "f1": 177
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "Komşunun on tavuğu vardı. Onlara bir sabah yeterdi.",
+   "start": 6.145,
+   "end": 10.412,
+   "f0": 184,
+   "f1": 312,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Komşunun",
+     "f0": 184,
+     "f1": 208
+    },
+    {
+     "w": "on",
+     "f0": 208,
+     "f1": 213
+    },
+    {
+     "w": "tavuğu",
+     "f0": 213,
+     "f1": 231
+    },
+    {
+     "w": "vardı.",
+     "f0": 231,
+     "f1": 248
+    },
+    {
+     "w": "Onlara",
+     "f0": 248,
+     "f1": 266
+    },
+    {
+     "w": "bir",
+     "f0": 266,
+     "f1": 275
+    },
+    {
+     "w": "sabah",
+     "f0": 275,
+     "f1": 289
+    },
+    {
+     "w": "yeterdi.",
+     "f0": 289,
+     "f1": 312
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Bizim bir tavuğumuz vardı. O da iki günde bir yumurtlardı.",
+   "start": 10.672,
+   "end": 14.987,
+   "f0": 320,
+   "f1": 450,
+   "para_end": true,
+   "words": [
+    {
+     "w": "Bizim",
+     "f0": 320,
+     "f1": 333
+    },
+    {
+     "w": "bir",
+     "f0": 333,
+     "f1": 341
+    },
+    {
+     "w": "tavuğumuz",
+     "f0": 341,
+     "f1": 365
+    },
+    {
+     "w": "vardı.",
+     "f0": 365,
+     "f1": 381
+    },
+    {
+     "w": "O",
+     "f0": 381,
+     "f1": 384
+    },
+    {
+     "w": "da",
+     "f0": 384,
+     "f1": 389
+    },
+    {
+     "w": "iki",
+     "f0": 389,
+     "f1": 397
+    },
+    {
+     "w": "günde",
+     "f0": 397,
+     "f1": 410
+    },
+    {
+     "w": "bir",
+     "f0": 410,
+     "f1": 418
+    },
+    {
+     "w": "yumurtlardı.",
+     "f0": 418,
+     "f1": 450
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Yirmi gün bekledim. Her yumurtayı samana sakladım, her gece yeniden saydım.",
+   "start": 15.587,
+   "end": 21.245,
+   "f0": 468,
+   "f1": 637,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Yirmi",
+     "f0": 468,
+     "f1": 481
+    },
+    {
+     "w": "gün",
+     "f0": 481,
+     "f1": 489
+    },
+    {
+     "w": "bekledim.",
+     "f0": 489,
+     "f1": 512
+    },
+    {
+     "w": "Her",
+     "f0": 512,
+     "f1": 520
+    },
+    {
+     "w": "yumurtayı",
+     "f0": 520,
+     "f1": 543
+    },
+    {
+     "w": "samana",
+     "f0": 543,
+     "f1": 559
+    },
+    {
+     "w": "sakladım,",
+     "f0": 559,
+     "f1": 583
+    },
+    {
+     "w": "her",
+     "f0": 583,
+     "f1": 590
+    },
+    {
+     "w": "gece",
+     "f0": 590,
+     "f1": 601
+    },
+    {
+     "w": "yeniden",
+     "f0": 601,
+     "f1": 619
+    },
+    {
+     "w": "saydım.",
+     "f0": 619,
+     "f1": 637
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Onuncuyu alınca, bakkala koştum. Delik lastiğim buzda kaydı.",
+   "start": 21.505,
+   "end": 26.45,
+   "f0": 645,
+   "f1": 794,
+   "para_end": true,
+   "words": [
+    {
+     "w": "Onuncuyu",
+     "f0": 645,
+     "f1": 668
+    },
+    {
+     "w": "alınca,",
+     "f0": 668,
+     "f1": 687
+    },
+    {
+     "w": "bakkala",
+     "f0": 687,
+     "f1": 707
+    },
+    {
+     "w": "koştum.",
+     "f0": 707,
+     "f1": 726
+    },
+    {
+     "w": "Delik",
+     "f0": 726,
+     "f1": 740
+    },
+    {
+     "w": "lastiğim",
+     "f0": 740,
+     "f1": 763
+    },
+    {
+     "w": "buzda",
+     "f0": 763,
+     "f1": 777
+    },
+    {
+     "w": "kaydı.",
+     "f0": 777,
+     "f1": 794
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Ağlamadım. Sağlam kalan tek yumurtayı eve götürdüm, samana geri koydum.",
+   "start": 27.05,
+   "end": 32.623,
+   "f0": 812,
+   "f1": 979,
+   "para_end": true,
+   "words": [
+    {
+     "w": "Ağlamadım.",
+     "f0": 812,
+     "f1": 838
+    },
+    {
+     "w": "Sağlam",
+     "f0": 838,
+     "f1": 855
+    },
+    {
+     "w": "kalan",
+     "f0": 855,
+     "f1": 868
+    },
+    {
+     "w": "tek",
+     "f0": 868,
+     "f1": 876
+    },
+    {
+     "w": "yumurtayı",
+     "f0": 876,
+     "f1": 900
+    },
+    {
+     "w": "eve",
+     "f0": 900,
+     "f1": 909
+    },
+    {
+     "w": "götürdüm,",
+     "f0": 909,
+     "f1": 933
+    },
+    {
+     "w": "samana",
+     "f0": 933,
+     "f1": 949
+    },
+    {
+     "w": "geri",
+     "f0": 949,
+     "f1": 960
+    },
+    {
+     "w": "koydum.",
+     "f0": 960,
+     "f1": 979
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "İki gün sonra, yanında bir tane daha vardı.",
+   "start": 33.223,
+   "end": 35.715,
+   "f0": 997,
+   "f1": 1071,
+   "para_end": false,
+   "words": [
+    {
+     "w": "İki",
+     "f0": 997,
+     "f1": 1003
+    },
+    {
+     "w": "gün",
+     "f0": 1003,
+     "f1": 1009
+    },
+    {
+     "w": "sonra,",
+     "f0": 1009,
+     "f1": 1022
+    },
+    {
+     "w": "yanında",
+     "f0": 1022,
+     "f1": 1036
+    },
+    {
+     "w": "bir",
+     "f0": 1036,
+     "f1": 1042
+    },
+    {
+     "w": "tane",
+     "f0": 1042,
+     "f1": 1051
+    },
+    {
+     "w": "daha",
+     "f0": 1051,
+     "f1": 1059
+    },
+    {
+     "w": "vardı.",
+     "f0": 1059,
+     "f1": 1071
+    }
+   ]
+  },
+  {
+   "i": 9,
+   "text": "\"İki,\" dedim. Baştan saymaya başladım.",
+   "start": 35.975,
+   "end": 39.459,
+   "f0": 1079,
+   "f1": 1184,
+   "para_end": true,
+   "words": [
+    {
+     "w": "\"İki,\"",
+     "f0": 1079,
+     "f1": 1098
+    },
+    {
+     "w": "dedim.",
+     "f0": 1098,
+     "f1": 1116
+    },
+    {
+     "w": "Baştan",
+     "f0": 1116,
+     "f1": 1135
+    },
+    {
+     "w": "saymaya",
+     "f0": 1135,
+     "f1": 1156
+    },
+    {
+     "w": "başladım.",
+     "f0": 1156,
+     "f1": 1184
+    }
+   ]
+  },
+  {
+   "i": 10,
+   "text": "Eskiler boşuna dememiş.",
+   "start": 40.059,
+   "end": 41.557,
+   "f0": 1202,
+   "f1": 1247,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Eskiler",
+     "f0": 1202,
+     "f1": 1217
+    },
+    {
+     "w": "boşuna",
+     "f0": 1217,
+     "f1": 1230
+    },
+    {
+     "w": "dememiş.",
+     "f0": 1230,
+     "f1": 1247
+    }
+   ]
+  },
+  {
+   "i": 11,
+   "text": "Fukara tavuğu, bir yumurtlar.",
+   "start": 41.817,
+   "end": 43.548,
+   "f0": 1255,
+   "f1": 1306,
+   "para_end": true,
+   "words": [
+    {
+     "w": "Fukara",
+     "f0": 1255,
+     "f1": 1267
+    },
+    {
+     "w": "tavuğu,",
+     "f0": 1267,
+     "f1": 1280
+    },
+    {
+     "w": "bir",
+     "f0": 1280,
+     "f1": 1286
+    },
+    {
+     "w": "yumurtlar.",
+     "f0": 1286,
+     "f1": 1306
+    }
+   ]
+  }
+ ]
+}
