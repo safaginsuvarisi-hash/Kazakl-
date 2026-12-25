@@ -1,0 +1,24 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000}svg{display:block}</style><div id=r></div><script src=lib.js></script><script src=oyuncu.js></script><script>
+const FF=`font-family="Anton,Impact,'League Gothic','DejaVu Sans'" font-weight="900"`;
+const txt=(s,x,y,z,c,rot=0,sw=.2,an='middle',ex='')=>`<g transform="translate(${x} ${y}) rotate(${rot})"><text x="${z*.045}" y="${z*.075}" text-anchor="${an}" ${FF} font-size="${z}" fill="#0c0608" stroke="#0c0608" stroke-width="${z*sw}" stroke-linejoin="round" ${ex}>${s}</text><text text-anchor="${an}" ${FF} font-size="${z}" fill="${c}" stroke="#0c0608" stroke-width="${z*sw}" paint-order="stroke" stroke-linejoin="round" ${ex}>${s}</text></g>`;
+const isin=(cx,cy,r,n,c1,c2,rot=0)=>{let s=`<rect x="-3000" y="-3000" width="9000" height="9000" fill="${c1}"/>`;for(let i=0;i<n;i++){const a=i/n*6.2832+rot,b=a+3.1416/n;s+=`<path d="M${cx} ${cy}L${cx+Math.cos(a)*r} ${cy+Math.sin(a)*r}L${cx+Math.cos(b)*r} ${cy+Math.sin(b)*r}Z" fill="${c2}"/>`}return s};
+const defs=`<defs>${lg('sky','#131a38','#54406e')}${lg('gr','#8fa0c8','#d3dcee')}${lg('yz','#fff3b8','#ffb21e')}<radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a" stop-opacity=".95"/><stop offset=".25" stop-color="#ffb950" stop-opacity=".4"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient><radialGradient id="ic" cx=".5" cy=".45" r=".6"><stop offset="0" stop-color="#fff6c8" stop-opacity=".95"/><stop offset="1" stop-color="#ffcc3a" stop-opacity="0"/></radialGradient><radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-opacity="0"/><stop offset="1" stop-opacity=".6"/></radialGradient></defs>`;
+const D={
+ profil(){const w=1080;return[w,w,isin(540,560,1200,18,'#ffc22e','#ffae14',.09)+`<circle cx="540" cy="520" r="600" fill="url(#ic)"/>`+asi({x:522,y:1570,s:1.72,f:12,lx:15,ly:3,lid:.4,seg:0,tilt:-3,el:{cay:[158,-420],tes:0}})]},
+ banner(){let g=`<rect width="2560" height="1440" fill="url(#sky)"/>`;for(let i=0;i<19;i++){const x=i*140-40,h=330+R(i)*300;g+=`<rect x="${x}" y="${900-h}" width="150" height="${h+60}" fill="#232548"/><path d="M${x-8} ${900-h}h166v-12q-80 -20 -166 0Z" fill="#aab6da"/>`;for(let a=0;a<3;a++)for(let b=0;b<Math.floor(h/76);b++)g+=`<rect x="${x+20+a*40}" y="${924-h+b*70}" width="24" height="34" fill="${R(i*9+a*3+b*5)>.55?'#ffc765':'#171a38'}"/>`}
+  g+=`<rect y="900" width="2560" height="540" fill="url(#gr)"/><path d="M0 250Q640 420 1280 290T2560 250" fill="none" stroke="#14142a" stroke-width="7"/>`;for(let i=0;i<20;i++){const x=60+i*128,t=x/2560,u=t<.5?t*2:(t-.5)*2,q=t<.5?[250,420,290]:[290,160,250],y=(1-u)**2*q[0]+2*u*(1-u)*q[1]+u*u*q[2]+26;g+=`<circle cx="${x}" cy="${y}" r="120" fill="url(#lamp)"/><ellipse cx="${x}" cy="${y}" rx="16" ry="21" fill="#fff0b8" stroke="${I}" stroke-width="5"/>`}
+  g+=`<ellipse cx="1280" cy="1000" rx="1500" ry="420" fill="url(#lamp)" opacity=".5"/>`;
+  g+=zorba({x:1888,y:1078,s:.68,flip:1,f:5,durum:'usu'})+fakir({x:1690,y:1112,s:.7,f:20,kurk:1,lx:-14,ly:0,tilt:-4,el:{l:[-190,-320],r:[90,-210]}});
+  g+=masa(900,1190,.6)+asi({x:690,y:1205,s:.86,f:12,lx:16,ly:3,tilt:-3});
+  g+=txt('ASİBÖCEK',1207,735,152,'url(#yz)',-3,.17,'middle','textLength="640" lengthAdjust="spacingAndGlyphs"')+txt('Sakin… ama bi yere kadar!',1212,828,46,'#ffffff',-3,.2);
+  for(let i=0;i<110;i++)g+=`<circle cx="${R(i)*2560}" cy="${R(i+99)*1440}" r="${2.5+R(i+50)*7}" fill="#fff" opacity="${.35+R(i+7)*.5}"/>`;
+  return[2560,1440,g+`<rect width="2560" height="1440" fill="url(#vg)"/>`]},
+ kapak(){let g=isin(540,1060,1900,20,'#b8241a','#d8402a',.05)+`<circle cx="540" cy="1080" r="820" fill="url(#ic)" opacity=".75"/>`;
+  const by=1290,zx=838;g+=zorba({x:zx,y:by,s:.86,flip:1,f:9,m:.75,tilt:6,el:{l:[-128,-190],r:[150,-690],rr:180}})+kolParca(zx-150*.86-4,by-690*.86-52,-68,1.15)+el(zx-150*.86,by-690*.86,24,'#eab04c',180);
+  g+=fakir({x:262,y:by+10,s:.88,f:24,yR:1,lx:14,ly:-6,tilt:-6,m:.5,el:{r:[104,-226],l:[70,-344]}})+pamuk(262+104*.88,by-330*.88,7,16);
+  g+=asi({x:540,y:2190,s:1.36,f:7,kiz:1,m:1,lx:0,ly:0,hatUp:34,tilt:3,el:{cay:[262,-560],cayYok:1,sol:[-262,-560],tes:0}});
+  g+=txt('FAKİRİ DÖVME',540,262,170,'#ffffff',-3,.19,'middle','textLength="940" lengthAdjust="spacingAndGlyphs"')+txt('MONTUNU YIRT!',540,430,170,'url(#yz)',-3,.19,'middle','textLength="960" lengthAdjust="spacingAndGlyphs"');
+  return[1080,1920,g+`<rect width="1080" height="1920" fill="url(#vg)" opacity=".55"/>`]}};
+const masa=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${P('M-16 -150H16L22 0H-22Z','#4a3024',7)}${P('M-60 0Q0 -34 60 0Z','#3a241c',7)}<ellipse cx="0" cy="-156" rx="150" ry="36" fill="#9a2f22" stroke="${I}" stroke-width="8"/><ellipse cx="0" cy="-162" rx="126" ry="26" fill="#b8402c"/></g>`;
+const [w,h,g]=D[location.hash.slice(1)]();document.getElementById('r').innerHTML=`<svg width="${w}" height="${h}" viewBox="0 0 ${w} ${h}">${defs}${g}</svg>`;
+</script>
