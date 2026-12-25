@@ -16,5 +16,5 @@ jobs:
       - run: mkdir -p asibocek/yeter; python asibocek/istek/run.py > asibocek/yeter/log.txt 2>&1 || true
       - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -A asibocek/cevap asibocek/yeter asibocek/yeter2 && git diff --cached --quiet && exit 0
+          git add -A asibocek/cevap asibocek/yeter asibocek/yeter2 asibocek/su && git diff --cached --quiet && exit 0
           git commit -m "voice output" && git pull -q --rebase && git push
