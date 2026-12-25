@@ -1,0 +1,797 @@
+{
+"z1_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Fakiri dövme, montunu yırt!",
+"duyulan": " Hakiri dövme, montunu yırt.",
+"lp": [
+-0.35
+],
+"w": [
+[
+" Hakiri",
+0.0,
+0.66
+],
+[
+" dövme,",
+0.66,
+1.08
+],
+[
+" montunu",
+1.28,
+1.68
+],
+[
+" yırt.",
+1.68,
+1.92
+]
+]
+},
+"z1_1": {
+"ses": "en-US-AndrewMultilingualNeural",
+"metin": "Fakiri dövme, montunu yırt!",
+"duyulan": " Fikiri Davmi, Montunu Yurt",
+"lp": [
+-0.64
+],
+"w": [
+[
+" Fikiri",
+0.0,
+0.52
+],
+[
+" Davmi,",
+0.52,
+1.02
+],
+[
+" Montunu",
+1.26,
+1.78
+],
+[
+" Yurt",
+1.78,
+2.16
+]
+]
+},
+"z1_2": {
+"ses": "de-DE-FlorianMultilingualNeural",
+"metin": "Fakiri dövme, montunu yırt!",
+"duyulan": " fakiri döfme, montunu öpsilone atı.",
+"lp": [
+-0.88
+],
+"w": [
+[
+" fakiri",
+0.0,
+0.6
+],
+[
+" döfme,",
+0.6,
+1.08
+],
+[
+" montunu",
+1.3,
+1.74
+],
+[
+" öpsilone",
+1.74,
+2.28
+],
+[
+" atı.",
+2.28,
+2.62
+]
+]
+},
+"z1_3": {
+"ses": "fr-FR-RemyMultilingualNeural",
+"metin": "Fakiri dövme, montunu yırt!",
+"duyulan": " Fakir-i Devm, Mont-Unuirt",
+"lp": [
+-0.63
+],
+"w": [
+[
+" Fakir",
+0.0,
+0.58
+],
+[
+"-i",
+0.58,
+0.68
+],
+[
+" Devm,",
+0.68,
+1.02
+],
+[
+" Mont",
+1.28,
+1.42
+],
+[
+"-Unuirt",
+1.42,
+1.84
+]
+]
+},
+"f1_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Abi... Onun daha on bir taksiti vardı.",
+"duyulan": " Abi, onun daha on bir taksiti vardı.",
+"lp": [
+-0.48
+],
+"w": [
+[
+" Abi,",
+0.0,
+0.64
+],
+[
+" onun",
+1.76,
+2.04
+],
+[
+" daha",
+2.04,
+2.4
+],
+[
+" on",
+2.4,
+2.64
+],
+[
+" bir",
+2.64,
+2.84
+],
+[
+" taksiti",
+2.84,
+3.34
+],
+[
+" vardı.",
+3.34,
+3.56
+]
+]
+},
+"f1_1": {
+"ses": "en-US-BrianMultilingualNeural",
+"metin": "Abi... Onun daha on bir taksiti vardı.",
+"duyulan": " Abi, onun daha on bir taksiti vardı.",
+"lp": [
+-0.5
+],
+"w": [
+[
+" Abi,",
+0.0,
+0.38
+],
+[
+" onun",
+0.9,
+1.12
+],
+[
+" daha",
+1.12,
+1.48
+],
+[
+" on",
+1.48,
+1.82
+],
+[
+" bir",
+1.82,
+2.04
+],
+[
+" taksiti",
+2.04,
+2.54
+],
+[
+" vardı.",
+2.54,
+2.8
+]
+]
+},
+"f1_2": {
+"ses": "it-IT-GiuseppeMultilingualNeural",
+"metin": "Abi... Onun daha on bir taksiti vardı.",
+"duyulan": " Abi, onu dağın bir taksitivar'da.",
+"lp": [
+-0.82
+],
+"w": [
+[
+" Abi,",
+0.0,
+0.56
+],
+[
+" onu",
+1.3,
+1.8
+],
+[
+" dağın",
+1.8,
+2.34
+],
+[
+" bir",
+2.34,
+2.46
+],
+[
+" taksitivar'da.",
+2.46,
+3.62
+]
+]
+},
+"f1_3": {
+"ses": "en-AU-WilliamMultilingualNeural",
+"metin": "Abi... Onun daha on bir taksiti vardı.",
+"duyulan": " Abi, onun daha 11 taksiti vardı.",
+"lp": [
+-0.49
+],
+"w": [
+[
+" Abi,",
+0.0,
+0.4
+],
+[
+" onun",
+0.94,
+1.08
+],
+[
+" daha",
+1.08,
+1.42
+],
+[
+" 11",
+1.42,
+1.8
+],
+[
+" taksiti",
+1.8,
+2.44
+],
+[
+" vardı.",
+2.44,
+2.7
+]
+]
+},
+"z2_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Öbür kolu da peşin alayım!",
+"duyulan": " Öbür kolu da peşine alayım.",
+"lp": [
+-0.21
+],
+"w": [
+[
+" Öbür",
+0.0,
+0.6
+],
+[
+" kolu",
+0.6,
+0.9
+],
+[
+" da",
+0.9,
+0.98
+],
+[
+" peşine",
+0.98,
+1.32
+],
+[
+" alayım.",
+1.32,
+1.56
+]
+]
+},
+"z2_1": {
+"ses": "en-US-AndrewMultilingualNeural",
+"metin": "Öbür kolu da peşin alayım!",
+"duyulan": " Beğir kolu da painalıyım.",
+"lp": [
+-0.76
+],
+"w": [
+[
+" Beğir",
+0.0,
+0.46
+],
+[
+" kolu",
+0.46,
+0.74
+],
+[
+" da",
+0.74,
+0.82
+],
+[
+" painalıyım.",
+0.82,
+1.32
+]
+]
+},
+"z2_2": {
+"ses": "de-DE-FlorianMultilingualNeural",
+"metin": "Öbür kolu da peşin alayım!",
+"duyulan": " Ödür kulu da pizin alem.",
+"lp": [
+-0.53
+],
+"w": [
+[
+" Ödür",
+0.0,
+0.5
+],
+[
+" kulu",
+0.5,
+0.8
+],
+[
+" da",
+0.8,
+0.98
+],
+[
+" pizin",
+0.98,
+1.34
+],
+[
+" alem.",
+1.34,
+1.74
+]
+]
+},
+"z2_3": {
+"ses": "fr-FR-RemyMultilingualNeural",
+"metin": "Öbür kolu da peşin alayım!",
+"duyulan": " Burkolu'da Posa Alem.",
+"lp": [
+-0.94
+],
+"w": [
+[
+" Burkolu'da",
+0.0,
+0.86
+],
+[
+" Posa",
+0.86,
+1.12
+],
+[
+" Alem.",
+1.12,
+1.44
+]
+]
+},
+"z3_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Abi, üşüyorum.",
+"duyulan": " Abicim üşüyorum.",
+"lp": [
+-0.71
+],
+"w": [
+[
+" Abicim",
+0.0,
+0.78
+],
+[
+" üşüyorum.",
+0.78,
+1.16
+]
+]
+},
+"z3_1": {
+"ses": "en-US-AndrewMultilingualNeural",
+"metin": "Abi, üşüyorum.",
+"duyulan": " Abi, yusiyorum.",
+"lp": [
+-0.79
+],
+"w": [
+[
+" Abi,",
+0.0,
+0.4
+],
+[
+" yusiyorum.",
+0.8,
+1.42
+]
+]
+},
+"z3_2": {
+"ses": "de-DE-FlorianMultilingualNeural",
+"metin": "Abi, üşüyorum.",
+"duyulan": " AB İZİYORUM",
+"lp": [
+-0.62
+],
+"w": [
+[
+" AB",
+0.0,
+0.4
+],
+[
+" İZİYORUM",
+0.4,
+1.2
+]
+]
+},
+"z3_3": {
+"ses": "fr-FR-RemyMultilingualNeural",
+"metin": "Abi, üşüyorum.",
+"duyulan": " Habi, Usurum",
+"lp": [
+-0.83
+],
+"w": [
+[
+" Habi,",
+0.0,
+0.56
+],
+[
+" Usurum",
+0.82,
+1.36
+]
+]
+},
+"f2_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Taksitle vereyim mi?",
+"duyulan": " Taksitte vereyim mi?",
+"lp": [
+-0.52
+],
+"w": [
+[
+" Taksitte",
+0.0,
+0.84
+],
+[
+" vereyim",
+0.84,
+1.24
+],
+[
+" mi?",
+1.24,
+1.4
+]
+]
+},
+"f2_1": {
+"ses": "en-US-BrianMultilingualNeural",
+"metin": "Taksitle vereyim mi?",
+"duyulan": " Taksitle vereyim mi?",
+"lp": [
+-0.61
+],
+"w": [
+[
+" Taksitle",
+0.0,
+0.74
+],
+[
+" vereyim",
+0.74,
+1.28
+],
+[
+" mi?",
+1.28,
+1.4
+]
+]
+},
+"f2_2": {
+"ses": "it-IT-GiuseppeMultilingualNeural",
+"metin": "Taksitle vereyim mi?",
+"duyulan": " Taksiyle vereyim mi?",
+"lp": [
+-0.69
+],
+"w": [
+[
+" Taksiyle",
+0.0,
+0.76
+],
+[
+" vereyim",
+0.76,
+1.34
+],
+[
+" mi?",
+1.34,
+1.48
+]
+]
+},
+"f2_3": {
+"ses": "en-AU-WilliamMultilingualNeural",
+"metin": "Taksitle vereyim mi?",
+"duyulan": " taksitle verimi",
+"lp": [
+-0.61
+],
+"w": [
+[
+" taksitle",
+0.0,
+0.84
+],
+[
+" verimi",
+0.84,
+1.36
+]
+]
+},
+"a1_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Yeter!",
+"duyulan": " Yeter!",
+"lp": [
+-0.52
+],
+"w": [
+[
+" Yeter!",
+0.0,
+0.64
+]
+]
+},
+"a1_1": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Yeter!",
+"duyulan": " Yeter!",
+"lp": [
+-0.5
+],
+"w": [
+[
+" Yeter!",
+0.0,
+0.6
+]
+]
+},
+"a1b_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Yeteeer!",
+"duyulan": " Yeter!",
+"lp": [
+-0.44
+],
+"w": [
+[
+" Yeter!",
+0.0,
+0.7
+]
+]
+},
+"a1b_1": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Yeteeer!",
+"duyulan": " Yeter!",
+"lp": [
+-0.61
+],
+"w": [
+[
+" Yeter!",
+0.0,
+0.58
+]
+]
+},
+"a2_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Kafa lan bu!",
+"duyulan": " Kafalambu",
+"lp": [
+-0.51
+],
+"w": [
+[
+" Kafalambu",
+0.0,
+1.0
+]
+]
+},
+"a2_1": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Kafa lan bu!",
+"duyulan": " Kafalambu",
+"lp": [
+-0.58
+],
+"w": [
+[
+" Kafalambu",
+0.0,
+0.96
+]
+]
+},
+"a3_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Bi bitmediniz lan!",
+"duyulan": " Bir bitmediniz lan.",
+"lp": [
+-0.72
+],
+"w": [
+[
+" Bir",
+0.0,
+0.5
+],
+[
+" bitmediniz",
+0.5,
+1.04
+],
+[
+" lan.",
+1.04,
+1.28
+]
+]
+},
+"a3_1": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Bi bitmediniz lan!",
+"duyulan": " Bir bitmediniz lan.",
+"lp": [
+-0.56
+],
+"w": [
+[
+" Bir",
+0.0,
+0.48
+],
+[
+" bitmediniz",
+0.48,
+1.0
+],
+[
+" lan.",
+1.0,
+1.24
+]
+]
+},
+"a4_0": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Zengini dövme, kürkünü al.",
+"duyulan": " Sengini dövme, kürkünü al.",
+"lp": [
+-0.3
+],
+"w": [
+[
+" Sengini",
+0.0,
+0.82
+],
+[
+" dövme,",
+0.82,
+1.2
+],
+[
+" kürkünü",
+1.42,
+1.82
+],
+[
+" al.",
+1.82,
+2.0
+]
+]
+},
+"a4_1": {
+"ses": "tr-TR-AhmetNeural",
+"metin": "Zengini dövme, kürkünü al.",
+"duyulan": " Sengini dövme, kürkünü al.",
+"lp": [
+-0.32
+],
+"w": [
+[
+" Sengini",
+0.0,
+0.8
+],
+[
+" dövme,",
+0.8,
+1.16
+],
+[
+" kürkünü",
+1.34,
+1.74
+],
+[
+" al.",
+1.74,
+1.92
+]
+]
+}
+}
