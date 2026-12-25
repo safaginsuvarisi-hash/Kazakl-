@@ -1,0 +1,7 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><div id=r></div><script src=lib.js></script><script>
+let g=`<defs>${lg('wl','#2f4a5c','#1b2c3c')}${lg('fl','#5c3a26','#341e14')}<radialGradient id="vg" cx=".5" cy=".55" r=".75"><stop offset=".45" stop-opacity="0"/><stop offset="1" stop-opacity=".55"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#wl)"/>`;
+for(let i=0;i<9;i++)for(let j=0;j<9;j++)g+=`<path d="M${i*130+(j%2)*65} ${j*140+40}q18 -30 36 0q-18 30 -36 0Z" fill="#fff" opacity=".05"/>`;
+for(const k of[0,1]){let s='';for(let i=0;i<5;i++)s+=P(`M${i*42} 150Q${i*42+30} 700 ${i*42-6} 1180H${i*42+42}Q${i*42+70} 700 ${i*42+44} 150Z`,i%2?'#6a2434':'#7c2c3e',5);g+=`<g transform="${k?'translate(1080 0) scale(-1 1)':''}">${s}</g>`}
+g+=P('M-20 120H1100V168H-20Z','#8a5a2c',7);
+g+=`<rect y="1230" width="1080" height="690" fill="url(#fl)"/><rect y="1212" width="1080" height="24" fill="#7a4e2c" stroke="${I}" stroke-width="6"/><ellipse cx="540" cy="1560" rx="600" ry="190" fill="#7a2432" stroke="${I}" stroke-width="7"/><ellipse cx="540" cy="1560" rx="540" ry="160" fill="none" stroke="#d8a04a" stroke-width="9" stroke-dasharray="30 16"/>`;
+document.getElementById('r').innerHTML=`<svg width='1080' height='1920' viewBox='0 0 1080 1920'>${g}<rect width="1080" height="1920" fill="url(#vg)"/></svg>`;</script>

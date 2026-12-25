@@ -8,7 +8,7 @@ with sync_playwright() as p:
         pg=b.new_page(viewport={'width':1080,'height':1920},device_scale_factor=2);pg.goto('file:///home/claude/asi/bg'+F+'.html');pg.wait_for_timeout(300);pg.screenshot(path='bg'+F+'.png');sys.exit()
     pg=b.new_page(viewport={'width':int(1080*k),'height':int(1920*k)});pg.on('pageerror',lambda e:print('ERR',e));pg.goto('file:///home/claude/asi/film'+F+'.html');pg.wait_for_timeout(400)
     pg.evaluate(f"document.getElementById('w').style.transform='scale({k})'");N=pg.evaluate('FILM.N')
-    g=lambda f:(pg.evaluate(f'FILM.ciz({f})'),pg.screenshot(type='jpeg',quality=92))[1]
+    g=lambda f:(pg.evaluate(f'(FILM.ciz({f}),document.getElementById("bg").decode().catch(()=>0))'),pg.screenshot(type='jpeg',quality=92))[1]
     if mode=='s':
         s=pg.evaluate('FILM.st');n=0
         for i in range(len(s)-1):
