@@ -1,28 +1,26 @@
-# RACON sesi: chatterbox çok dilli model + racon/ref.wav; öfkeli ex .9 cfg .35 t .8, sakin ex .55 cfg .5 t .7
-import asyncio,edge_tts,json,os,subprocess,sys,traceback
-i=int(sys.argv[1]);D='racon_cikti';os.makedirs(D,exist_ok=True)
-R="Bak kardeşim, ben sakin adamım, kimseye karışmam. Ama sen garibanın hakkını yersen, orada dururum. Yeter artık! Ayıptır, günahtır! Koskoca adamsın, hiç mi utanmıyorsun?"
-L=[[('kafa',"Lan yeter! Kafa lan bu!",1),('kurk',"Zengini dövme, kürkünü al.",0)],[('bitme',"Bi bitmediniz lan!",1),('bol',"Eşit mi bölelim? Olur.",0)],[('olme',"Lan yeter! Ölmedi lan bu!",1),('boldum',"Bak, eşit böldüm.",0)],[('tokat',"Bi tokat yedi, bi!",1),('kork',"Hakikaten korkuyomuş.",0)],[('bitme2',"Bi bitmediniz lan ya!",1),('tokat2',"Adam bi tokat yedi lan, bi tokat!",1)]][i]
+# Bölüm 4: RACON (chatterbox + racon/ref.wav) ve diğer karakterler (edge-tts)
+import asyncio,edge_tts,json,os,sys,traceback
+i=int(sys.argv[1]);D='b4_cikti';os.makedirs(D,exist_ok=True)
+L=[[('r1',"Lan yeter! Neresi adam lan bunun!",1,0)],[('r2',"Bak, ben de zenginden aldım, fakire verdim. Ben neyim?",0,0)],[('r3',"Bi bitmediniz lan.",0,0)],[('r1',"Lan yeter! Neresi adam lan bunun!",1,5)],[('r2',"Bak! Ben de zenginden aldım, fakire verdim. Ben neyim?",0,5)]][i]
+A='tr-TR-AhmetNeural';E_='tr-TR-EmelNeural';B='en-US-BrianMultilingualNeural';o={};X=[]
+if i==2: X=[('y1',"Fakirden alıp, kendi yerdi!",E_,'-20Hz','-6%'),('y2',"Adam gibi adamdı!",E_,'-20Hz','-6%'),('z1',"Estağfurullah, görevimiz.",A,'+0Hz','+4%'),('f1',"Abi... O simit benimdi.",B,'+0Hz','-5%')]+[(f'h{j}',"Hırsız!",v,p,'+0%') for j,(v,p) in enumerate([(A,'+20Hz'),(E_,'+0Hz'),(A,'-20Hz'),(E_,'-25Hz'),(B,'+10Hz')])]
 async def go():
-    for q in range(5):
-        try: await edge_tts.Communicate(R,'tr-TR-AhmetNeural',pitch='+10Hz',rate='+6%').save('/tmp/ref.mp3');break
-        except Exception as e: print(e);await asyncio.sleep(3)
+    for n,t,v,p,r in X:
+        for q in range(5):
+            try: await edge_tts.Communicate(t,v,pitch=p,rate=r).save(f'{D}/{n}.mp3');break
+            except Exception as e: print(e);await asyncio.sleep(3)
 asyncio.run(go())
-subprocess.run(['ffmpeg','-v','error','-y','-i','/tmp/ref.mp3','-af','rubberband=pitch=.84:formant=shifted:pitchq=quality,highpass=f=70','-ac','1','-ar','24000','/tmp/ref.wav'],check=True)
-if i==0: subprocess.run(['cp','/tmp/ref.wav',f'{D}/ref.wav'])
-o={}
 try:
     import torch,soundfile as sf
     l=torch.load;torch.load=lambda *a,**k:l(*a,**{**k,'map_location':'cpu'})
     from chatterbox.mtl_tts import ChatterboxMultilingualTTS
     from faster_whisper import WhisperModel
-    m=ChatterboxMultilingualTTS.from_pretrained(device='cpu')
-    for n,t,b in L:
-        for s in range(5):
-            torch.manual_seed(23+s*7);w=m.generate(t,language_id='tr',audio_prompt_path='/tmp/ref.wav',exaggeration=.9 if b else .55,cfg_weight=.35 if b else .5,temperature=.8 if b else .7);sf.write(f'{D}/{n}_{s}.wav',w.squeeze().cpu().numpy(),m.sr);print(n,s,flush=True)
+    m=ChatterboxMultilingualTTS.from_pretrained(device='cpu');F=[]
+    for n,t,b,s0 in L:
+        for s in range(s0,s0+5):
+            torch.manual_seed(31+s*7);w=m.generate(t,language_id='tr',audio_prompt_path='asibocek/racon/ref.wav',exaggeration=.9 if b else .6,cfg_weight=.35 if b else .45,temperature=.8 if b else .7);sf.write(f'{D}/{n}_{s}.wav',w.squeeze().cpu().numpy(),m.sr);F.append((f'{n}_{s}.wav',t))
     W=WhisperModel('medium',compute_type='int8')
-    for n,t,b in L:
-        for s in range(5):
-            q=list(W.transcribe(f'{D}/{n}_{s}.wav',language='tr')[0]);o[f'{n}_{s}']=[t,' '.join(x.text for x in q),round(sum(x.avg_logprob for x in q)/max(1,len(q)),2)]
+    for f,t in F+[(x[0]+'.mp3',x[1]) for x in X]:
+        q=list(W.transcribe(f'{D}/{f}',language='tr')[0]);o[f]=[t,' '.join(x.text for x in q),round(sum(x.avg_logprob for x in q)/max(1,len(q)),2)]
 except Exception: open(f'{D}/hata{i}.txt','w').write(traceback.format_exc()[-1800:])
 json.dump(o,open(f'{D}/k{i}.json','w'),ensure_ascii=False)

@@ -22,7 +22,7 @@ jobs:
           pip install -q "setuptools<81" chatterbox-tts edge-tts faster-whisper soundfile
       - run: python asibocek/istek/run.py ${{ matrix.i }}
       - uses: actions/upload-artifact@v4
-        with: {name: 's-${{ matrix.i }}', path: racon_cikti}
+        with: {name: 's-${{ matrix.i }}', path: b4_cikti}
   topla:
     needs: ses
     if: always()
@@ -30,8 +30,8 @@ jobs:
     steps:
       - uses: actions/checkout@v4
       - uses: actions/download-artifact@v4
-        with: {pattern: 's-*', merge-multiple: true, path: asibocek/racon}
+        with: {pattern: 's-*', merge-multiple: true, path: asibocek/b4}
       - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          ls asibocek/racon > asibocek/racon/liste.txt
-          git add -A asibocek/racon; git commit -m "voice output" && git pull -q --rebase && git push
+          ls asibocek/b4 > asibocek/b4/liste.txt
+          git add -A asibocek/b4; git commit -m "voice output" && git pull -q --rebase && git push
