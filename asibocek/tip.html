@@ -1,0 +1,93 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000}</style><div id=r></div><script>
+const I='#1c0f14';let uid=0;const R=i=>{const v=Math.sin(i*127.1+311.7)*43758.5453;return v-Math.floor(v)};
+const lg=(id,a,b,x1=0,y1=0,x2=0,y2=1)=>`<linearGradient id="${id}" x1="${x1}" y1="${y1}" x2="${x2}" y2="${y2}"><stop offset="0" stop-color="${a}"/><stop offset="1" stop-color="${b}"/></linearGradient>`;
+const P=(d,f,w=7,x='')=>`<path d="${d}" fill="${f}" stroke="${I}" stroke-width="${w}" stroke-linejoin="round" stroke-linecap="round" ${x}/>`;
+const S=(d,c,w,x='')=>`<path d="${d}" fill="none" stroke="${c}" stroke-width="${w}" stroke-linecap="round" stroke-linejoin="round" ${x}/>`;
+// incelen anten
+function ant(p,w0,w1,col){const N=36,L=[],Q=[];const B=t=>{const u=1-t;return [0,1].map(k=>u*u*u*p[0][k]+3*u*u*t*p[1][k]+3*u*t*t*p[2][k]+t*t*t*p[3][k])};for(let i=0;i<=N;i++){const t=i/N,a=B(t),b=B(Math.min(1,t+.01)),c=B(Math.max(0,t-.01));let dx=b[0]-c[0],dy=b[1]-c[1],m=Math.hypot(dx,dy);const w=w0+(w1-w0)*t;L.push([a[0]-dy/m*w,a[1]+dx/m*w]);Q.unshift([a[0]+dy/m*w,a[1]-dx/m*w]);}let s=P('M'+L.concat(Q).map(q=>q.map(v=>v.toFixed(1)).join(' ')).join('L')+'Z',col,5);for(let i=3;i<N;i+=3){const a=L[i],b=Q[N-i];s+=S(`M${a}L${b}`,'rgba(0,0,0,.35)',2.5)}return s;}
+// boğumlu kol: omuz, dirsek, el
+function limb(a,b,c,w,col,hi,o={}){const seg=(p,q,w0,w1,f)=>{const an=Math.atan2(q[1]-p[1],q[0]-p[0]),nx=-Math.sin(an),ny=Math.cos(an);const mx=(p[0]+q[0])/2+nx*w0*.25,my=(p[1]+q[1])/2+ny*w0*.25;return P(`M${p[0]+nx*w0} ${p[1]+ny*w0}Q${mx+nx*w0} ${my+ny*w0} ${q[0]+nx*w1} ${q[1]+ny*w1}A${w1} ${w1} 0 0 0 ${q[0]-nx*w1} ${q[1]-ny*w1}Q${mx-nx*w0*1.3} ${my-ny*w0*1.3} ${p[0]-nx*w0} ${p[1]-ny*w0}A${w0} ${w0} 0 0 0 ${p[0]+nx*w0} ${p[1]+ny*w0}Z`,f)+S(`M${p[0]+(q[0]-p[0])*.15-nx*w0*.45} ${p[1]+(q[1]-p[1])*.15-ny*w0*.45}L${p[0]+(q[0]-p[0])*.75-nx*w1*.45} ${p[1]+(q[1]-p[1])*.75-ny*w1*.45}`,hi,w0*.28,'opacity=".6"')};
+ let s='';if(!o.nospike)for(let i=1;i<4;i++){const t=i/4,x=b[0]+(c[0]-b[0])*t,y=b[1]+(c[1]-b[1])*t,an=Math.atan2(c[1]-b[1],c[0]-b[0])+ (o.sp||1)*1.9;s+=P(`M${x-6} ${y}L${x+Math.cos(an)*w*1.9} ${y+Math.sin(an)*w*1.9}L${x+8} ${y+4}Z`,col,4)}
+ return s+seg(b,c,w*.8,w*.55,col)+seg(a,b,w,w*.85,col);}
+function el(x,y,r,col,rot=0,fist=1){let s=`<g transform="translate(${x} ${y}) rotate(${rot})">`;s+=P(`M${-r} ${-r*.5}Q${-r*.9} ${-r*1.1} 0 ${-r}Q${r*1.1} ${-r} ${r} 0Q${r} ${r} 0 ${r*.95}Q${-r*1.1} ${r*.9} ${-r} ${-r*.5}Z`,col,6);if(fist)for(let i=0;i<3;i++)s+=P(`M${r*.1} ${-r*.75+i*r*.55}h${r*.75}a${r*.25} ${r*.25} 0 0 1 0 ${r*.5}h${-r*.75}Z`,col,4.5);return s+'</g>';}
+function roach(o){const u='g'+(uid++);let d='',s='';const c=o.c;
+ d+=lg(u+'w',c.wing[0],c.wing[1])+lg(u+'b',c.belly[0],c.belly[1])+lg(u+'h',c.head[0],c.head[1])+`<radialGradient id="${u}p" cx=".42" cy=".3" r=".8"><stop offset="0" stop-color="${c.pro[0]}"/><stop offset=".65" stop-color="${c.pro[1]}"/><stop offset="1" stop-color="${c.pro[2]}"/></radialGradient>`;
+ const W=o.w||1;
+ s+=`<ellipse cx="0" cy="4" rx="${190*W}" ry="24" fill="#000" opacity=".38"/>`;
+ s+=o.back||'';
+ // kanat kabukları (arkada)
+ for(const k of [-1,1])s+=P(`M0 -430C${k*90*W} -450 ${k*188*W} -380 ${k*184*W} -240C${k*180*W} -120 ${k*120*W} -52 ${k*52*W} -38Q${k*10} -60 0 -120Z`,`url(#${u}w)`,8)+S(`M${k*128*W} -372C${k*164*W} -300 ${k*160*W} -190 ${k*116*W} -112`,c.shine,9,'opacity=".55"')+S(`M${k*104*W} -350C${k*134*W} -280 ${k*132*W} -200 ${k*98*W} -130`,'rgba(0,0,0,.3)',4);
+ // bacaklar
+ for(const k of [-1,1])s+=limb([k*52*W,-92],[k*72*W,-54],[k*62*W,-24],19,c.limb,c.shine,{sp:-k,nospike:1})+(o.shoe?o.shoe(k,W):P(`M${k*30} 6Q${k*28} -30 ${k*66} -32Q${k*122} -28 ${k*128} 6Z`,c.limb,7));
+ // karın
+ const bp=`M0 -440C${96*W} -440 ${138*W} -360 ${134*W} -240C${130*W} -130 ${76*W} -70 0 -66C${-76*W} -70 ${-130*W} -130 ${-134*W} -240C${-138*W} -360 ${-96*W} -440 0 -440Z`;
+ d+=`<clipPath id="${u}c"><path d="${bp}"/></clipPath>`;
+ s+=P(bp,`url(#${u}b)`,8)+`<g clip-path="url(#${u}c)">`;for(let i=0;i<6;i++){const y=-352+i*52;s+=S(`M${-150*W} ${y-14}Q0 ${y+34} ${150*W} ${y-14}`,'rgba(60,20,16,.55)',6)+S(`M${-150*W} ${y-4}Q0 ${y+44} ${150*W} ${y-4}`,'rgba(255,240,210,.28)',6)}
+ s+=`<path d="M${40*W} -450C${190*W} -420 ${180*W} -60 0 -50L${200*W} -30L${200*W} -450Z" fill="#2a0c1c" opacity=".26"/></g>`;
+ s+=o.cloth?o.cloth(u,W):'';
+ // baş kalkanı
+ const Y=o.hy||0;s+=`<g transform="translate(0 ${Y}) rotate(${o.tilt||0} 0 -470)">`;
+ s+=o.antB||'';
+ s+=P('M0 -706C118 -706 196 -640 200 -556C202 -478 122 -432 0 -430C-122 -432 -202 -478 -200 -556C-196 -640 -118 -706 0 -706Z',`url(#${u}p)`,9)+S('M-150 -628C-116 -668 -70 -684 -20 -686',c.shine,13,'opacity=".75"')+S('M-168 -598L-172 -584',c.shine,12,'opacity=".75"');
+ // yüz
+ s+=P('M0 -662C96 -662 146 -608 146 -548C146 -482 88 -420 0 -412C-88 -420 -146 -482 -146 -548C-146 -608 -96 -662 0 -662Z',`url(#${u}h)`,7);
+ d+=`<clipPath id="${u}f"><path d="M0 -662C96 -662 146 -608 146 -548C146 -482 88 -420 0 -412C-88 -420 -146 -482 -146 -548C-146 -608 -96 -662 0 -662Z"/></clipPath>`;
+ s+=`<g clip-path="url(#${u}f)"><path d="M60 -680C120 -600 110 -470 -30 -405L170 -400L170 -680Z" fill="#2a0c1c" opacity=".2"/></g>`;
+ s+=o.face(u);s+=(o.hat||'')+'</g>';s+=o.arms||'';
+ return `<g transform="translate(${o.x} ${o.y}) scale(${o.s*(o.flip?-1:1)} ${o.s})"><defs>${d}</defs>${s}</g>`;}
+function eye(u,x,y,rx,ry,o){const id=u+'e'+Math.round(x+500);return `<defs><clipPath id="${id}"><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}"/></clipPath></defs><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="#fff6e2"/><g clip-path="url(#${id})"><circle cx="${x+(o.lx||0)}" cy="${y+(o.ly||0)}" r="${o.r||20}" fill="${o.iris||'#7a3a12'}"/><circle cx="${x+(o.lx||0)}" cy="${y+(o.ly||0)}" r="${(o.r||20)*.58}" fill="#120808"/><circle cx="${x+(o.lx||0)-7}" cy="${y+(o.ly||0)-8}" r="${(o.r||20)*.3}" fill="#fff"/>${o.lid!=null?`<path d="M${x-rx-9} ${y-ry-30}H${x+rx+9}V${y-ry+ry*2*o.lid+(o.la||0)}L${x-rx-9} ${y-ry+ry*2*o.lid-(o.la||0)}Z" fill="${o.lc}" stroke="${I}" stroke-width="7"/>`:''}${o.low?`<path d="M${x-rx-9} ${y+ry+20}H${x+rx+9}V${y+ry-ry*2*o.low}Q${x} ${y+ry-ry*2*o.low-9} ${x-rx-9} ${y+ry-ry*2*o.low}Z" fill="${o.lc}" stroke="${I}" stroke-width="5"/>`:''}</g><ellipse cx="${x}" cy="${y}" rx="${rx}" ry="${ry}" fill="none" stroke="${I}" stroke-width="7"/>`;}
+const yama=(x,y,w,h,col,rot,kare)=>{let s=`<g transform="translate(${x} ${y}) rotate(${rot})"><rect x="${-w/2}" y="${-h/2}" width="${w}" height="${h}" rx="4" fill="${col}" stroke="${I}" stroke-width="4"/>`;if(kare)for(let i=1;i<4;i++)s+=S(`M${-w/2+i*w/4} ${-h/2+3}V${h/2-3}M${-w/2+3} ${-h/2+i*h/4}H${w/2-3}`,'rgba(255,240,210,.35)',4);for(let i=0;i<4;i++){const q=(i+.5)/4;s+=S(`M${-w/2+w*q} ${-h/2-7}v14M${-w/2+w*q+2} ${h/2-7}v14M${-w/2-7} ${-h/2+h*q}h14M${w/2-7} ${-h/2+h*q}h14`,'#f1e4c4',3)}return s+'</g>'};
+const cay=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})">${P('M-34 40H34L44 52H-44Z','#f4efe6',5)}${P('M-27 -58C-30 -30 -13 -22 -14 -6C-15 14 -28 20 -24 40H24C28 20 15 14 14 -6C13 -22 30 -30 27 -58Z','rgba(235,245,250,.5)',5)}<path d="M-24 -42C-24 -26 -10 -20 -10 -5C-11 13 -23 20 -20 36H20C23 20 11 13 10 -5C10 -20 24 -26 24 -42Z" fill="#b3300e"/><path d="M-17 -38C-15 -24 -5 -18 -5 -4" stroke="#ff9a55" stroke-width="6" fill="none" stroke-linecap="round"/>${S('M-8 -78C-20 -96 6 -106 -6 -128M12 -78C2 -94 26 -108 14 -126','rgba(255,255,255,.55)',6)}</g>`;
+// ---- ASİBÖCEK
+const cA={wing:['#8a3416','#3c0f0c'],belly:['#c97a3a','#8a4420'],head:['#b85a26','#8a3818'],pro:['#d4702c','#8c3414','#4a140e'],limb:'#6a2612',shine:'#ffb870'};
+const asi=o=>roach(Object.assign({c:cA,w:1.12,
+ antB:ant([[-58,-676],[-120,-800],[-210,-850],[-300,-790]],10,2.5,'#5a1e10')+ant([[58,-676],[88,-770],[96,-840],[70,-880]],10,6,'#5a1e10')+ant([[70,-880],[130,-900],[200,-880],[230,-800]],6,2,'#5a1e10'),
+ shoe:(k)=>P(`M${k*34} 4L${k*32} -26Q${k*64} -40 ${k*88} -24Q${k*146} -20 ${k*154} 4Z`,'#1d1a20',7)+P(`M${k*36} -24L${k*38} -50H${k*88}L${k*88} -22Q${k*62} -34 ${k*36} -24Z`,'#f3efe6',6)+S(`M${k*100} -14Q${k*126} -14 ${k*140} -4`,'rgba(255,255,255,.4)',5),
+ cloth:(u,W)=>P('M-128 -392C-150 -320 -152 -190 -122 -118L-58 -96C-70 -200 -66 -330 -40 -420Z','#2b3a4c',7)+P('M128 -392C150 -320 152 -190 122 -118L58 -96C70 -200 66 -330 40 -420Z','#223042',7)+P('M-40 -420L-92 -382L-76 -300L-62 -270Z','#3b4d62',5)+P('M40 -420L92 -382L76 -300L62 -270Z','#324357',5)+S('M-118 -190H-78M78 -190H118','#141c26',6)+S('M-124 -330C-136 -270 -134 -200 -118 -150','rgba(255,255,255,.18)',7),
+ face:u=>eye(u,-56,-560,44,42,{lx:14,ly:8,r:21,lid:.44,la:7,lc:'#8a3818',low:.12})+eye(u,56,-560,44,42,{lx:14,ly:8,r:21,lid:.44,la:-7,lc:'#7c3014',low:.12})
+  +P('M-118 -604C-96 -640 -40 -628 0 -602C40 -628 96 -640 118 -604C96 -612 44 -600 0 -576C-44 -600 -96 -612 -118 -604Z','#1a0c0e',6)
+  +P('M-20 -512Q0 -528 20 -512Q24 -494 0 -490Q-24 -494 -20 -512Z','#7a2e12',5)
+  +S('M-34 -446Q2 -458 40 -442','#1c0f14',8)+P('M0 -492C-30 -500 -78 -488 -96 -452C-70 -468 -34 -466 0 -474C34 -466 70 -468 96 -452C78 -488 30 -500 0 -492Z','#1a0c0e',5)+S('M36 -446L104 -426','#e8c88a',7),
+ hat:P('M-150 -612C-160 -716 -84 -752 0 -752C92 -752 160 -712 150 -612C100 -642 -100 -642 -150 -612Z','#3a4250',8)+P('M-150 -612C-196 -606 -204 -580 -190 -572C-120 -606 -40 -622 40 -622C10 -636 -90 -634 -150 -612Z','#262c38',7)+S('M-110 -690C-80 -718 -40 -728 -8 -728','rgba(255,255,255,.28)',9)+S('M0 -752V-638M-70 -740C-92 -700 -98 -670 -96 -632M70 -740C92 -700 98 -670 96 -632','rgba(0,0,0,.3)',4),
+ },o));
+// ---- ZORBA (zengin)
+const cZ={wing:['#e0a13a','#8a4a12'],belly:['#f3cd84','#c98a3a'],head:['#eab04c','#c07a22'],pro:['#ffd574','#d08a24','#8a4c10'],limb:'#a8661c',shine:'#fff0b8'};
+const zorba=o=>roach(Object.assign({c:cZ,w:1.02,
+ antB:ant([[-50,-690],[-60,-830],[-150,-900],[-250,-880]],9,2,'#8a4c10')+ant([[50,-690],[60,-840],[140,-920],[250,-900]],9,2,'#8a4c10'),
+ cloth:()=>P('M-60 -430C-150 -420 -196 -320 -204 -110Q-140 -78 -70 -90C-60 -200 -50 -330 -20 -400Z','#f2ece2',8)+P('M60 -430C150 -420 196 -320 204 -110Q140 -78 70 -90C60 -200 50 -330 20 -400Z','#ddd3c6',8)+S('M-170 -300C-182 -230 -186 -170 -184 -130M-120 -300C-116 -230 -112 -160 -108 -110M150 -300C160 -230 166 -170 166 -120','rgba(120,96,80,.4)',5)
+  +(()=>{let s='';for(let i=0;i<15;i++){const a=Math.PI*(.02+.96*i/14),x=-Math.cos(a)*152,y=-436+Math.sin(a)*92;s+=`<circle cx="${x}" cy="${y}" r="${34+R(i)*8}" fill="#7a5238" stroke="${I}" stroke-width="7"/>`}for(let i=0;i<15;i++){const a=Math.PI*(.02+.96*i/14),x=-Math.cos(a)*152,y=-436+Math.sin(a)*92;s+=`<circle cx="${x}" cy="${y}" r="${30+R(i)*8}" fill="#8e6244"/>`+S(`M${x-12} ${y-10}q8 -10 18 -6M${x-6} ${y+8}q10 -4 14 -12`,'#b98a62',4)}return s})()
+  +S('M-70 -372Q0 -262 70 -372',I,19)+S('M-70 -372Q0 -262 70 -372','#ffcf3a',11,'stroke-dasharray="13 7"')+P('M0 -322L22 -296L0 -268L-22 -296Z','#ffcf3a',5),
+ face:u=>P('M-128 -590C-90 -604 -30 -602 -10 -586H10C30 -602 90 -604 128 -590C132 -530 96 -508 62 -510C28 -512 14 -542 8 -560H-8C-14 -542 -28 -512 -62 -510C-96 -508 -132 -530 -128 -590Z','#17131c',7)+`<path d="M-108 -582L-74 -584L-98 -536Q-112 -552 -108 -582ZM30 -582L64 -584L40 -534Q26 -552 30 -582Z" fill="#fff" opacity=".35"/>`+S('M-112 -618Q-70 -644 -24 -620M24 -632Q70 -652 112 -616',I,13)
+  +P('M-70 -472C-30 -462 40 -470 84 -494C78 -436 30 -424 -6 -428C-44 -432 -64 -450 -70 -472Z','#5a1018',6)+P('M-58 -469C-26 -460 36 -466 74 -486L70 -470C36 -450 -20 -446 -52 -456Z','#fffaf0',3)+P('M22 -463L42 -467L44 -453L25 -450Z','#ffcf3a',3),
+ hat:P('M-104 -664C-90 -730 -10 -752 60 -738C110 -728 128 -690 120 -656C80 -690 0 -700 -104 -664Z','#2a1a1a',7)+S('M-70 -690C-40 -716 10 -726 56 -716M-20 -690C10 -704 50 -706 84 -692','#6a4a42',5)},o));
+// ---- FAKİR
+const cF={wing:['#b99468','#6e4e34'],belly:['#e6cfa4','#b8966a'],head:['#dcb988','#b48c5c'],pro:['#d9b482','#a87e50','#6e4a2e'],limb:'#8a6642',shine:'#fff0cc'};
+const fakir=o=>roach(Object.assign({c:cF,w:.84,
+ antB:ant([[-50,-680],[-90,-760],[-170,-760],[-210,-660]],8,2,'#6e4a2e')+ant([[50,-680],[80,-780],[130,-790],[150,-730]],8,5,'#6e4a2e')+ant([[150,-730],[164,-690],[200,-670],[210,-620]],5,2,'#6e4a2e')+P('M120 -782L160 -770L166 -724L132 -728Z','#f4eee0',5)+S('M124 -764L162 -750M128 -746L164 -734','#c8b898',4),
+ shoe:k=>P(`M${k*26} 4L${k*26} -28Q${k*60} -40 ${k*84} -26Q${k*112} -16 ${k*112} 4Z`,'#1f1c22',7)+S(`M${k*24} -10L${k*106} -20M${k*28} -22L${k*104} -4`,'#cda968',6),
+ cloth:()=>{let h='M-86 -430C-150 -414 -168 -330 -176 -96';for(let i=0;i<=16;i++)h+=`L${-176+i*22} ${-92+(i%2?16:-4)+R(i)*9}`;h+='C168 -330 150 -414 86 -430Z';return P(h,'#a9672f',8)+`<path d="M60 -426C150 -404 162 -330 172 -92L70 -92C96 -220 92 -340 60 -426Z" fill="#3a1410" opacity=".24"/>`+S('M0 -400L6 -84',I,5)+yama(-86,-300,62,56,'#7f7340',-7)+yama(82,-150,66,58,'#3f6a50',7,1)+yama(-94,-146,54,50,'#8c4038',5)+yama(66,-286,42,42,'#5a5478',-9)+S('M-168 -214Q0 -190 168 -214',I,21)+S('M-168 -214Q0 -190 168 -214','#d2af6e',12)+`<circle cx="-4" cy="-200" r="14" fill="#d2af6e" stroke="${I}" stroke-width="5"/>`+S('M-8 -188L-24 -128M0 -188L12 -134','#d2af6e',7)+`<circle cx="18" cy="-342" r="10" fill="#f1e4c4" stroke="${I}" stroke-width="4"/>`+P('M0 -372L-46 -444L-108 -426L-90 -372L-54 -352Z','#7c4620',6)+P('M0 -372L46 -444L108 -426L90 -372L54 -352Z','#6c3b1a',6)},
+ face:u=>eye(u,-58,-548,48,54,{lx:o.lx??-10,ly:8,r:30,iris:'#4a2a14',lid:.06,lc:'#b48c5c'})+eye(u,58,-548,48,54,{lx:o.lx??-10,ly:8,r:30,iris:'#4a2a14',lid:.06,lc:'#b48c5c'})+`<path d="M-98 -506Q-58 -482 -18 -506Q-58 -494 -98 -506ZM18 -506Q58 -482 98 -506Q58 -494 18 -506Z" fill="#9adcff" stroke="#4a90b8" stroke-width="3"/>`+S('M-112 -604Q-70 -640 -28 -636M112 -604Q70 -640 28 -636',I,12)+S('M-36 -444Q-18 -466 0 -450Q18 -466 36 -444',I,8)+P('M-104 -500C-116 -478 -112 -462 -102 -462C-92 -462 -92 -480 -104 -500Z','#9adcff',4)},o));
+// ---- SAHNE: kışlık çay bahçesi
+let g=`<defs>${lg('sky','#131a38','#4a3a66')}${lg('gr','#8fa0c8','#c9d4ea')}<radialGradient id="lamp" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#ffd98a" stop-opacity=".95"/><stop offset=".25" stop-color="#ffb950" stop-opacity=".42"/><stop offset="1" stop-color="#ff9a30" stop-opacity="0"/></radialGradient><radialGradient id="vg" cx=".5" cy=".52" r=".75"><stop offset=".55" stop-opacity="0"/><stop offset="1" stop-opacity=".62"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#sky)"/>`;
+for(let i=0;i<9;i++){const x=i*140-60,h=240+R(i)*240;g+=`<rect x="${x}" y="${1080-h}" width="150" height="${h+60}" fill="#232548"/><path d="M${x-8} ${1080-h}h166v-12q-80 -20 -166 0Z" fill="#aab6da"/>`;for(let a=0;a<3;a++)for(let b=0;b<Math.floor(h/76);b++)g+=`<rect x="${x+20+a*40}" y="${1104-h+b*70}" width="24" height="34" fill="${R(i*9+a*3+b*5)>.55?'#ffc765':'#171a38'}"/>`}
+g+=`<rect y="1120" width="1080" height="800" fill="url(#gr)"/><ellipse cx="600" cy="1420" rx="760" ry="330" fill="url(#lamp)" opacity=".6"/>`;
+g+=`<path d="M0 470Q270 600 540 500T1080 470" fill="none" stroke="#14142a" stroke-width="6"/>`;for(let i=0;i<9;i++){const x=60+i*120,y=(t=>{const u=t<.5?t*2:(t-.5)*2;const q=t<.5?[470,600,500]:[500,400,470];return (1-u)**2*q[0]+2*u*(1-u)*q[1]+u*u*q[2]})(x/1080)+26;g+=`<circle cx="${x}" cy="${y}" r="110" fill="url(#lamp)"/><ellipse cx="${x}" cy="${y}" rx="15" ry="20" fill="#fff0b8" stroke="${I}" stroke-width="5"/>`}
+g+=`<g transform="translate(330 800)"><rect x="-250" y="-70" width="500" height="118" rx="14" fill="#7a2418" stroke="${I}" stroke-width="9"/><rect x="-234" y="-55" width="468" height="88" rx="8" fill="none" stroke="#f3cf7a" stroke-width="4"/><text y="14" text-anchor="middle" font-family="DejaVu Sans" font-weight="900" font-size="58" fill="#ffe3a0">ÇAY OCAĞI</text></g>`;
+// zorba, fakirin kolunu koparıyor
+g+='<g transform="translate(238 215) scale(.8)">';
+g+=zorba({x:812,y:1440,s:.83,flip:1,arms:''});
+g+=fakir({x:452,y:1490,s:.66,tilt:-5,lx:14});
+const D=(p,q)=>limb(p,q[0],q[1],25,'#f2ece2','#fff',{nospike:1});
+g+=D([690,1150],[[628,1236],[560,1212]])+el(552,1210,25,'#eab04c',180);
+// kopan kol
+g+=P('M536 1168L486 1196L498 1262L560 1244L604 1216L590 1160Z','#a9672f',7)+[0,1,2,3].map(i=>S(`M${494+i*3} ${1202+i*15}l${-22-R(i)*14} ${R(i+4)*16-8}`,'#f1e4c4',4)).join('')+el(560,1204,25,'#eab04c',180);
+for(let i=0;i<13;i++)g+=`<circle cx="${450+R(i)*90}" cy="${1140+R(i+20)*120}" r="${5+R(i+7)*9}" fill="#f7f1e4" stroke="${I}" stroke-width="2.5"/>`;
+g+=limb([372,1238],[322,1296],[382,1330],18,'#a9672f','#e0a060',{nospike:1})+el(388,1330,18,'#8a6642');
+g+=D([924,1150],[[1010,1220],[960,1290]])+el(952,1294,25,'#eab04c',90);
+g+='</g>';
+// önde Asiböcek
+g+=asi({x:262,y:1800,s:.88,arms:limb([-140,-352],[-214,-270],[-150,-216],23,'#6a2612','#ffb870')+el(-142,-216,25,'#8a3818',0)+limb([-128,-262],[-176,-160],[-96,-150],19,'#6a2612','#ffb870')+el(-90,-150,21,'#8a3818')+(()=>{let s='';for(let i=0;i<13;i++){const t=i/12*Math.PI;s+=`<circle cx="${-84+Math.sin(t)*20*(1)}" cy="${-140+i*9}" r="7.5" fill="#d8902a" stroke="${I}" stroke-width="3"/>`}return s+S('M-84 -28v26','#c23a2a',7)})()+limb([128,-262],[186,-190],[122,-140],19,'#6a2612','#ffb870')+el(116,-140,21,'#8a3818',180)+cay(196,-372,1)+limb([140,-352],[236,-272],[204,-338],23,'#6a2612','#ffb870')+el(196,-348,24,'#8a3818',-90)});
+for(let i=0;i<70;i++)g+=`<circle cx="${R(i)*1080}" cy="${R(i+99)*1920}" r="${2.5+R(i+50)*6}" fill="#fff" opacity="${.45+R(i+7)*.5}"/>`;
+g+=`<rect width="1080" height="1920" fill="url(#vg)"/>`;
+document.getElementById('r').innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${g}</svg>`;
+</script>
