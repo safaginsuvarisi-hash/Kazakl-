@@ -13,7 +13,7 @@ jobs:
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
       - run: pip install edge-tts faster-whisper pyworld scipy numpy soundfile "setuptools<81"
-      - run: python asibocek/istek/run.py
+      - run: mkdir -p asibocek/yeter; python asibocek/istek/run.py > asibocek/yeter/log.txt 2>&1 || true
       - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
           git add -A asibocek/cevap asibocek/yeter && git diff --cached --quiet && exit 0

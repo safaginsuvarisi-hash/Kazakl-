@@ -45,3 +45,4 @@ m=WhisperModel('medium',compute_type='int8');o={}
 for f in sorted(os.listdir(D)):
     if f.endswith('.wav'): s=list(m.transcribe(f'{D}/{f}',language='tr')[0]);o[f]=[' '.join(x.text for x in s),round(sum(x.avg_logprob for x in s)/max(1,len(s)),2)]
 json.dump(o,open(D+'/kontrol.json','w'),ensure_ascii=False)
+# günlük
