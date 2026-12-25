@@ -10,7 +10,7 @@ async def go():
             except Exception as e: print(e);await asyncio.sleep(3)
 asyncio.run(go())
 def oku(n):
-    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'/tmp/{n}.mp3','-ac','1','-ar',str(SR),'-f','f64le','-'],capture_output=True).stdout).copy();k=np.where(abs(x)>abs(x).max()*.02)[0];return x[max(0,k[0]-400):k[-1]+900]
+    x,s=sf.read(f'/tmp/{n}.mp3');assert s==SR,s;x=(x if x.ndim==1 else x[:,0]).astype(np.float64).copy();k=np.where(abs(x)>abs(x).max()*.02)[0];return x[max(0,k[0]-400):k[-1]+900]
 def world(x):
     f,t=pw.harvest(x,SR,f0_floor=60,f0_ceil=420,frame_period=5.);f=pw.stonemask(x,f,t,SR);return f,pw.cheaptrick(x,f,t,SR,fft_size=2048),pw.d4c(x,f,t,SR,fft_size=2048)
 fr=np.arange(1025)*SR/2048
