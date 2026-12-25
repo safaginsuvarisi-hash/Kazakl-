@@ -5,7 +5,7 @@ F=os.environ.get('F','');mode,k=sys.argv[1],float(sys.argv[2])
 with sync_playwright() as p:
     b=p.chromium.launch(executable_path='/usr/bin/google-chrome')
     if mode=='bg':
-        pg=b.new_page(viewport={'width':1080,'height':1920},device_scale_factor=2);pg.goto('file:///home/claude/asi/bg'+F+'.html');pg.wait_for_timeout(300);pg.screenshot(path='bg'+F+'.png');sys.exit()
+        pg=b.new_page(viewport={'width':1080,'height':1920},device_scale_factor=2);pg.goto('file:///home/claude/asi/bg'+(F if F!='8' else '4')+'.html');pg.wait_for_timeout(300);pg.screenshot(path='bg'+(F if F!='8' else '4')+'.png');sys.exit()
     pg=b.new_page(viewport={'width':int(1080*k),'height':int(1920*k)});pg.on('pageerror',lambda e:print('ERR',e));pg.goto('file:///home/claude/asi/film'+F+'.html');pg.wait_for_timeout(400)
     pg.evaluate(f"document.getElementById('w').style.transform='scale({k})'");N=pg.evaluate('FILM.N')
     g=lambda f:(pg.evaluate(f'(FILM.ciz({f}),document.getElementById("bg").decode().catch(()=>0))'),pg.screenshot(type='jpeg',quality=92))[1]
