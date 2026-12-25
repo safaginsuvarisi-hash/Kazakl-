@@ -15,7 +15,7 @@ C=[('a2_0',-1,(.34,.42),0,5.5),('a2_30',-2.8,(.34,.42),-.5,6.5),('a2_30',-4,(.34
 DP={3:('a2_0',-3.2)}
 L={};t={};d={};c=.1
 for i,(n,p,(u,v),g,pr) in enumerate(C,1):
-    a,b=bol(oku(n));a=uzat(a,u,v,2.1,.3);dn,dp=DP.get(i,(n,p));b=bol(oku(dn))[1];b=uzat(b,.30,.37,2.5) if n[0]=='a' else b;q={'b':tok(rb(a,p,1.04),g,pr),'d':tok(rb(b,dp,.94),g-1,pr+1.5)};print(i,{k:round(len(z)/sr,2) for k,z in q.items()})
+    a,b=bol(oku(n));a=uzat(a,u,v,2.1,.3);b=bosluk(oku('2_0_-6' if i==1 else '2_30_-6'),.12) if n[0]=='a' else b;dp=p;q={'b':tok(rb(a,p,1.04),g,pr),'d':tok(rb(b,dp,.94),g-1,pr+1.5)};print(i,{k:round(len(z)/sr,2) for k,z in q.items()})
     t[f'B{i}']=c;c+=.7
     for r in'xy':
         for k,e in(('b',.1),('d',.45 if r=='x' else .4)): m_=f'{k}{r}{i}';L[m_]=q[k];d[m_]=len(q[k])/sr;t[m_]=c;c+=d[m_]+e
