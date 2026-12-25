@@ -1,8 +1,7 @@
-0.0-2.3 -0.24  Hakiri dövme, montunu yırt.
-2.5-5.3 -0.24  Abi, onun daha 11 taksiti vardı.
-6.7-8.0 -0.24  Öbür kolu da peşin alayım.
-10.2-12.3 -0.24  Yeteer, kafa lambu.
-12.9-14.1 -0.24  Bir bitmedi bizden.
-15.1-16.1 -0.24  Abi üşüyorum.
-16.4-17.8 -0.24  Taksitle vereyim mi?
-18.4-20.1 -0.24  Zengini dövme, kürkünü al.
+0.0-2.3 -0.27  Hakiri dövme, montunu yırt.
+2.5-5.3 -0.27  Abi, onun daha on bir taksiti vardı.
+6.7-8.1 -0.27  Öbür kolu da peşin alayım.
+10.2-14.1 -0.27  Yeteer, kafa lambu. Bir bitmedi bizden.
+15.1-16.2 -0.27  Abi üşüyorum.
+16.5-17.8 -0.27  Taksitle vereyim mi?
+18.4-20.1 -0.27  Sen gibi dövme, kürkünü al.
