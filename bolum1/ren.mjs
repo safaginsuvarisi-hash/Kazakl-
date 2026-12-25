@@ -1,0 +1,6 @@
+import{createRequire}from'module';const r=createRequire('/opt/node22/lib/node_modules/');const{chromium}=r('playwright');import{spawn}from'child_process';import fs from'fs';
+const[,,a,b,k,fps,out,q]=process.argv;const b_=await chromium.launch({executablePath:'/usr/bin/google-chrome',args:['--no-sandbox','--disable-background-networking']});const p=await b_.newPage();p.on('pageerror',e=>{console.log('ERR',e.stack);process.exit(2)});
+await p.goto(`file://${process.cwd()}/p.html?k=${k}`);await p.waitForFunction(()=>window.READY,{timeout:20000});const tmp=out.replace('.mp4','.tmp.mp4');
+const f=spawn('ffmpeg',['-v','error','-y','-f','image2pipe','-c:v','mjpeg','-r',fps,'-i','-','-c:v','libx264','-crf',q||'20','-preset','veryfast','-pix_fmt','yuv420p','-threads','1','-colorspace','bt709','-color_primaries','bt709','-color_trc','bt709','-vf','scale=out_color_matrix=bt709:out_range=tv','-r',fps,tmp],{stdio:['pipe','inherit','inherit']});
+const A=Math.round(a*fps),B=Math.round(b*fps);for(let i=A;i<B;i++){const d=await p.evaluate(t=>{go(t);return o.toDataURL('image/jpeg',.92)},i/fps);if(!f.stdin.write(Buffer.from(d.split(',')[1],'base64')))await new Promise(z=>f.stdin.once('drain',z))}
+f.stdin.end();const c=await new Promise(z=>f.on('close',z));await b_.close();if(c===0){fs.renameSync(tmp,out);console.log('ok',out,B-A)}else process.exit(1)
