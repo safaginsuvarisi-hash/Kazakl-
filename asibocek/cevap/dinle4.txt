@@ -1,0 +1,10 @@
+0.0-2.8 -0.19  Eşit mi bölelim? Olur.
+2.8-6.8 -0.19  Yeteer, kafa lambu, adam su içtilan, su.
+6.8-9.8 -0.19  Eşit mi bölelim? Olur.
+9.8-13.8 -0.19  Yeteer, kafa lambu, adam su içtilan, su.
+13.8-16.8 -0.19  Eşit mi bölelim? Olur.
+16.8-20.8 -0.19  Yeteer, kafa lambu, adam su içtilan, su.
+20.8-23.8 -0.19  Eşit mi bölelim? Olur.
+23.8-27.8 -0.19  Yeteer, kafa lambu, adam su içtilan, su.
+27.8-30.8 -0.50  Eşit mi bölelim? Olur.
+30.8-34.8 -0.50  Yeter! Kafa lambu! Adam su içti lan! Su!
