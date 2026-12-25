@@ -1,0 +1,3 @@
+RACON = Asiböcek'in sesi (25 Aralık 2026'da seçildi, sokak ağzı videosunda 4 numara: "Lan yeter! Bi bardak su içti adam!")
+Üretim: chatterbox-tts çok dilli model, dil tr, ses örneği ref.wav. Öfkeli: exaggeration .9, cfg .35, temp .8. Sakin: .55 / .5 / .7
+Betik: asibocek/istek/run.py. Müzik/dış ses az, hırıltı ve yankı yok, sonradan perde değiştirme yok.
