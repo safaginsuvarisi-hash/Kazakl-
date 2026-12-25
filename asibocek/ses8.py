@@ -5,7 +5,9 @@ h=load('h2');H=np.zeros(int(1.3*sr))
 for p,o,g in((0,0,1),(-3,.03,.8),(3,.045,.75),(5.5,.02,.6),(-1.5,.07,.6),(7.5,.055,.4)):
     y=rb(h,p,1);i=int(o*sr);y=y[:len(H)-i];H[i:i+len(y)]+=y*g
 q=np.where(np.abs(H)>np.abs(H).max()*.03)[0];H=berrak(H[q[0]:q[-1]+1500],1)
-L={'y1':Ys('y1'),'y2':Ys('y2',1.06),'z1':Zs('z1_0',1) if 0 else berrak(rb(bosluk(load('z1'),.12),2.2,1.1),.4),'f1':Fs('f3_b',1),'a1':k1,'a2':k2,'a3':Rc('r2_8',.18),'h1':H,'a4':Rc('r3_3')}
+from scipy.io import wavfile
+def hz(n): x=wavfile.read(f'v8/{n}.wav')[1].astype(float);return x/np.abs(x).max()
+L={'y1':hz('q5_4.3'),'y2':Ys('y2',1.06),'z1':Zs('z1_0',1) if 0 else berrak(rb(bosluk(load('z1'),.12),2.2,1.1),.4),'f1':Fs('f3_b',1),'a1':k1,'a2':k2,'a3':Rc('r2_8',.18),'h1':hz('c1'),'a4':Rc('r3_3')}
 d={k:len(v)/sr for k,v in L.items()};t={};c=.1
 def g(k,e=0):
     global c;t[k]=c;c+=e

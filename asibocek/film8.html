@@ -1,6 +1,6 @@
 <!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000;overflow:hidden}#w{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0}#bg{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}svg{position:absolute;left:0;top:0}</style><div id=w><img id=bg src=bg4.png><div id=f></div></div>
 <script src=lib.js></script><script src=oyuncu.js></script><script src=tim8.js></script><script>
-const SUB=[['y1','Fakirden alıp kendi yerdi!'],['y2','Adam gibi adamdı!'],['z1','Estağfurullah, görevimiz.'],['f1','Abi, o benim simidim.'],['a1','LAN YETER!'],['a2','NERESİ ADAM LAN BUNUN!'],['a3','Bak,\u00a0ben\u00a0de zenginden\u00a0aldım, fakire\u00a0verdim. Ben\u00a0neyim?'],['h1','HIRSIZ!'],['a4','Bi bitmediniz lan.']];
+const SUB=[['y1','O, fakirden alıp kendi yerdi!'],['y2','Adam gibi adamdı!'],['z1','Estağfurullah, görevimiz.'],['f1','Abi, o benim simidim.'],['a1','LAN YETER!'],['a2','NERESİ ADAM LAN BUNUN!'],['a3','Bak,\u00a0ben\u00a0de zenginden\u00a0aldım, fakire\u00a0verdim. Ben\u00a0neyim?'],['h1','HIRSIZ!'],['a4','Bi bitmediniz lan.']];
 const COL={y:'#9fe6da',z:'#ffd257',f:'#ffffff',a:'#ff6a3a'};
 const kar=(f,n=60)=>{let s='';for(let i=0;i<n;i++){const y=(R(i+99)*2000+f*(4+R(i)*6))%2000-40;s+=`<circle cx="${(R(i)*1160+Math.sin(f*.03+i)*26)%1100}" cy="${y}" r="${2.5+R(i+50)*6}" fill="#fff" opacity="${.4+R(i+7)*.5}"/>`}return s};
 const say=(k,t)=>{const i=Math.floor((t-T[k])*30);return i>=0&&i<ENV[k].length?ENV[k][i]:0};
