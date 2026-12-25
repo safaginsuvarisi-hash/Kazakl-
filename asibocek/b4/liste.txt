@@ -1,4 +1,12 @@
 f1.mp3
+f1_a.mp3
+f1_b.mp3
+f2_a.mp3
+f2_b.mp3
+f3_a.mp3
+f3_b.mp3
+f4_a.mp3
+f4_b.mp3
 h0.mp3
 h1.mp3
 h2.mp3
@@ -35,6 +43,8 @@ r3_1.wav
 r3_2.wav
 r3_3.wav
 r3_4.wav
+simit.json
+uret.py
 y1.mp3
 y2.mp3
 z1.mp3
