@@ -1,0 +1,21 @@
+Traceback (most recent call last):
+  File "/home/runner/work/Kazakl-/Kazakl-/asibocek/istek/run.py", line 41, in <module>
+    y=[yeter(v+'_yeter',al,t,s,c) for v,al,t,s,c in V];v,al,t,s,c=V[0]
+      ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Kazakl-/Kazakl-/asibocek/istek/run.py", line 41, in <listcomp>
+    y=[yeter(v+'_yeter',al,t,s,c) for v,al,t,s,c in V];v,al,t,s,c=V[0]
+       ^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/home/runner/work/Kazakl-/Kazakl-/asibocek/istek/run.py", line 25, in yeter
+    x=oku(n);f,sp,ap=world(x);N=len(f);e=np.array([np.sqrt(np.mean(x[max(0,i*120-120):i*120+120]**2)) if i*120<len(x) else 0 for i in range(N)]);a,b=int(N*.2),int(N*.6);g=a+int(np.argmin(e[a:b]));mx=e[g:].max();p=np.where(e[g:]>.8*mx)[0]+g;v0,v1=p[0]+2,p[-1]-2
+      ^^^^^^
+  File "/home/runner/work/Kazakl-/Kazakl-/asibocek/istek/run.py", line 13, in oku
+    x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'/tmp/{n}.mp3','-ac','1','-ar',str(SR),'-f','f64le','-'],capture_output=True).stdout).copy();k=np.where(abs(x)>abs(x).max()*.02)[0];return x[max(0,k[0]-400):k[-1]+900]
+                    ^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 548, in run
+    with Popen(*popenargs, **kwargs) as process:
+         ^^^^^^^^^^^^^^^^^^^^^^^^^^^
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1026, in __init__
+    self._execute_child(args, executable, preexec_fn, close_fds,
+  File "/opt/hostedtoolcache/Python/3.11.18/x64/lib/python3.11/subprocess.py", line 1955, in _execute_child
+    raise child_exception_type(errno_num, err_msg, err_filename)
+FileNotFoundError: [Errno 2] No such file or directory: 'ffmpeg'
