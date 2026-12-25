@@ -8,13 +8,30 @@ permissions:
 jobs:
   ses:
     runs-on: ubuntu-latest
+    timeout-minutes: 40
+    strategy:
+      fail-fast: false
+      matrix: {i: [0, 1, 2, 3, 4]}
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
         with: {python-version: '3.11'}
-      - run: pip install edge-tts faster-whisper pyworld scipy numpy soundfile "setuptools<81"
-      - run: mkdir -p asibocek/yeter; python asibocek/istek/run.py > asibocek/yeter/log.txt 2>&1 || true
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q torch==2.6.0 torchaudio==2.6.0 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "setuptools<81" chatterbox-tts edge-tts faster-whisper soundfile
+      - run: python asibocek/istek/run.py ${{ matrix.i }}
+      - uses: actions/upload-artifact@v4
+        with: {name: 's-${{ matrix.i }}', path: sokak_cikti}
+  topla:
+    needs: ses
+    if: always()
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {pattern: 's-*', merge-multiple: true, path: asibocek/sokak}
       - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          git add -A asibocek/cevap asibocek/yeter asibocek/yeter2 asibocek/su && git diff --cached --quiet && exit 0
-          git commit -m "voice output" && git pull -q --rebase && git push
+          ls asibocek/sokak > asibocek/sokak/liste.txt
+          git add -A asibocek/sokak; git commit -m "voice output" && git pull -q --rebase && git push
