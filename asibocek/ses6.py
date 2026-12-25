@@ -12,10 +12,10 @@ def bol(x): # iki cümleyi aradaki uzun sessizlikten ayır
 def tok(x,g,p):
     x=ff(x,f'highpass=f=70,equalizer=f=160:t=q:w=1:g={g},equalizer=f=300:t=q:w=.9:g=-4,equalizer=f=800:t=q:w=1:g=2,equalizer=f=1700:t=q:w=.9:g={p},equalizer=f=3400:t=q:w=1:g={p+.5},treble=g=2:f=7000,acompressor=threshold=-21dB:ratio=3.5:attack=8:release=130:makeup=3,deesser=i=0.2,alimiter=limit=.95');return x/np.abs(x).max()
 C=[('a2_0',-1,(.34,.42),0,5.5),('a2_30',-2.8,(.34,.42),-.5,6.5),('a2_30',-4,(.34,.42),-1,8),('b1_0',-.3,(.33,.37),0,7),('b1_30',-2.2,(.33,.37),-.5,8)]
-DP={3:('a2_0',-2.6)}
+DP={3:('a2_0',-3.2)}
 L={};t={};d={};c=.1
 for i,(n,p,(u,v),g,pr) in enumerate(C,1):
-    a,b=bol(oku(n));a=uzat(a,u,v,2.1,.3);dn,dp=DP.get(i,(n,p));b=bol(oku(dn))[1];q={'b':tok(rb(a,p,1.04),g,pr),'d':tok(rb(b,dp,.94),g-1,pr+1.5)};print(i,{k:round(len(z)/sr,2) for k,z in q.items()})
+    a,b=bol(oku(n));a=uzat(a,u,v,2.1,.3);dn,dp=DP.get(i,(n,p));b=bol(oku(dn))[1];b=uzat(b,.30,.37,2.5) if n[0]=='a' else b;q={'b':tok(rb(a,p,1.04),g,pr),'d':tok(rb(b,dp,.94),g-1,pr+1.5)};print(i,{k:round(len(z)/sr,2) for k,z in q.items()})
     t[f'B{i}']=c;c+=.7
     for r in'xy':
         for k,e in(('b',.1),('d',.45 if r=='x' else .4)): m_=f'{k}{r}{i}';L[m_]=q[k];d[m_]=len(q[k])/sr;t[m_]=c;c+=d[m_]+e
