@@ -1,0 +1,14 @@
+p2_0 4.48s -0.32 Hesabı öde de, avranı görelim.
+p2_1 5.04s -0.39 Hesabı öde de avranı görelim.
+p2_2 6.08s -0.34 Hesabı öde de avranı görelim.
+p2_3 2.68s -0.29 Hesabı öde de avrını görelim.
+p2_4 4.24s -0.43 Esabı öde de avranı görelim.
+p2_5 4.56s -0.31 Hesabı öde de avranı görelim.
+p2_6 4.76s -0.33 Hesabı öde de auranı görelim.
+p3_0 1.68s -0.46 Senin avran kaç lan?
+p3_1 1.72s -0.57 Senin avuran kaç lan?
+p3_2 1.96s -0.48 Senin ağıran kaç lan?
+p3_3 1.80s -0.46 Senin avran kaç lan?
+p3_4 2.60s -0.52 Senin avran kaç lan?
+p3_5 1.76s -0.39 Senin avran kaç lan?
+p3_6 2.64s -0.53 Senin ağıran kaç lan?

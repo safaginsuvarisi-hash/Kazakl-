@@ -1,0 +1,9 @@
+p1_0 3.64s -0.38 Lan yeter! Adam sana çay getirdi. Çay!
+p1_1 3.80s -0.42 Lan yeter! Adam sana çay getirdi. Çay...
+p1_2 2.88s -0.35 Lan yeter, adam sana çay getirdi, çay!
+p1_3 3.96s -0.43 Lan! Yeter! | -0.43 Adam sana çay getirdi. Çay!
+p1_4 4.12s -0.49 Lan yeter, adam sana çay getirdi, çay.
+p1_5 3.52s -0.43 Lam yeter. Adam sana çay getirdi. Çay!
+p1_6 3.72s -0.38 Lan yeter! Adam sana çay getirdi, çay!
+p1_7 3.04s -0.30 Lan yeter! Adam sana çay getirdi. Çay!
+p1_8 3.44s -0.38 Lan yeter! Adam, sana çay getirdi. Çay!

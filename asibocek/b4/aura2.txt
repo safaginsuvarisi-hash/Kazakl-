@@ -1,0 +1,28 @@
+g1n 2.62s -0.61 Kanka, dan auras iksibin.
+G1n 2.06s -0.73 Konka, denoha exhibin.
+g3n 2.26s -0.49 Dayı boş yapma, sal bizi.
+g4n 1.87s -0.74 Ağabey, Ayban Atsın?
+G4n 2.42s -0.60 Apii, iban açsan olur mu?
+g1a 3.22s -0.41 Tanka dayının avrası eksi bin.
+G1a 3.07s -0.35 Kanka dayının aura eksi bin.
+g3a 3.05s -0.33 Dayı boş yapma, sağ ol bizi.
+g4a 2.81s -0.47 Ağabey İban Atsan
+G4a 4.13s -0.52 Ağabey | -0.52 İban atsan olur mu?
+g2e0 2.66s -0.29 Aynen kanka full cringe
+g2e1 2.71s -0.43 Aynen kanka full cringe
+g2e2 2.66s -0.33 Aynen kanka full cringe.
+k1e 2.57s -0.33 Doktor yok mu? Doktor.
+K1e 3.89s -0.42 Doktor. | -0.42 Doktor yok mu? Doktor.
+g2v0 2.30s -0.62 Aynen Kanka, Falkirink
+g2v1 2.42s -0.67 Aynen Kanka, Full Cringe
+g2v2 2.26s -0.55 Aynen Kanka, Full Crank
+k1v 1.97s -0.53 Doktor yok mu? | -0.53 Doktor!
+K1v 2.74s -0.47 Doktor! Doktor yok mu? Doktor!
+d1a 3.82s -0.36 Evladım, çayınız soğumasın.
+d2a0 3.46s -0.59 full cringe oldun kanka
+d2a1 3.46s -0.49 full cringe oldun kanka
+d2a2 3.46s -0.59 full cringe oldun kanka
+d1b 3.19s -0.82 Evletem, Keyniz Sagya Mason.
+d2b0 2.64s -0.60 Falkirink Olden, Kanka
+d2b1 2.38s -0.58 Full Cringe Olden Kanka
+d2b2 2.30s -0.53 Falkrink Olden Kanker
