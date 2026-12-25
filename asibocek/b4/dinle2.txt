@@ -1,0 +1,19 @@
+q0_4.3 1.73s -0.43 Akü'den alıp kendi yerdi.
+q0_2.5 1.73s -0.45 Akü'den alıp kendi yerdi.
+q1_4.3 1.72s -0.46 Akif'den alıp kendi yerdi.
+q1_2.5 1.72s -0.47 Oküden alıp kendi yerdi.
+q2_4.3 1.73s -0.39 Bakirden aldı, kendi yedi.
+q2_2.5 1.73s -0.30 Akif'den aldı, kendi yedi.
+q3_4.3 1.79s -0.59 O kirden alır kendi yerdi.
+q3_2.5 1.79s -0.42 Akirden alır kendi yerdi.
+q4_4.3 1.95s -0.56 Bucky'den alıp kendi yerdi.
+q4_2.5 1.95s -0.42 Bak evden, alıp kendi yerdi.
+q5_4.3 1.87s -0.29 O fakirden alıp kendi yerdi.
+q5_2.5 1.87s -0.30 O fakirden alıp kendi yerdi.
+c0 0.59s -1.04 Hırsız
+c1 0.59s -1.18 Hırsız
+c2 0.77s -0.87 Hırsızlar!
+c3 0.77s -0.84 Hırsızlar!
+c4 0.71s -0.76 Hırsız.
+c5 2.36s -0.44 Hırsız | -0.44 Hırsız
+c6 0.59s -0.95 Lüses
