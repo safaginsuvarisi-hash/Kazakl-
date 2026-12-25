@@ -24,6 +24,14 @@ d2b1.mp3
 d2b2.mp3
 dinle.txt
 dinle2.txt
+dinle9.txt
+e0.wav
+e1.wav
+e2.wav
+e3.wav
+e4.wav
+e5.wav
+e6.wav
 f1.mp3
 f1_a.mp3
 f1_b.mp3
