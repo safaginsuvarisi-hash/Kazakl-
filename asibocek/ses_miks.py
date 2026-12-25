@@ -6,8 +6,8 @@ def load(n,af):
     x=np.frombuffer(b,np.float32).astype(float); k=np.where(np.abs(x)>np.abs(x).max()*.03)[0]; x=x[max(0,k[0]-400):k[-1]+1800]; return x/np.abs(x).max()
 st=lambda n,f='shifted',t=1:f'rubberband=pitch={2**(n/12):.4f}:formant={f}:tempo={t}'
 flt=lambda x,t,f,o=2:sosfilt(butter(o,f,t,fs=sr,output='sos'),x)
-def asi(x,d=2.6):  # sert, baskın
-    n=len(x);t=np.arange(n)/sr; sub=x*(1+.35*np.sign(np.sin(2*np.pi*46*t))) ; y=np.tanh(sub*d)/np.tanh(d); y=flt(y,'low',7500)+.45*flt(y,'band',[1800,3800])+.35*flt(y,'band',[110,260]); return y/np.abs(y).max()
+def asi(x,d=2.6,h=.35):  # sert, baskın
+    n=len(x);t=np.arange(n)/sr; sub=x*(1+h*np.sign(np.sin(2*np.pi*46*t))) ; y=np.tanh(sub*d)/np.tanh(d); y=flt(y,'low',7500)+.45*flt(y,'band',[1800,3800])+.35*flt(y,'band',[110,260]); return y/np.abs(y).max()
 def uzat(x,a,b,k):  # ünlüyü uzat
     i,j=int(a*sr),int(b*sr); p=x[i:j].astype(np.float32)
     q=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-f','f32le','-ar',str(sr),'-ac','1','-i','-','-af',f'rubberband=tempo={1/k}','-f','f32le','-'],input=p.tobytes(),capture_output=True).stdout,np.float32).astype(float)
@@ -17,7 +17,7 @@ L['z1']=load('z1_0',st(3.2,t=1.04));L['z2']=load('z2_0',st(3.2,t=1.0));L['z3']=l
 L['f1']=load('f1_1',st(4.5,t=1.0));L['f2']=load('f2_1',st(4.5,t=.98))
 y=load('a1b_1',st(-3.2));e=np.array([np.sqrt(np.mean(y[i:i+480]**2)) for i in range(0,len(y)-480,480)]);print('yeter',len(y)/sr,np.round(e,2).tolist())
 L['a1']=asi(uzat(y,.283,.355,8.5) if len(y)/sr>.5 else uzat(y,.24,.34,6),4)
-L['a2']=asi(load('a2_1',st(-3.2)),3.4);L['a3']=asi(load('a3_1',st(-2.6,t=.93)),1.6);L['a4']=asi(load('a4_0',st(-3.6)),1.8)
+L['a2']=asi(load('a2_1',st(-3.2)),3.4);L['a3']=asi(load('a3_1',st(-2.2,t=.88)),1.3,.08);L['a4']=asi(load('a4_0',st(-3)),1.4,.12)
 for k in L: print(k,round(len(L[k])/sr,2))
 dur={k:len(v)/sr for k,v in L.items()}
 t={};c=.12
