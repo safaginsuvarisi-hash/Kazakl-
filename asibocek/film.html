@@ -1,0 +1,51 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000;overflow:hidden}#w{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0}#bg{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}svg{position:absolute;left:0;top:0}</style><div id=w><img id=bg src=bg.png><div id=f></div></div>
+<script src=lib.js></script><script src=oyuncu.js></script><script src=tim.js></script><script>
+const SUB=[['z1','Fakiri dövme, montunu yırt!'],['f1','Abi… onun daha on bir taksiti vardı.'],['z2','Öbür kolu da peşin alayım!'],['a1','YETEEEER!'],['a2','KAFA LAN BU!'],['a3','Bİ BİTMEDİNİZ LAN!'],['z3','Abi… üşüyorum.'],['f2','Taksitle vereyim mi?'],['a4','Zengini dövme, kürkünü al.']];
+const COL={z:'#ffd257',f:'#ffffff',a:'#ff6a3a'};
+const kar=(f,n=60)=>{let s='';for(let i=0;i<n;i++){const y=(R(i+99)*2000+f*(4+R(i)*6))%2000-40;s+=`<circle cx="${(R(i)*1160+Math.sin(f*.03+i)*26)%1100}" cy="${y}" r="${2.5+R(i+50)*6}" fill="#fff" opacity="${.4+R(i+7)*.5}"/>`}return s};
+const say=(k,t)=>{const i=Math.floor((t-T[k])*30);return i>=0&&i<ENV[k].length?ENV[k][i]:0};
+const txt=(s,x,y,z,c,rot=0,sw=.24)=>`<text transform="translate(${x} ${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans" font-weight="900" font-size="${z}" fill="${c}" stroke="#0c0608" stroke-width="${z*sw}" paint-order="stroke" stroke-linejoin="round">${s}</text>`;
+const yildiz=(x,y,r,n,c,rot)=>{let d='';for(let i=0;i<n*2;i++){const a=i/n*Math.PI+rot,q=i%2?r*.56:r*(.9+R(i)*.25);d+=(i?'L':'M')+(x+Math.cos(a)*q)+' '+(y+Math.sin(a)*q)}return P(d+'Z',c,12)};
+const hiz=(f,c='rgba(255,240,200,.55)',cx=540,cy=900)=>{let s='';for(let i=0;i<34;i++){const a=i/34*6.283+R(i+f%5)*.12,r=520+R(i*3+f%4)*170;s+=`<path d="M${cx+Math.cos(a)*r} ${cy+Math.sin(a)*r*1.35}L${cx+Math.cos(a-.03)*1700} ${cy+Math.sin(a-.03)*2100}L${cx+Math.cos(a+.03)*1700} ${cy+Math.sin(a+.03)*2100}Z" fill="${c}"/>`}return s};
+const masa=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${P('M-16 -150H16L22 0H-22Z','#4a3024',7)}${P('M-60 0Q0 -34 60 0Z','#3a241c',7)}<ellipse cx="0" cy="-156" rx="150" ry="36" fill="#9a2f22" stroke="${I}" stroke-width="8"/><ellipse cx="0" cy="-162" rx="126" ry="26" fill="#b8402c"/></g>`;
+// iki kişilik kopma sahnesi. y: hangi kol (1 sağ, 2 sol)
+function kopma(t,f,no){const kT=no===1?T.CIRT1:T.CIRT2,zk=no===1?'z1':'z2',q=cl((t-kT)/.09),k=(t-kT)*30,pull=cl((t-(kT-.55))/.5),jit=pull&&q<1?Math.sin(f*2.1)*4*pull:0;
+ const zx=820+q*34+pull*8,fx=(no===1?470:500)-q*22+jit,Fs=.78,Zs=.9,by=1500;
+ // zorbanın eli dünyada nereye?
+ const tut=no===1?[fx+150*Fs,by-300*Fs]:[fx+30*Fs,by-286*Fs],sav=[zx-250-Math.sin(cl(k/12)*1.57)*0,by-560-eo(k/7)*150],hw=q<=0?tut:[lp(tut[0],sav[0]+ (no===2?90:60),eo(k/6)),lp(tut[1],sav[1],eo(k/6))],hl=[(zx-hw[0])/Zs,(hw[1]-by)/Zs];
+ const F=fakir({x:fx,y:by,s:Fs,f,tilt:-4-q*7+jit*.6,lx:12,ly:q?-4:4,yR:no===2||q>0?1:0,yL:no===2&&q>0?1:0,el:no===1?{r:q?[120,-230]:[150,-300],l:q?[-70,-300]:[-100,-200]}:{l:q?[-110,-220]:[30,-286],r:[96,-210]}});
+ const Z=zorba({x:zx,y:by-10,s:Zs,flip:1,f,m:say(zk,t),tilt:3+Math.sin(f*.2)*2+q*5,el:{l:[-128,-190],r:hl,rr:180},hy:-say(zk,t)*8});
+ const pr=q>0?kolParca(hw[0]-(6),hw[1]-34,-70+Math.sin(f*.5)*8,.86):'';
+ const A=masa(120,1360,.62)+asi({x:200,y:1395,s:.5,f,el:{},lx:16});
+ return A+F+Z+pr+(q>0?el(hw[0],hw[1],23,'#eab04c',180):'')+pamuk(fx+(no===1?90:-60),by-290,k)+(k>=0&&k<16?txt('CIRT!',575,1745-eo(k/6)*30,170*bk(k/6)||1,'#ffffff',-10):'')}
+const SH=[
+ [0,(t,f,p)=>({c:[572,1170,lp(1.1,1.2,p)],g:kopma(t,f,1),sh:t>T.CIRT1&&t<T.CIRT1+.25?12:0})],
+ [T.f1-.08,(t,f,p)=>({c:[500,1010,lp(1.62,1.8,p)],g:fakir({x:500,y:1500,s:1,f,m:say('f1',t),yR:1,lx:t<T.f1+.9?22:-2,ly:t<T.f1+.9?16:-6,tilt:Math.sin(f*.07)*3,el:{r:[96,-230],l:[62,-344]}})})],
+ [T.YUDUM,(t,f,p,k)=>{const u=cl(k/9)-cl((k-24)/8),seg=cl((k-27)/5);return{c:[540,1080,lp(1.45,1.62,p)],g:asi({x:540,y:1640,s:.98,f,lx:18,ly:4,seg,lid:.44+u*.16,el:{cay:[lp(196,70,eo(u)),lp(-348,-392,eo(u))]}})+(seg?S(`M690 1040l22 -14M694 1060l28 4M688 1022l14 -24`,'#ffd257',7,`opacity="${seg}"`):'')}}],
+ [T.z2-.06,(t,f,p)=>({c:[600,1150,lp(1.12,1.22,p)],g:kopma(t,f,2),sh:t>T.CIRT2&&t<T.CIRT2+.25?12:0})],
+ [T.BARDAK,(t,f,p,k)=>{const d=eo(cl((k-4)/14)),kz=cl((k-20)/16);const bx=540+lp(196,250,d)*.98,by=1640+lp(-348,-128,d)*.98;return{c:[lp(600,540,ei((k-14)/14)),lp(1200,1075,ei((k-14)/14)),lp(1.2,2.1,ei((k-14)/22))],sh:kz*5,g:asi({x:540,y:1640,s:.98,f:k<18?f:180,lx:k<18?18:12,ly:4,kiz:kz*.55,lid:.44+.1*kz,seg:0,el:{cay:[lp(196,250,d),lp(-348,-128,d)],cayYok:0,tes:k<18?1:2}})+masa(800,1660,.72)+(k>16?S(`M${bx-60} ${by-90}l-20 -20M${bx+60} ${by-90}l20 -20M${bx} ${by-120}v-26`,'#fff',7,`opacity="${cl(1-(k-16)/8)}"`):'')}}],
+ [T.a1-.04,(t,f,p,k)=>{const m=t<T.a2?Math.max(.55*(k>1),say('a1',t)):say('a2',t);return{c:[540,1090,t<T.a2?1.62+bk(k/7)*.2:1.95],sh:16,red:.34,g:hiz(f,'rgba(255,214,90,.75)')+asi({x:540,y:1640,s:.98,f,kiz:1,m,lx:Math.sin(f*1.7)*2,ly:0,hatUp:20+m*26,tilt:Math.sin(f*1.5)*3,el:{cay:[230,-480+Math.sin(f)*10],cayYok:1,sol:[-230,-480-Math.sin(f)*10],solAlt:[-190,-250],sagAlt:[190,-250],tes:0}}),big:1}}],
+ [T.PAT-.2,(t,f,p,k)=>{const h=(t-T.PAT)*30,sw=cl((k)/6),q=cl(h/1),kk=Math.max(0,h-2);const ax=360,zx=770+eo(kk/16)*70,by=1500,spin=h>0?Math.cos(kk*.75)*(kk<22?1:1):1,fl=kk<24?Math.cos(kk*.8):1;
+   const hp=h<0?[lp(250,-40,Math.min(1,sw*2))*1,lp(-600,-560,sw)]:[lp(345,120,eo(kk/10)),lp(-545,-430,eo(kk/10))];
+   const vr=h<0?[lp(60,345,ei(sw)),lp(-840,-560,ei(sw))]:hp;
+   const Z=`<g transform="translate(${zx} ${by}) rotate(${h>0?eo(kk/8)*9*Math.cos(kk*.3):0}) scale(${.88*(h>0?(Math.abs(fl)<.12?.12:fl):1)} .88) translate(${-0} 0)">`+zorba({x:0,y:0,s:1,flip:1,f,durum:h>0?'sok':'keyif',tilt:h>0?16:0,m:.1,el:h>0?{l:[-230,-460],r:[230,-440]}:{l:[-128,-190],r:[128,-200]}})+'</g>';
+   const gz=h>0?`<g transform="translate(${zx+kk*9} ${by-560-kk*24+kk*kk*.95}) rotate(${kk*24}) scale(.9) translate(0 556)">${gozluk}</g>`:'';
+   return{c:[590,1120,h>=0&&h<4?1.5:1.24],sh:h>=0&&h<12?30*(1-h/12):0,fl:h>=0&&h<2?.85:0,g:(h>0&&h<16?yildiz(700,990,330*bk(h/4),13,'#ffcf3a',.2)+yildiz(700,990,220*bk(h/4),11,'#fff6d8',.5):'')+Z+asi({x:ax,y:by+30,s:.9,f,kiz:1,m:.35,tilt:h<0?-8:9,lx:16,el:{vur:vr,vr:h<0?-70:-20,vb:-1,tes:0,sol:[-190,-300]}})+gz+(h>=0?txt('PAAAT!',560,560,178*bk(h/5)||1,'#ff3b24',-9):'')}}],
+ [T.a3-.02,(t,f,p)=>({c:[540,1095,lp(1.72,1.82,p)],sh:5*say('a3',t),red:.16,g:asi({x:540,y:1640,s:.98,f,kiz:.9,m:say('a3',t),lx:14,tilt:Math.sin(f*.7)*3,hatUp:say('a3',t)*14,el:{vur:[214+Math.sin(f*.9)*20,-430-say('a3',t)*40],vr:-80,tes:0}})})],
+ [T.KURK,(t,f,p,k)=>{const h=bk((k-6)/8),d=cl((k-6)/8);return{c:[540,1130,1.42],sh:k>13&&k<19?10:0,g:fakir({x:540,y:1590,s:1,f,yR:1,yL:1,kurk:k<6?0:Math.max(.02,d),lx:0,ly:d<1?-24:0,tilt:d>=1?Math.sin(k*.9)*4*Math.exp(-(k-14)*.2):0})+(k>=14?[0,1,2,3,4].map(i=>{const a=i*1.256+k*.05;return `<g transform="translate(${540+Math.cos(a)*300} ${1080+Math.sin(a)*330}) scale(${.6+.4*Math.sin(k*.5+i)})">${P('M0 -34L9 -9L34 0L9 9L0 34L-9 9L-34 0L-9 -9Z','#fff3b0',4)}</g>`}).join(''):'')+(k<14?S('M300 520V900M420 420V820M660 420V820M780 520V900','rgba(255,255,255,.7)',10):'')}}],
+ [T.z3-.1,(t,f,p)=>({c:[540,1080,lp(1.5,1.6,p)],g:zorba({x:540+Math.sin(f*2.3)*5,y:1590,s:.98,f,durum:'usu',m:say('z3',t),tilt:Math.sin(f*2)*1.6})+(()=>{let s='';for(let i=0;i<5;i++)s+=S(`M${230+i*8} ${900+i*110}q18 14 0 30q-18 14 0 30M${850-i*8} ${900+i*110}q18 14 0 30q-18 14 0 30`,'#a8dcff',7,'opacity=".8"');return s})()})],
+ [T.f2-.1,(t,f,p)=>({c:[lp(520,500,p),1090,lp(1.3,1.42,p)],g:zorba({x:850+Math.sin(f*2.3)*4,y:1500,s:.74,flip:0,f,durum:'usu',tilt:Math.sin(f*2)*1.5})+fakir({x:440,y:1600,s:.98,f,kurk:1,m:say('f2',t),lx:16,ly:0,tilt:4+Math.sin(f*.12)*2,el:{r:[190,-330+Math.sin(f*.3)*8],l:[-90,-210]}})})],
+ [T.a4-.12,(t,f,p,k)=>{const kk=t-T.KART,u=cl(k/8)*0;return{c:[540,1100,lp(1.42,1.56,cl((t-T.a4)/2))],kart:kk,g:asi({x:540,y:1640,s:.98,f,m:say('a4',t)*.8,lx:kk>0?0:14,ly:kk>0?0:6,lid:kk>.5&&kk<.9?.8:.42,el:{cay:[lp(196,176,0),-348+Math.sin(f*.1)*5]}})}}],
+];
+function ciz(f){const t=f/30;let i=0;while(i+1<SH.length&&SH[i+1][0]<=t)i++;const a=SH[i][0],b=i+1<SH.length?SH[i+1][0]:T.END;uid=0;const r=SH[i][1](t,f,cl((t-a)/(b-a)),Math.round((t-a)*30));
+ const[cx,cy,z]=r.c,sx=r.sh?(R(f*3)-.5)*2*r.sh:0,sy=r.sh?(R(f*3+1)-.5)*2*r.sh:0,tx=540-cx*z+sx,ty=960-cy*z+sy;
+ // arka plan daha az hareket eder (derinlik)
+ const bz=1+(z-1)*.6,bx=540-(540+(cx-540)*.6)*bz+sx*.6,by=960-(960+(cy-960)*.75)*bz+sy*.6;document.getElementById('bg').style.transform=`translate(${cl(bx,1080-1080*bz,0)}px,${cl(by,1920-1920*bz,0)}px) scale(${bz})`;
+ let s=r.red?`<rect width="1080" height="1920" fill="#e02a10" opacity="${r.red}"/>`:'';s+=`<g transform="translate(${tx} ${ty}) scale(${z})">${r.g}</g>`+kar(f);
+ s+=`<defs><radialGradient id="vg" cx=".5" cy=".5" r=".78"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".5"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#vg)"/>`;
+ if(r.fl)s+=`<rect width="1080" height="1920" fill="#fff" opacity="${r.fl}"/>`;
+ for(const[k,m]of SUB){const e=T[k]+DUR[k]+.12;if(t<T[k]-.02||t>=e)continue;const big='a1a2a3'.includes(k),W=m.split(' ');if(big){const q=bk((t-T[k])*30/5),n=k==='a1'?168:k==='a2'?120:86;s+=txt(m,540+(R(f)-.5)*10,k==='a3'?1640:1640,n*Math.max(.2,q),k==='a1'?'#ff3b24':'#ffd257',k==='a1'?-4:2,.2)}else{const n=Math.ceil(W.length/3),per=Math.ceil(W.length/n),tot=m.length;let c=0,sec='';for(let j=0;j<W.length;j+=per){const q=W.slice(j,j+per).join(' ');if((t-T[k])/DUR[k]>=c/tot)sec=q;c+=q.length+1}s+=txt(sec,540,1640,Math.min(84,1500/sec.length+6),COL[k[0]])}}
+ if(r.kart>0){const q=bk(r.kart*30/7);s+=txt('ZENGİNİ DÖVME,',540,300,98*Math.max(.1,q),'#ffffff');if(r.kart>.35)s+=txt('NEYİNİ AL?',540,420,110*Math.max(.1,bk((r.kart-.35)*30/7)),'#ffd257');if(r.kart>.8)s+=txt('Sen tamamla, yoruma yaz',540,1640,62*Math.max(.1,bk((r.kart-.8)*30/7)),'#ffffff')}
+ document.getElementById('f').innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${s}</svg>`;}
+const FILM={ciz,N:Math.round(T.END*30),st:SH.map(x=>x[0]).concat(T.END)};
+</script>
