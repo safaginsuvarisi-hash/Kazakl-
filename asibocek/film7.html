@@ -1,0 +1,50 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000;overflow:hidden}#w{position:absolute;left:0;top:0;width:1080px;height:1920px;overflow:hidden;transform-origin:0 0}#bg{position:absolute;left:0;top:0;width:1080px;height:1920px;transform-origin:0 0}svg{position:absolute;left:0;top:0}</style><div id=w><img id=bg src=bg.png><div id=f></div></div>
+<script src=lib.js></script><script src=oyuncu.js></script><script src=tim7.js></script><script>
+const AD=['Yeter lan yeter','Mahalle abisi','Oğlum yeter lan','Lan yeter','Yeter ulan'];
+const M1=['YETER LAN YETER!','YA YETER BE KARDEŞİM!','OĞLUM YETER LAN!','LAN YETER!','YETER ULAN!'],M2=['Adam bi su içti be!','Adam su içti, su!','Herif bi bardak su içmiş ya!','Bi bardak su içti adam!','Adamın içtiği bi su be!'];
+const SUB=[];for(let i=1;i<6;i++)for(const r of 'xy'){const p='b'+r+i,q='d'+r+i;T[q]=T['S'+r+i];DUR[q]=T[p]+DUR[p]-T[q];SUB.push([p,M1[i-1]],[q,M2[i-1]]);}
+for(let i=1;i<6;i++)for(const r of 'xy')DUR['b'+r+i]=T['S'+r+i]-T['b'+r+i]-.12;
+const COL={z:'#ffd257',f:'#ffffff',a:'#ff6a3a'};
+const kar=(f,n=60)=>{let s='';for(let i=0;i<n;i++){const y=(R(i+99)*2000+f*(4+R(i)*6))%2000-40;s+=`<circle cx="${(R(i)*1160+Math.sin(f*.03+i)*26)%1100}" cy="${y}" r="${2.5+R(i+50)*6}" fill="#fff" opacity="${.4+R(i+7)*.5}"/>`}return s};
+const say=(k,t)=>{const i=Math.floor((t-T[k])*30);return i>=0&&i<ENV[k].length?ENV[k][i]:0};
+const txt=(s,x,y,z,c,rot=0,sw=.24)=>`<text transform="translate(${x} ${y}) rotate(${rot})" text-anchor="middle" dominant-baseline="middle" font-family="DejaVu Sans" font-weight="900" font-size="${z}" fill="${c}" stroke="#0c0608" stroke-width="${z*sw}" paint-order="stroke" stroke-linejoin="round">${s}</text>`;
+const yildiz=(x,y,r,n,c,rot)=>{let d='';for(let i=0;i<n*2;i++){const a=i/n*Math.PI+rot,q=i%2?r*.56:r*(.9+R(i)*.25);d+=(i?'L':'M')+(x+Math.cos(a)*q)+' '+(y+Math.sin(a)*q)}return P(d+'Z',c,12)};
+const hiz=(f,c='rgba(255,240,200,.55)',cx=540,cy=900)=>{let s='';for(let i=0;i<34;i++){const a=i/34*6.283+R(i+f%5)*.12,r=520+R(i*3+f%4)*170;s+=`<path d="M${cx+Math.cos(a)*r} ${cy+Math.sin(a)*r*1.35}L${cx+Math.cos(a-.03)*1700} ${cy+Math.sin(a-.03)*2100}L${cx+Math.cos(a+.03)*1700} ${cy+Math.sin(a+.03)*2100}Z" fill="${c}"/>`}return s};
+const masa=(x,y,s)=>`<g transform="translate(${x} ${y}) scale(${s})">${P('M-16 -150H16L22 0H-22Z','#4a3024',7)}${P('M-60 0Q0 -34 60 0Z','#3a241c',7)}<ellipse cx="0" cy="-156" rx="150" ry="36" fill="#9a2f22" stroke="${I}" stroke-width="8"/><ellipse cx="0" cy="-162" rx="126" ry="26" fill="#b8402c"/></g>`;
+
+const bardak=(x,y,k,dolu=1)=>`<g transform="translate(${x} ${y}) scale(${k})">${P('M-30 -84L-24 4H24L30 -84Z','rgba(225,242,255,.55)',6)}${dolu?`<path d="M${-28} ${-84+60*(1-dolu)}L-22 0H22L28 ${-84+60*(1-dolu)}Z" fill="#7cc8f4" opacity=".9"/>`:''}${S('M-19 -74L-15 -14','rgba(255,255,255,.85)',6)}</g>`;
+const sis=(x,y,k,r=0)=>`<g transform="translate(${x} ${y}) rotate(${r}) scale(${k})">${S('M-120 0H128',I,13)}${S('M-120 0H128','#cfd4dc',6)}${[0,1,2,3,4].map(i=>P(`M${-92+i*38} -20q17 -9 34 0v38q-17 9 -34 0Z`,i%2?'#d8432a':'#8a4420',5)).join('')}${S('M-86 -12h14M-10 -12h14M66 -12h14','rgba(255,255,255,.4)',5)}</g>`;
+const tabak=(x,y,k,ic='')=>`<g transform="translate(${x} ${y}) scale(${k})"><ellipse cx="0" cy="0" rx="130" ry="34" fill="#f4efe6" stroke="${I}" stroke-width="7"/><ellipse cx="0" cy="-4" rx="100" ry="22" fill="#ddd4c6"/>${ic}</g>`;
+const kemik=(x,y,r)=>`<g transform="translate(${x} ${y}) rotate(${r})">${P('M-34 -7H34Q36 -20 46 -14Q56 -6 46 0Q56 6 46 14Q36 20 34 7H-34Q-36 20 -46 14Q-56 6 -46 0Q-56 -6 -46 -14Q-36 -20 -34 -7Z','#f7efdc',5)}</g>`;
+const tavuk=P('M-74 -8C-78 -62 -30 -84 10 -78C56 -72 78 -40 70 -8Z','#c4722a',7)+P('M52 -30L92 -58Q104 -70 112 -58Q120 -52 108 -44L66 -10Z','#d8883a',6)+S('M-50 -30Q-40 -58 -8 -64','rgba(255,240,200,.6)',8);
+const baklava=[0,1,2,3,4].map(i=>P(`M${-62+(i%3)*42+(i>2?20:0)} ${-14-(i>2?26:0)}l22 -14l22 14l-22 14Z`,'#e0a03a',5)+`<circle cx="${-40+(i%3)*42+(i>2?20:0)}" cy="${-14-(i>2?26:0)}" r="6" fill="#6aa03a"/>`).join('');
+// sofra: üst çizgi Y; solda zenginin yığını, sağda bir bardak su
+const sofra=(Y,o={})=>`<g>${P(`M-60 ${Y}H1140V2400H-60Z`,'#f2ebe0',8)}${(()=>{let s='';for(let i=0;i<13;i++)for(let j=0;j<20;j++)if((i+j)%2)s+=`<rect x="${-60+i*95}" y="${Y+70+j*95}" width="95" height="95" fill="#c23428" opacity=".85"/>`;return s})()}${P(`M-60 ${Y}H1140V${Y+58}H-60Z`,'#fbf6ec',7)}</g>`+(o.bos?'':tabak(140,Y-2,.95,tavuk)+tabak(340,Y+18,1,'')+sis(330,Y-20,.95,-5)+sis(352,Y-52,.95,4)+sis(330,Y-84,.95,-3)+tabak(190,Y+92,.9,'')+kemik(150,Y+80,-14)+kemik(216,Y+74,22)+kemik(186,Y+58,-4)+tabak(480,Y+92,.8,baklava)+(o.suyok?'':bardak(o.sx||812,Y+58,1.02,o.su??.8)));
+const cG={wing:['#5a5a3a','#2c2c1c'],belly:['#b8b080','#7c7650'],head:['#a89c62','#7c7142'],pro:['#b4a868','#7c7244','#48421e'],limb:'#5c5632',shine:'#f0eac0'};
+const garson=o=>{const f=o.f;return roach({c:cG,w:.86,...o,antB:ant([[-50,-690],[-70,-800],[-130,-850],[-200,-820+Math.sin(f*.08)*9]],8,2,'#48421e')+ant([[50,-690],[70,-800],[130,-850],[200,-820+Math.sin(f*.08+1)*9]],8,2,'#48421e'),
+ cloth:()=>P('M-84 -426C-146 -400 -150 -240 -120 -100Q0 -62 120 -100C150 -240 146 -400 84 -426Z','#f6f3ec',8)+P('M-88 -424C-150 -396 -152 -240 -122 -100L-30 -84L-14 -240Z','#26242c',7)+P('M88 -424C150 -396 152 -240 122 -100L30 -84L14 -240Z','#1e1c24',7)+P('M0 -398L-44 -420V-374ZM0 -398L44 -420V-374Z','#c2281c',6)+`<circle cx="0" cy="-398" r="11" fill="#c2281c" stroke="${I}" stroke-width="5"/>`,
+ face:u=>eye(u,-52,-556,38,38,{lx:o.lx||0,ly:6,r:19,iris:'#3a4a2a',lid:.5,lc:'#7c7142'})+eye(u,52,-556,38,38,{lx:o.lx||0,ly:6,r:19,iris:'#3a4a2a',lid:.5,lc:'#7c7142'})+S('M-90 -616H-20M20 -616H90',I,12)+S('M-26 -462H26',I,8),
+ hat:P('M-120 -650C-90 -730 90 -730 120 -650C70 -684 -70 -684 -120 -650Z','#1a1618',7)+S('M0 -700V-676','#6a5a5a',5),
+ arms:kol([-100,-366],o.l||[-120,-190],84,1,24,'#f6f3ec','#fff',{nospike:1})+el((o.l||[-120,-190])[0],(o.l||[-120,-190])[1],21,'#8c8048')+kol([100,-366],o.r||[120,-190],84,-1,24,'#f6f3ec','#fff',{nospike:1})+el((o.r||[120,-190])[0],(o.r||[120,-190])[1],21,'#8c8048',180)})};
+const fis=(x,y,w,h,f)=>{let d=`M${x-w/2} ${y}H${x+w/2}V${y+h}`;for(let i=8;i>=0;i--)d+=`L${x-w/2+i*w/8} ${y+h+(i%2?12:0)}`;let s=P(d+'Z','#fffdf4',6);for(let q=34;q<h-20;q+=34)s+=S(`M${x-w/2+16} ${y+q}h${w*(.3+R(q)*.22)}M${x+w/2-16} ${y+q}h${-w*(.12+R(q+1)*.08)}`,q%102===34?'#c2281c':'#6a6470',6);return s};
+const Z=(o)=>zorba({x:330,y:1590,s:.92,...o}),F=(o)=>fakir({x:800,y:1600,s:.8,lx:-16,...o}),TY=1330;
+const ikisi=(f,t,oz={},of={},os={})=>Z({f,tilt:2+Math.sin(f*.17)*2,...oz})+F({f,...of})+sofra(TY,os);
+const SH=[];
+for(let i=1;i<6;i++){
+ SH.push([T['B'+i],(t,f,p,k)=>({no:i,ilk:k,c:[540,1085,lp(1.35,1.42,p)],fl:k<3?.6*(1-k/3):0,g:asi({x:540,y:1640,s:.98,f,m:0,seg:cl(k/10),kiz:cl(k/14)*.5,ly:2,lid:.42,el:{cay:[196,-348]}})})]);
+ for(const r of 'xy'){SH.push([T['b'+r+i]-.04,(t,f,p,k)=>{const m=say('b'+r+i,t);return{no:i,c:[540,1090,1.5+bk(k/7)*.2],sh:12,red:.3,g:hiz(f,'rgba(255,214,90,.75)')+asi({x:540,y:1640,s:.98,f,kiz:1,m,hatUp:22+m*30,tilt:Math.sin(f*1.4)*3,el:{cay:[232,-490+Math.sin(f)*12],cayYok:1,sol:[-232,-490-Math.sin(f)*12],solAlt:[-190,-250],sagAlt:[190,-250],tes:0}})}}]);
+ SH.push([T['d'+r+i]-.05,(t,f,p,k)=>{const m=say('b'+r+i,t);return{no:i,c:[560,1075,lp(1.45,1.6,p)],sh:3+7*m,red:.2,g:hiz(f+3,'rgba(255,150,90,.5)')+asi({x:540,y:1640,s:.98,f,kiz:.95,m,hatUp:m*20,tilt:-4+Math.sin(f*.8)*4,el:{cay:[214,-486-m*46],cayYok:1,sol:[-190,-330+Math.sin(f*.9)*40],tes:0}})+bardak(540+214*.98,1640-(478+m*46)*.98,1.15,.8)+el(540+214*.98,1640-(494+m*46)*.98,25,'#a82a14',-90)}}]);}}
+SH.push([T.KART-.1,(t,f,p,k)=>({kart:t-T.KART,c:[540,1085,1.42],g:asi({x:540,y:1640,s:.98,f,lx:0,ly:0,lid:k>12&&k<22?.85:.42,el:{cay:[196,-348+Math.sin(f*.1)*5]}})})]);
+function ciz(f){const t=f/30;let i=0;while(i+1<SH.length&&SH[i+1][0]<=t)i++;const a=SH[i][0],b=i+1<SH.length?SH[i+1][0]:T.END;uid=0;const r=SH[i][1](t,f,cl((t-a)/(b-a)),Math.round((t-a)*30));
+ const[cx,cy,z]=r.c,sx=r.sh?(R(f*3)-.5)*2*r.sh:0,sy=r.sh?(R(f*3+1)-.5)*2*r.sh:0,tx=540-cx*z+sx,ty=960-cy*z+sy;
+ // arka plan daha az hareket eder (derinlik)
+ const bz=1+(z-1)*.6,bx=540-(540+(cx-540)*.6)*bz+sx*.6,by=960-(960+(cy-960)*.75)*bz+sy*.6;document.getElementById('bg').style.transform=`translate(${cl(bx,1080-1080*bz,0)}px,${cl(by,1920-1920*bz,0)}px) scale(${bz})`;
+ let s=r.red?`<rect width="1080" height="1920" fill="#e02a10" opacity="${r.red}"/>`:'';s+=`<g transform="translate(${tx} ${ty}) scale(${z})">${r.g}</g>`;
+ s+=`<defs><radialGradient id="vg" cx=".5" cy=".5" r=".78"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".5"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#vg)"/>`;
+ if(r.fl)s+=`<rect width="1080" height="1920" fill="#fff" opacity="${r.fl}"/>`;
+ for(const[k,m]of SUB){const e=T[k]+DUR[k]+.12;if(t<T[k]-.02||t>=e)continue;const big=true,W=m.split(' ');if(big){const q=bk((t-T[k])*30/5),n=k[0]==='b'?124:112;s+=txt(m,540+(R(f)-.5)*8,1640,Math.min(n,1330/m.length+8)*Math.max(.2,q),k[0]==='b'?'#ff3b24':'#ffd257',k[0]==='b'?-4:2,.2)}else{const n=Math.ceil(W.length/3),per=Math.ceil(W.length/n),tot=m.length;let c=0,sec='';for(let j=0;j<W.length;j+=per){const q=W.slice(j,j+per).join(' ');if((t-T[k])/DUR[k]>=c/tot)sec=q;c+=q.length+1}s+=txt(sec,540,1640,Math.min(84,1500/sec.length+6),'#ff6a3a')}}
+ if(r.no){const q=r.ilk!=null?Math.max(.1,bk(r.ilk/7)):1;s+=`<circle cx="150" cy="250" r="${98*q}" fill="#ff3b24" stroke="#0c0608" stroke-width="14"/>`+txt(r.no,150,256,130*q,'#ffffff',0,.12)+txt(AD[r.no-1],625,252,Math.min(74,1150/AD[r.no-1].length+6),'#ffd257')}
+ if(r.kart>0)s+=txt('HANGİSİ?',540,290,82*Math.max(.1,bk(r.kart*30/7)),'#ffd257')+txt('1   2   3   4   5',540,1640,110*Math.max(.1,bk((r.kart-.3)*30/7)),'#ffffff');
+ document.getElementById('f').innerHTML=`<svg width="1080" height="1920" viewBox="0 0 1080 1920">${s}</svg>`;}
+const FILM={ciz,N:Math.round(T.END*30),st:SH.map(x=>x[0]).concat(T.END)};
+</script>
