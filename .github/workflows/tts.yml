@@ -1,54 +1,20 @@
-name: edge-tts
+name: asibocek-ses
 on:
   push:
-    branches: [mont2-c]
-    paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
-  workflow_dispatch:
-concurrency:
-  group: tts-mont2-c
-  cancel-in-progress: false
+    branches: [asibocek]
+    paths: [asibocek/ses.py, .github/workflows/tts.yml]
 permissions:
   contents: write
 jobs:
-  klon:
+  ses:
     runs-on: ubuntu-latest
-    strategy:
-      fail-fast: false
-      matrix:
-        shard: [0, 1, 2, 3, 4, 5]
     steps:
       - uses: actions/checkout@v4
       - uses: actions/setup-python@v5
-        with:
-          python-version: '3.10'
-      - name: Kur
-        run: |
-          pip install edge-tts
-          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
-          pip install torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
-          pip install "numpy<2" librosa==0.10.1 soundfile pydub eng_to_ipa inflect unidecode pypinyin cn2an jieba langid huggingface_hub
-          pip install --no-deps git+https://github.com/myshell-ai/OpenVoice.git
-      - name: Klonla
-        env:
-          SHARD: ${{ matrix.shard }}
-          SHARDS: 6
-        run: python clone.py
-      - uses: actions/upload-artifact@v4
-        with:
-          name: ses-${{ matrix.shard }}
-          path: out_ses/*.mp3
-  topla:
-    needs: klon
-    runs-on: ubuntu-latest
-    steps:
-      - uses: actions/checkout@v4
-      - uses: actions/download-artifact@v4
-        with:
-          pattern: ses-*
-          merge-multiple: true
-          path: /tmp/o
+        with: {python-version: '3.11'}
+      - run: pip install edge-tts faster-whisper
+      - run: python asibocek/ses.py
       - run: |
           git config user.name "github-actions"; git config user.email "actions@github.com"
-          rm -rf out_ses && mkdir out_ses && cp /tmp/o/*.mp3 out_ses/
-          git add -A out_ses && git diff --cached --quiet && exit 0
-          git commit -m "voice output" && git push
+          git add -A asibocek/ham && git diff --cached --quiet && exit 0
+          git commit -m "voice output" && git pull -q --rebase && git push
