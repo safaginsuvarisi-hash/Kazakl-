@@ -1,0 +1,19 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><div id=r></div><script src=lib.js></script><script>
+let g=`<defs>${lg('wl','#f0b860','#d98a42')}${lg('ti','#2f9a94','#1d6e70')}${lg('fl','#a8683c','#6e3e24')}${lg('sk','#bfe8ff','#f4fbff')}<radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".55" stop-opacity="0"/><stop offset="1" stop-opacity=".45"/></radialGradient><radialGradient id="lm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2b8" stop-opacity=".85"/><stop offset="1" stop-color="#ffd060" stop-opacity="0"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#wl)"/>`;
+// çini lambri
+g+=`<rect y="930" width="1080" height="330" fill="url(#ti)"/>`;for(let i=0;i<13;i++)for(let j=0;j<4;j++)g+=`<rect x="${i*90-30}" y="${930+j*82}" width="90" height="82" fill="${(i+j)%2?'#fff':'#0a3a40'}" opacity=".09"/><path d="M${i*90+15} ${946+j*82}l22 25l-22 25l-22 -25Z" fill="#ffd98a" opacity=".32"/>`;
+g+=P('M-20 908H1100V938H-20Z','#7c4a28',7);
+// pencere
+g+=P('M60 420H400V850H60Z','#7c4a28',9)+`<rect x="84" y="444" width="292" height="382" fill="url(#sk)" stroke="${I}" stroke-width="6"/>`+P('M84 826V660H150V600H216V700H280V630H376V826Z','#a8b8d8',4)+S('M230 444V826M84 620H376','#7c4a28',15)+P('M40 850H420V880H40Z','#96623a',7);
+for(const k of[0,1])g+=P(k?'M400 420H300Q330 560 396 640Z':'M60 420H160Q130 560 64 640Z','#d8485a',6);
+// raf + bardaklar + demlik
+const sf=(y,s)=>P(`M500 ${y}H1040V${y+26}H500Z`,'#96623a',7)+s;
+let a='';for(let i=0;i<7;i++)a+=cay(556+i*74,682,.8).replace(/<path d="M-8 -78[^>]*>/,'').replace('#b3300e','#dfeef2').replace('#ff9a55','#fff');g+=sf(714,a);
+let b='';for(let i=0;i<5;i++)b+=P(`M${524+i*62} 560V500H${570+i*62}V560Z`,['#d8485a','#2f7a9a','#6aa03a','#e0a13a','#8a5ab0'][i],6)+P(`M${520+i*62} 500H${574+i*62}V484H${520+i*62}Z`,'#f4eedd',5);
+b+=`<g transform="translate(930 560)">${P('M-62 0Q-78 -70 -40 -90H40Q78 -70 62 0Z','#c0c8d0',7)}${P('M-34 -92Q-46 -140 -20 -150H20Q46 -140 34 -92Z','#d8dee4',7)}${S('M62 -64q40 -8 44 -44M-62 -60q-44 0 -36 -46','#8a949e',11)}<circle cy="-160" r="10" fill="#7c4a28" stroke="${I}" stroke-width="5"/></g>`;g+=sf(560,b);
+// tabela
+g+=`<g transform="translate(770 330)"><rect x="-240" y="-66" width="480" height="122" rx="16" fill="#8a2418" stroke="${I}" stroke-width="9"/><rect x="-222" y="-49" width="444" height="88" rx="9" fill="none" stroke="#ffd98a" stroke-width="5"/><text y="16" text-anchor="middle" font-family="DejaVu Sans" font-weight="900" font-size="56" fill="#ffe9b0">ÇAY OCAĞI</text></g>`;
+// lamba
+g+=S('M540 0V120',I,8)+`<circle cx="540" cy="190" r="230" fill="url(#lm)"/>`+P('M460 180Q470 116 540 112Q610 116 620 180Z','#2f7a6a',7)+`<ellipse cx="540" cy="184" rx="34" ry="20" fill="#fff6d0" stroke="${I}" stroke-width="5"/>`;
+g+=`<rect y="1260" width="1080" height="660" fill="url(#fl)"/>`+P('M-20 1244H1100V1272H-20Z','#5a321c',6);for(let i=-3;i<14;i++)g+=S(`M${540+(i-5)*110} 1272L${540+(i-5)*250} 1920`,'rgba(50,20,10,.3)',5);for(const y of[1370,1530,1740])g+=S(`M0 ${y}H1080`,'rgba(50,20,10,.22)',5);
+document.getElementById('r').innerHTML=`<svg width='1080' height='1920' viewBox='0 0 1080 1920'>${g}<rect width="1080" height="1920" fill="url(#vg)"/></svg>`;</script>
