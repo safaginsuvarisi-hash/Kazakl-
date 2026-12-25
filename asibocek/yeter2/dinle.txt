@@ -1,10 +1,10 @@
 1b  Yeter lan! -0.57
-1d  Adam su içti. -0.69
+1d  Adam sıçtı. -0.61
 2b  Yeter lan! -0.55
-2d  Adam su içti. -0.69
-3b  Yeter lan! -0.49
-3d  Adam sıçtı. -0.67
+2d  Adam Sıçtı -0.78
+3b  Yeter lan! -0.48
+3d  Adam sıçtı. -0.55
 4b  Yeter lan! -0.45
-4d  Adam su içti. -0.37
-5b  Yeter lan! -0.50
-5d  Adam su içti. -0.38
+4d  Adam su içti. -0.40
+5b  Yeter lan! -0.52
+5d  Adam su içti. -0.35
