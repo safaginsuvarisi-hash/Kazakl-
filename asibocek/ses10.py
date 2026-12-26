@@ -14,7 +14,9 @@ def ld(n):
     x=np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',f'v2/{n}.mp3','-ac','1','-ar',str(sr),'-f','f32le','-'],capture_output=True).stdout,np.float32).astype(float);k=np.where(np.abs(x)>np.abs(x).max()*.012)[0];x=x[max(0,k[0]-1500):k[-1]+2200].copy();x[-900:]*=np.linspace(1,0,900);return x/np.abs(x).max()
 TY,RA,RB='d6t_5','d6a_5','d6b_4'
 ty=Rc(TY,.1);k1,k2=bol2(Rc(RA),.27)
-L={'k1':ty,'g1':berrak(rb(bosluk(ld('sg0'),.1),4.2,1.18),.4),'b1':berrak(rb(bosluk(ld('sb0'),.14),-4.3,1.16),.4),'a1':k1,'a1b':k2,'v1':berrak(rb(bosluk(ld('sv3'),.2),2,1.0),.4),'a2':Rc(RB),'k2':ty.copy()}
+from scipy.io import wavfile
+def wv(n): x=wavfile.read(f'v8/{n}.wav')[1].astype(float);return x/np.abs(x).max()
+L={'k1':ty,'g1':wv('u3'),'b1':berrak(rb(bosluk(ld('sb0'),.14),-4.3,1.16),.4),'a1':k1,'a1b':k2,'v1':berrak(rb(bosluk(ld('sv3'),.2),2,1.0),.4),'a2':Rc(RB),'k2':ty.copy()}
 d={k:len(v)/sr for k,v in L.items()};t={};c=.08
 def g(k,e=0):
     global c;t[k]=c;c+=e
