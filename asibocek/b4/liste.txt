@@ -50,6 +50,7 @@ d6t_6.wav
 d6t_7.wav
 d6t_8.wav
 dinle.txt
+dinle10.txt
 dinle2.txt
 dinle9.txt
 duk0.txt
@@ -169,6 +170,10 @@ sv0.mp3
 sv1.mp3
 sv2.mp3
 sv3.mp3
+u0.wav
+u1.wav
+u2.wav
+u3.wav
 uret.py
 y1.mp3
 y2.mp3

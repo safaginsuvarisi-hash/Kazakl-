@@ -1,0 +1,11 @@
+b4_cikti/u0.wav 0.0-2.0 -0.22  Tanka çekil, görüntüye giriyorsun.
+b4_cikti/u1.wav 0.0-2.0 -0.33  Kanka çekil kadrajıma girdin
+b4_cikti/u2.wav 0.0-2.0 -0.29  Kanka çekil, videoya giriyorsun.
+b4_cikti/u3.wav 0.0-2.0 -0.23  Kanka çekil kadrajı bozuyorsun
+asibocek/istek/vox10.mp3 0.0-1.5 -0.31  Doktor yok mu? Doktor.
+asibocek/istek/vox10.mp3 1.5-3.3 -0.31  Kanka çekil, kadrada giriyorsun.
+asibocek/istek/vox10.mp3 4.3-6.6 -0.31  Ben doktor değilim ama videosunu izledim.
+asibocek/istek/vox10.mp3 7.6-10.8 -0.31  Lan yeter, adam ölüyor. Siz çekiyorsunuz.
+asibocek/istek/vox10.mp3 11.2-12.9 -0.31  Abi, kaç izlendi?
+asibocek/istek/vox10.mp3 15.0-16.7 -0.31  Hah, şimdi çağırın doktoru.
+asibocek/istek/vox10.mp3 18.3-19.8 -0.31  Doktor yok mu? Doktor.
