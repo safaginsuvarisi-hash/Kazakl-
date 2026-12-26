@@ -1,0 +1,9 @@
+d6a_0.wav 3.92s -0.38 Lan yeter, adam ölüyor, siz çekiyorsunuz.
+d6a_1.wav 4.32s -0.43 Lam yeter. Adam ölüyor, siz çekiyorsunuz.
+d6a_2.wav 4.56s -0.52 Lan yeter. | -0.52 Adam ölüyor, siz çekiyorsunuz.
+d6a_3.wav 3.60s -0.40 Lan yeter. Adam ölüyor. Siz çekiyorsunuz.
+d6a_4.wav 4.72s -0.60 Lan Yeter! | -0.60 Adam Ölüyor! Siz Çekiyorsunuz!
+d6a_5.wav 3.80s -0.39 Lan yeter. Adam ölüyor. Siz çekiyorsunuz.
+d6a_6.wav 4.00s -0.37 Lan yeter! Adam ölüyor, siz çekiyorsunuz!
+d6a_7.wav 3.40s -0.38 Lan yeter! Adam ölüyor, siz çekiyorsunuz.
+d6a_8.wav 3.88s -0.43 Lan yeter, adam ölüyor, siz çekiyorsunuz.

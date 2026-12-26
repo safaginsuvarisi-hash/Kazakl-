@@ -1,0 +1,9 @@
+d6b_0.wav 2.24s -0.38 Hah, şimdi çağırındık dura.
+d6b_1.wav 2.80s -0.37 Hah, şimdi çağırın doktoru.
+d6b_2.wav 4.20s -0.46 Hah, şimdi çağırın doktoru.
+d6b_3.wav 5.32s -0.33 Hah, şimdi çağırın doktoru.
+d6b_4.wav 2.28s -0.34 Hah, şimdi çağırın doktoru.
+d6b_5.wav 4.64s -0.39 Hah, şimdi çağırın doktoru.
+d6b_6.wav 7.84s -0.43 Ah, şimdi çağırın doktoru.
+d6b_7.wav 4.36s -0.27 Hah, şimdi çağırın doktoru.
+d6b_8.wav 8.52s -0.44 Hah, şimdi çağırın doktoru.

@@ -1,0 +1,11 @@
+sg0.mp3 3.34s -0.26 Tanka çekil, kadraga giriyorsun.
+sg1.mp3 4.54s -0.51 Kanka çekil. | -0.51 Hadraga giriyorsun.
+sb0.mp3 3.86s -0.28 Ben doktor değilim ama videosunu izledim.
+sb1.mp3 4.90s -0.34 Ben doktor değilim. | -0.34 Ama videosunu izledim.
+sb2.mp3 4.27s -0.36 Ben doktor değilim ama videosunu izledim.
+sv0.mp3 3.89s -0.46 Ağabey | -0.46 Kaç izlendi
+sv1.mp3 2.76s -0.32 Ağabey kaç izlendi.
+sv2.mp3 2.28s -0.58 Api | -0.58 Kaç izlendi?
+sv3.mp3 2.30s -0.34 Ağabey kaç izlendi?
+st0.mp3 2.47s -0.36 Doktor yok mu? Doktor.
+st1.mp3 3.91s -0.44 Doktor. | -0.44 Doktor yok mu? Doktor.

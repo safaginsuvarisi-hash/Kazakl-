@@ -1,0 +1,9 @@
+d6t_0.wav 2.44s -0.43 Doktor yok mu? Doktor!
+d6t_1.wav 1.92s -0.43 Doktor yok mu? Doktor!
+d6t_2.wav 1.92s -0.42 Doktor yok mu? Doktor!
+d6t_3.wav 2.00s -0.55 Doktor yok mu? | -0.55 Doktor!
+d6t_4.wav 2.04s -0.48 Doktor yok mu? | -0.48 Doktor.
+d6t_5.wav 2.04s -0.40 Doktor yok mu? Doktor!
+d6t_6.wav 1.88s -0.44 Doktor yok mu? Doktor!
+d6t_7.wav 2.28s -0.60 Tukçu yapma, tukçuz!
+d6t_8.wav 2.20s -0.40 Doktor yok mu doktor?
