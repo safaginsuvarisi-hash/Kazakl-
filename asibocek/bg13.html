@@ -1,0 +1,15 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><div id=r></div><script src=lib.js></script><script>
+let g=`<defs>${lg('wl','#d8a860','#c08848')}${lg('nt','#10183e','#46589c')}${lg('fl','#8a5638','#5a3422')}<radialGradient id="lm" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff2b8" stop-opacity=".8"/><stop offset="1" stop-color="#ffd060" stop-opacity="0"/></radialGradient><radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".45"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#wl)"/>`;
+for(let i=0;i<12;i++)g+=`<rect x="${i*96}" width="46" height="1440" fill="#fff" opacity=".1"/>`;
+// dışarısı
+g+=P('M330 540H930V1440H330Z','url(#nt)',0);for(let i=0;i<24;i++)g+=`<circle cx="${345+R(i)*570}" cy="${560+R(i+40)*380}" r="${2+R(i+4)*3}" fill="#fff"/>`;
+for(let i=0;i<5;i++){const h=130+R(i+8)*150,x=330+i*120;g+=P(`M${x} 1200V${1200-h}L${x+60} ${1140-h}L${x+120} ${1200-h}V1200Z`,'#26305e',5)+P(`M${x-4} ${1204-h}L${x+60} ${1136-h}L${x+124} ${1204-h}L${x+60} ${1160-h}Z`,'#fff',4)+`<rect x="${x+42}" y="${1230-h}" width="34" height="40" fill="#ffd870" stroke="${I}" stroke-width="4"/>`}
+g+=P('M326 1200Q480 1160 630 1196T934 1190V1444H326Z','#e8f0ff',5)+P('M520 1444Q560 1300 620 1200H670Q720 1300 780 1444Z','#b8c4e0',4);
+g+=P('M286 500H974V1450H930V544H330V1450H286Z','#8a5230',9)+S('M308 530V1440M952 530V1440','#b87848',8);
+// açık kapı kanadı
+g+=P('M974 548L1090 500V1540L974 1448Z','#a8402e',8)+P('M996 620L1090 590V900L996 910Z','#8a3022',5)+`<circle cx="1000" cy="1010" r="17" fill="#ffd23a" stroke="${I}" stroke-width="5"/>`;
+// askılık
+g+=P('M30 560H256V604H30Z','#8a5230',7);for(const x of[70,142,214])g+=S(`M${x} 600v34q0 22 -22 20`,'#5a3018',10);g+=P('M40 640Q70 610 104 640L122 900H24Z','#3a6a8a',7)+S('M72 640V890','rgba(0,0,0,.35)',5)+P('M176 650Q204 620 240 650L236 760Q250 900 206 930Q186 850 176 650Z','#d8485a',7);
+g+=`<circle cx="630" cy="270" r="230" fill="url(#lm)"/>`+S('M630 0V170',I,8)+P('M560 230Q566 164 630 160Q694 164 700 230Z','#f4e0a8',7);
+g+=`<rect y="1440" width="1080" height="480" fill="url(#fl)"/>`+P('M-20 1410H290V1446H-20ZM972 1410H1100V1446H972Z','#f0e2c8',6);for(const y of[1530,1640,1780])g+=S(`M0 ${y}H1080`,'rgba(40,16,8,.3)',5);
+document.getElementById('r').innerHTML=`<svg width='1080' height='1920' viewBox='0 0 1080 1920'>${g}<rect width="1080" height="1920" fill="url(#vg)"/></svg>`;</script>
