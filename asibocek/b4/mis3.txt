@@ -1,0 +1,11 @@
+e8g_0.wav 3.16s -0.32 İşte o da onun görümcesiymiş.
+e8g_1.wav 4.36s -0.25 İşte o da onun görümcüsüymüş.
+e8g_2.wav 3.28s -0.34 İşte o da onun görüntüsüymüş.
+e8g_3.wav 3.96s -0.43 İşte o da, onun görümdesiymiş.
+e8g_4.wav 3.08s -0.34 İşte o da onun görümcüsüymüş.
+e8g_5.wav 3.40s -0.25 İşte o da onun görüncesiymiş.
+e8g_6.wav 3.36s -0.36 İşte o da onun görümcesiymiş.
+e8g_7.wav 3.12s -0.31 İşte o da onun görümcüsüymüş.
+e8w_0.wav 5.68s -0.22 Ondan sonra bizimki demiş ki ben gelmem demiş öbürü de darılmış tabi hiç konuşmuyorlar.
+e8w_1.wav 5.52s -0.27 Ondan sonra bizimki demiş ki ben gelmem demiş öbürü dede almış tabi hiç konuşmuyorlar.
+e8w_2.wav 5.96s -0.23 Ondan sonra bizimki demiş ki ben gelmem demiş öbürü de darılmış tabi hiç konuşmuyorlar.

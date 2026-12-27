@@ -1,0 +1,15 @@
+e8h_0.wav 1.76s -0.44 Hadi biz kalkalım artık.
+e8h_1.wav 2.92s -0.67 Hadi biz kalkalım artık. | -0.67 Haydi...
+e8h_2.wav 1.52s -0.41 Hadi biz kalkalım artık.
+e8h_3.wav 3.64s -0.71 Hadi biz kalkalım artık. | -0.71 Biz kalkarız.
+e8h_4.wav 2.76s -0.73 Biz kalkalım artık. | -0.73 Artık...
+e8h_5.wav 2.60s -0.53 Hadi biz kalkalım artık. | -0.53 Artık.
+e8h_6.wav 2.80s -0.41 Hadi biz kalkalım artık.
+e8h_7.wav 4.16s -0.67 Hadi biz kalkalım artık. | -0.67 At!
+e8n_0.wav 4.36s -0.27 Neyse, biz sizi tutmayalım.
+e8n_1.wav 5.92s -0.28 Neyse, biz sizi tutmayalım.
+e8n_2.wav 2.00s -0.30 Neyse, biz sizi tutmayalım.
+e8n_3.wav 5.68s -0.33 Neyse, biz sizi tutmayalım.
+e8n_4.wav 2.32s -0.23 Neyse, biz sizi tutmayalım.
+e8n_5.wav 2.64s -0.30 Neyse, biz sizi tutmayalım.
+e8n_6.wav 1.76s -0.32 Değilse biz sizi tutmayalım.

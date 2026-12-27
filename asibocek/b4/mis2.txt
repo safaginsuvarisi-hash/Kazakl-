@@ -1,0 +1,15 @@
+e8u_0.wav 2.24s -0.21 Telefonu unutmuşum, çay mı o?
+e8u_1.wav 2.04s -0.29 Telefonu unutmuşum, çay mı o?
+e8u_2.wav 1.96s -0.26 Telefonu unutmuşum, çay mı o?
+e8u_3.wav 2.76s -0.39 Telefonu unutmuşum, çay mı o?
+e8u_4.wav 2.20s -0.26 Telefonu unutmuşum, çay mı o?
+e8u_5.wav 2.08s -0.27 Telefonu unutmuşum, çay mı o?
+e8u_6.wav 2.36s -0.37 Telefonu unutmuşum, çay mı o?
+e8u_7.wav 2.20s -0.31 Telefonu unutmuşum, çay mı o?
+e8s_0.wav 3.20s -0.42 Ay, asıl sana ne anlatacaktım?
+e8s_1.wav 2.64s -0.33 Ay, asıl sana ne anlatacaktım?
+e8s_2.wav 3.68s -0.24 Ay, asıl sana ne anlatacaktım?
+e8s_3.wav 3.72s -0.31 Ay, asıl sana ne anlatacaktım?
+e8s_4.wav 3.28s -0.42 Ay! Asıl sana ne anlatacaktım?
+e8s_5.wav 3.76s -0.38 Ay, asıl sana ne anlatacaktım?
+e8s_6.wav 3.52s -0.27 Ay, asıl sana ne anlatacaktım?
