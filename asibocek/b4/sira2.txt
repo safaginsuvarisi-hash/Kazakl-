@@ -1,0 +1,12 @@
+e9t_0.wav 3.24s -0.34 Evladım, benim ocakta yemek var.
+e9t_1.wav 4.16s -0.39 Evladım, benim ocakta yemek var.
+e9t_2.wav 4.12s -0.22 Evladım, benim ocakta yemek var.
+e9t_3.wav 3.52s -0.31 Evladım, benim ocakta yemek var.
+e9t_4.wav 4.00s -0.30 Evladım benim ocakta yemek var.
+e9t_5.wav 3.92s -0.26 Evladım, benim ocakta yemek var.
+e9t_6.wav 3.56s -0.37 Evladım, benim ocakta yemek var.
+e9t_7.wav 4.24s -0.34 Evladım, benim ocakta yemek var.
+e9y_0.wav 1.32s -0.72 NAN YETER!
+e9y_1.wav 2.80s -0.90 Lanet Aşk
+e9y_2.wav 1.04s -0.98 Lan yeter!
+e9y_3.wav 1.32s -0.86 Lanet Asch
