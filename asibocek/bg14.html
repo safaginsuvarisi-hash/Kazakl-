@@ -1,0 +1,19 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><div id=r></div><script src=lib.js></script><script>
+let g=`<defs>${lg('wl','#cfe0c8','#a8c4a4')}${lg('lb','#7aa08a','#5a8070')}${lg('fl','#d8d2c4','#a8a090')}<radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".42"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#wl)"/>`;
+// tavan ışıkları
+g+=P('M-20 -20H1100V120H-20Z','#e8ece0',7);for(const x of[120,560])g+=P(`M${x} 60H${x+340}L${x+370} 130H${x-30}Z`,'#fffce0',7)+S(`M${x+20} 96H${x+320}`,'#fff',10);
+// lambri
+g+=`<rect y="960" width="1080" height="490" fill="url(#lb)"/>`+P('M-20 940H1100V972H-20Z','#4a6a5c',6);for(let i=0;i<9;i++)g+=S(`M${i*130+20} 980V1440`,'rgba(20,50,40,.28)',5);
+// pano ve ilanlar
+g+=P('M40 300H440V640H40Z','#8a5a34',9)+P('M60 320H420V620H60Z','#d8b078',5);
+const kg=(x,y,w,h,r,c,n)=>`<g transform="translate(${x} ${y}) rotate(${r})">${P(`M0 0H${w}V${h}H0Z`,c,5)}${[...Array(n)].map((_,i)=>S(`M14 ${30+i*20}H${w-14-(i%3)*16}`,'rgba(30,30,50,.45)',5)).join('')}<circle cx="${w/2}" cy="8" r="9" fill="#e0382a" stroke="${I}" stroke-width="4"/></g>`;
+g+=kg(80,340,110,140,-4,'#fff',5)+kg(210,350,90,110,5,'#ffe88a',4)+kg(316,338,90,130,-2,'#fff',5)+kg(100,500,130,100,3,'#c8e8ff',4)+kg(260,490,140,110,-3,'#fff',4);
+g+=P('M40 700H440V880H40Z','#f4f0e4',8)+[['LÜTFEN',752,46],['SIRANIZI',808,54],['BEKLEYİNİZ',860,44]].map(([s,y,z])=>`<text x="240" y="${y}" text-anchor="middle" font-family="DejaVu Sans" font-weight="900" font-size="${z}" fill="#c0281a">${s}</text>`).join('');
+// saat
+g+=`<circle cx="530" cy="420" r="62" fill="#fff" stroke="${I}" stroke-width="10"/>`+S('M530 420V378M530 420L556 436',I,8);
+// gişe
+g+=P('M610 640H1100V1460H610Z','#8a6a4a',10)+P('M640 720H1100V1130H640Z','#3a4a54',8)+P('M660 738H1100V1112H660Z','#e8e4d0',0);
+for(let i=0;i<3;i++)g+=P(`M${690+i*130} 770H${800+i*130}V1000H${690+i*130}Z`,['#7a8a9a','#8a7a6a','#7a8a9a'][i],5)+S(`M${730+i*130} 800H${760+i*130}M${730+i*130} 880H${760+i*130}M${730+i*130} 960H${760+i*130}`,'#2a2a34',7);
+g+=P('M610 640H1100V712H610Z','#1f5a8a',8)+`<text x="850" y="694" text-anchor="middle" font-family="DejaVu Sans" font-weight="900" font-size="48" fill="#fff">GİŞE 1</text>`;
+g+=`<rect y="1450" width="1080" height="470" fill="url(#fl)"/>`+P('M-20 1430H1100V1458H-20Z','#4a6a5c',6);for(let i=-3;i<14;i++)g+=S(`M${540+(i-5)*110} 1460L${540+(i-5)*230} 1920`,'rgba(60,50,40,.25)',5);for(const y of[1520,1610,1740])g+=S(`M0 ${y}H1080`,'rgba(60,50,40,.25)',5);
+document.getElementById('r').innerHTML=`<svg width='1080' height='1920' viewBox='0 0 1080 1920'>${g}<rect width="1080" height="1920" fill="url(#vg)"/></svg>`;</script>
