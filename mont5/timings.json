@@ -1,0 +1,359 @@
+{
+ "fps": 30,
+ "duration": 32.243,
+ "sentences": [
+  {
+   "i": 1,
+   "text": "Öğretmen dedi ki: \"Yılbaşında hediyeleşeceğiz.\"",
+   "start": 0.15,
+   "end": 3.005,
+   "f0": 4,
+   "f1": 90,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Öğretmen",
+     "f0": 4,
+     "f1": 20
+    },
+    {
+     "w": "dedi",
+     "f0": 20,
+     "f1": 28
+    },
+    {
+     "w": "ki:",
+     "f0": 28,
+     "f1": 34
+    },
+    {
+     "w": "\"Yılbaşında",
+     "f0": 34,
+     "f1": 56
+    },
+    {
+     "w": "hediyeleşeceğiz.\"",
+     "f0": 56,
+     "f1": 90
+    }
+   ]
+  },
+  {
+   "i": 2,
+   "text": "Evde, hediye edecek hiçbir şey yoktu.",
+   "start": 3.265,
+   "end": 5.625,
+   "f0": 98,
+   "f1": 169,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Evde,",
+     "f0": 98,
+     "f1": 109
+    },
+    {
+     "w": "hediye",
+     "f0": 109,
+     "f1": 122
+    },
+    {
+     "w": "edecek",
+     "f0": 122,
+     "f1": 136
+    },
+    {
+     "w": "hiçbir",
+     "f0": 136,
+     "f1": 149
+    },
+    {
+     "w": "şey",
+     "f0": 149,
+     "f1": 155
+    },
+    {
+     "w": "yoktu.",
+     "f0": 155,
+     "f1": 169
+    }
+   ]
+  },
+  {
+   "i": 3,
+   "text": "O gece annem, kendi eldivenlerini çıkarıp bana verdi.",
+   "start": 5.885,
+   "end": 9.105,
+   "f0": 177,
+   "f1": 273,
+   "para_end": false,
+   "words": [
+    {
+     "w": "O",
+     "f0": 177,
+     "f1": 179
+    },
+    {
+     "w": "gece",
+     "f0": 179,
+     "f1": 187
+    },
+    {
+     "w": "annem,",
+     "f0": 187,
+     "f1": 200
+    },
+    {
+     "w": "kendi",
+     "f0": 200,
+     "f1": 210
+    },
+    {
+     "w": "eldivenlerini",
+     "f0": 210,
+     "f1": 237
+    },
+    {
+     "w": "çıkarıp",
+     "f0": 237,
+     "f1": 252
+    },
+    {
+     "w": "bana",
+     "f0": 252,
+     "f1": 261
+    },
+    {
+     "w": "verdi.",
+     "f0": 261,
+     "f1": 273
+    }
+   ]
+  },
+  {
+   "i": 4,
+   "text": "Gazete kâğıdına sardım. Kurdele yerine, ayakkabı bağı.",
+   "start": 9.365,
+   "end": 13.975,
+   "f0": 281,
+   "f1": 419,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Gazete",
+     "f0": 281,
+     "f1": 298
+    },
+    {
+     "w": "kâğıdına",
+     "f0": 298,
+     "f1": 321
+    },
+    {
+     "w": "sardım.",
+     "f0": 321,
+     "f1": 341
+    },
+    {
+     "w": "Kurdele",
+     "f0": 341,
+     "f1": 362
+    },
+    {
+     "w": "yerine,",
+     "f0": 362,
+     "f1": 382
+    },
+    {
+     "w": "ayakkabı",
+     "f0": 382,
+     "f1": 405
+    },
+    {
+     "w": "bağı.",
+     "f0": 405,
+     "f1": 419
+    }
+   ]
+  },
+  {
+   "i": 5,
+   "text": "Sınıfta herkes paketime güldü.",
+   "start": 14.235,
+   "end": 16.264,
+   "f0": 427,
+   "f1": 488,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Sınıfta",
+     "f0": 427,
+     "f1": 443
+    },
+    {
+     "w": "herkes",
+     "f0": 443,
+     "f1": 456
+    },
+    {
+     "w": "paketime",
+     "f0": 456,
+     "f1": 474
+    },
+    {
+     "w": "güldü.",
+     "f0": 474,
+     "f1": 488
+    }
+   ]
+  },
+  {
+   "i": 6,
+   "text": "Bana parlak bir paket çıktı. İçinde, oyuncak bir araba vardı.",
+   "start": 16.524,
+   "end": 21.702,
+   "f0": 496,
+   "f1": 651,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Bana",
+     "f0": 496,
+     "f1": 508
+    },
+    {
+     "w": "parlak",
+     "f0": 508,
+     "f1": 526
+    },
+    {
+     "w": "bir",
+     "f0": 526,
+     "f1": 535
+    },
+    {
+     "w": "paket",
+     "f0": 535,
+     "f1": 549
+    },
+    {
+     "w": "çıktı.",
+     "f0": 549,
+     "f1": 567
+    },
+    {
+     "w": "İçinde,",
+     "f0": 567,
+     "f1": 588
+    },
+    {
+     "w": "oyuncak",
+     "f0": 588,
+     "f1": 609
+    },
+    {
+     "w": "bir",
+     "f0": 609,
+     "f1": 618
+    },
+    {
+     "w": "araba",
+     "f0": 618,
+     "f1": 633
+    },
+    {
+     "w": "vardı.",
+     "f0": 633,
+     "f1": 651
+    }
+   ]
+  },
+  {
+   "i": 7,
+   "text": "Akşam annem, çatlamış elleriyle çamaşır yıkıyordu.",
+   "start": 21.962,
+   "end": 25.198,
+   "f0": 659,
+   "f1": 756,
+   "para_end": false,
+   "words": [
+    {
+     "w": "Akşam",
+     "f0": 659,
+     "f1": 670
+    },
+    {
+     "w": "annem,",
+     "f0": 670,
+     "f1": 683
+    },
+    {
+     "w": "çatlamış",
+     "f0": 683,
+     "f1": 700
+    },
+    {
+     "w": "elleriyle",
+     "f0": 700,
+     "f1": 719
+    },
+    {
+     "w": "çamaşır",
+     "f0": 719,
+     "f1": 734
+    },
+    {
+     "w": "yıkıyordu.",
+     "f0": 734,
+     "f1": 756
+    }
+   ]
+  },
+  {
+   "i": 8,
+   "text": "Ertesi gün arabayı verdim. Eldivenleri geri aldım.",
+   "start": 25.458,
+   "end": 29.843,
+   "f0": 764,
+   "f1": 895,
+   "para_end": true,
+   "words": [
+    {
+     "w": "Ertesi",
+     "f0": 764,
+     "f1": 782
+    },
+    {
+     "w": "gün",
+     "f0": 782,
+     "f1": 791
+    },
+    {
+     "w": "arabayı",
+     "f0": 791,
+     "f1": 812
+    },
+    {
+     "w": "verdim.",
+     "f0": 812,
+     "f1": 833
+    },
+    {
+     "w": "Eldivenleri",
+     "f0": 833,
+     "f1": 865
+    },
+    {
+     "w": "geri",
+     "f0": 865,
+     "f1": 877
+    },
+    {
+     "w": "aldım.",
+     "f0": 877,
+     "f1": 895
+    }
+   ]
+  }
+ ]
+}
