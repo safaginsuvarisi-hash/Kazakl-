@@ -1,16 +1,16 @@
-e9a_0.wav 3.96s -0.47 Lan yeter! Herkes sıraya! | -0.47 Koyun sen de!
+e9a_0.wav 3.96s -0.49 Lan yeter! Herkes sıraya! | -0.49 Koyun sen de!
 e9a_1.wav 2.96s -0.37 Lan yeter, herkes sıraya! Koyun, sen de!
-e9a_2.wav 3.20s -0.38 Lan yeter! Herkes sıraya! Koyun sen de!
-e9a_3.wav 5.12s -0.49 Lan yeter! Herkes sıraya! | -0.49 Koyun sen de!
+e9a_2.wav 3.20s -0.37 Lan yeter! Herkes sıraya! Koyun sen de!
+e9a_3.wav 5.12s -0.51 Lan yeter! Herkes sıraya! | -0.51 Koyun sen de!
 e9a_4.wav 3.20s -0.39 Lan yeter! Herkes sıraya! Koyun sende!
-e9a_5.wav 3.20s -0.41 Lan yeter, herkes sıraya! Koyun, sen de!
-e9a_6.wav 4.28s -0.46 Lan yeter! Herkes sıraya! | -0.46 Koyun sen de!
-e9a_7.wav 3.00s -0.30 Lan yeter, herkes sıraya koyun sen de!
-e9a_8.wav 3.12s -0.34 Lan yeter! Herkes sıraya! Koyun sen de!
-e9b_0.wav 1.88s -0.36 Bir şey sorup çıkacağım.
-e9b_1.wav 2.44s -0.35 Bir şey sorup çıkacağım.
-e9b_2.wav 2.28s -0.35 Bir şey sorup çıkacağım.
-e9b_3.wav 2.84s -0.37 Bir şey sorup çıkacağım.
+e9a_5.wav 3.20s -0.40 Lan yeter! Herkes sıraya! Koyun sen de!
+e9a_6.wav 4.28s -0.47 Lan yeter! Herkes sıraya! | -0.47 Koyun sen de!
+e9a_7.wav 3.00s -0.31 Lan yeter, herkes sıraya koyun sen de!
+e9a_8.wav 3.12s -0.35 Lan yeter! Herkes sıraya! Koyun sen de!
+e9b_0.wav 1.88s -0.35 Bir şey sorup çıkacağım.
+e9b_1.wav 2.44s -0.36 Bir şey sorup çıkacağım.
+e9b_2.wav 2.28s -0.33 Bir şey sorup çıkacağım.
+e9b_3.wav 2.84s -0.38 Bir şey sorup çıkacağım.
 e9b_4.wav 2.44s -0.37 Bir şey sorup çıkacağım.
-e9b_5.wav 2.32s -0.35 Bir şey sorup çıkacağım.
-e9b_6.wav 1.60s -0.40 Bir şey sorup çıkacağım.
+e9b_5.wav 2.32s -0.37 Bir şey sorup çıkacağım.
+e9b_6.wav 1.60s -0.39 Bir şey sorup çıkacağım.

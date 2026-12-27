@@ -1,12 +1,12 @@
-e9g_0.wav 2.26s -0.28 Abi, bir şey sorup çıkacağım.
-e9g_1.wav 2.02s -0.31 Abi, bir şey sorup çıkacağım.
-e9g_2.wav 1.86s -0.40 Ağabey, bir şey sorup çıkacağım.
-e9g_3.wav 2.02s -0.37 Abi, bir şey sorup çıkacaksın.
-e9g_4.wav 1.86s -0.40 Ağabey, bir şey sorup çıkacağım.
-e9g_5.wav 2.18s -0.30 Abi, bir şey sorup çıkacağım.
-e9g_6.wav 2.30s -0.32 Abi, bir şey sorup çıkacağım.
-e9g_7.wav 2.10s -0.33 Abi, bir şey sorup çıkacağım.
-e9x_0.wav 0.98s -0.72 Lan yeter!
-e9x_1.wav 2.98s -0.74 Lağın yetiş, bu kuzdaki.
-e9x_2.wav 1.38s -0.71 Lan yeter!
-e9x_3.wav 1.02s -0.74 Lan yetiş
+e9g_0.wav 2.18s -0.34 Abi, bir şey sorup çıkacağım.
+e9g_1.wav 2.10s -0.35 Abi, bir şey sorup çıkacağım.
+e9g_2.wav 1.94s -0.40 Ağabey, bir şey sorup çıkacağım.
+e9g_3.wav 2.06s -0.37 Abi, bir şey sorup çıkacaksın.
+e9g_4.wav 2.18s -0.41 Ağabey, bir şey sorup çıkacağım.
+e9g_5.wav 2.18s -0.40 Abi, bir şey sorup çıkacağım.
+e9g_6.wav 2.14s -0.35 Abi, bir şey sorup çıkacağım.
+e9g_7.wav 2.06s -0.37 Abi, bir şey sorup çıkacaksın.
+e9x_0.wav 1.22s -0.89 Zaman yetiş.
+e9x_1.wav 2.70s -0.92 Lan yeter! Oysa! | -0.92 Ara o teşke!
+e9x_2.wav 1.54s -0.87 Lan yetiş!
+e9x_3.wav 0.98s -0.86 Lanetaj

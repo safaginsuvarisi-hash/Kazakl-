@@ -1,15 +1,15 @@
-e9m_0.wav 4.00s -0.55 Biz beraberiz.
-e9m_1.wav 1.40s -0.57 Biz beraberiz.
-e9m_2.wav 2.48s -0.56 Biz beraberiz.
-e9m_3.wav 3.48s -0.58 Biz beraberiz.
-e9m_4.wav 2.92s -0.80 Yüz bel abiniz.
-e9m_5.wav 4.60s -0.55 Biz beraberiz.
-e9m_6.wav 2.32s -0.50 Biz beraberiz.
-e9m_7.wav 4.04s -0.54 Biz beraberiz.
-e9z_0.wav 2.00s -1.00 Lanet es...
-e9z_1.wav 1.84s -0.98 Lanet eş.
-e9z_2.wav 2.04s -0.61 Olan yeter.
-e9z_3.wav 1.84s -1.10 Ayy ateş, ooo!
-e9u0.mp3 2.04s -0.71 Buyrun!
-e9u1.mp3 2.59s -0.59 Evet, buyurun.
-e9u2.mp3 2.06s -0.60 buyurun
+e9m_0.wav 5.72s -0.59 Biz beraberiz.
+e9m_1.wav 5.12s -0.56 Biz beraberiz.
+e9m_2.wav 2.08s -0.44 Biz beraberiz.
+e9m_3.wav 2.32s -0.47 Biz beraberiz.
+e9m_4.wav 4.12s -1.06 Biz berabediz.
+e9m_5.wav 4.36s -0.53 Biz beraberiz.
+e9m_6.wav 3.04s -0.53 Biz beraberiz.
+e9m_7.wav 2.96s -0.49 Biz beraberiz.
+e9z_0.wav 1.68s -0.68 Lan yeter!
+e9z_1.wav 1.96s -0.68 Lan yeter, faydayı...
+e9z_2.wav 0.92s -0.53 Lan yeter!
+e9z_3.wav 1.76s -0.95 Lan yetiş!
+e9u0.mp3 2.04s -0.72 Buyrun!
+e9u1.mp3 2.59s -0.61 Evet, buyurun.
+e9u2.mp3 2.06s -0.58 buyurun
