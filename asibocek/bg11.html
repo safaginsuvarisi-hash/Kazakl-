@@ -1,0 +1,14 @@
+<!DOCTYPE html><meta charset=utf-8><style>body{margin:0}</style><div id=r></div><script src=lib.js></script><script>
+let g=`<defs>${lg('sk','#ff9a5a','#ffe6a8')}${lg('t1','#8a9ac0','#b0b0c8')}${lg('t2','#7aa05a','#5a8444')}${lg('yo','#6a6674','#474450')}${lg('ot','#a8b850','#7a9438')}<radialGradient id="gn" cx=".5" cy=".5" r=".5"><stop offset="0" stop-color="#fff6d0"/><stop offset=".35" stop-color="#ffe89a" stop-opacity=".8"/><stop offset="1" stop-color="#ffd070" stop-opacity="0"/></radialGradient><radialGradient id="vg" cx=".5" cy=".5" r=".75"><stop offset=".6" stop-opacity="0"/><stop offset="1" stop-opacity=".4"/></radialGradient></defs><rect width="1080" height="1920" fill="url(#sk)"/><circle cx="800" cy="420" r="330" fill="url(#gn)"/><circle cx="800" cy="420" r="82" fill="#fff4c8"/>`;
+const bul=(x,y,k)=>`<g transform="translate(${x} ${y}) scale(${k})" fill="#fff" opacity=".75"><ellipse rx="96" ry="30"/><circle cx="-34" cy="-22" r="36"/><circle cx="26" cy="-30" r="44"/></g>`;g+=bul(230,300,1.1)+bul(520,190,.7)+bul(960,640,.8);
+g+=P('M-20 1000L160 740L300 890L480 660L700 920L860 780L1100 980V1200H-20Z','url(#t1)',6)+P('M400 760L480 660L570 768L520 742L482 772L446 738Z','#fff',5);
+g+=P('M-20 1010Q240 900 540 1000T1100 960V1240H-20Z','url(#t2)',7);
+for(let i=0;i<9;i++){const x=40+i*128,y=1000+R(i)*50,s=.7+R(i+5)*.5;g+=`<g transform="translate(${x} ${y}) scale(${s})">${P('M-8 0V-46H8V0Z','#6a4426',5)}${P('M-46 -36Q-56 -84 -24 -98Q-18 -138 10 -130Q46 -128 40 -92Q62 -66 40 -36Z',i%3?'#3f7a3a':'#5a9040',6)}</g>`}
+g+=P('M-20 1100H1100V1250H-20Z','url(#ot)',6);for(let i=0;i<40;i++){const x=R(i)*1080,y=1125+R(i+50)*100;g+=S(`M${x} ${y}l-8 -20M${x} ${y}l2 -26M${x} ${y}l11 -18`,'#5a7428',5)}
+// bariyer
+g+=[0,1,2,3,4].map(i=>P(`M${60+i*240} 1150h26v100h-26Z`,'#8a8a94',6)).join('')+P('M-20 1130H380L420 1150H1100V1192H400L360 1172H-20Z','#c8ccd4',7);for(let i=0;i<8;i++)g+=`<rect x="${20+i*140}" y="${i<3?1144:1164}" width="46" height="16" fill="#e0382a"/>`;
+// levha
+g+=S('M150 1130V800',I,20)+S('M150 1130V800','#a8acb4',11)+P('M150 640L258 826H42Z','#fff8e8',9)+P('M150 676L228 810H72Z','#fff8e8',0)+`<path d="M150 654L244 818H56Z" fill="none" stroke="#e0282a" stroke-width="20" stroke-linejoin="round"/>`+S('M150 800C150 760 120 760 124 736C130 712 172 726 172 706',I,13);
+g+=`<rect y="1250" width="1080" height="670" fill="url(#yo)"/>`+S('M0 1256H1080','#f0ead8',13);for(let i=0;i<4;i++)g+=P(`M${-60+i*330} 1770h200l-26 40h-200Z`,'#f6e9b0',0);for(let i=0;i<90;i++)g+=`<circle cx="${R(i)*1080}" cy="${1280+R(i+99)*620}" r="${2+R(i+7)*4}" fill="${i%2?'#8a8694':'#33303a'}" opacity=".6"/>`;
+g+=S('M-20 1720Q200 1700 330 1590M-20 1800Q260 1770 420 1610','rgba(20,16,24,.55)',26);
+document.getElementById('r').innerHTML=`<svg width='1080' height='1920' viewBox='0 0 1080 1920'>${g}<rect width="1080" height="1920" fill="url(#vg)"/></svg>`;</script>
