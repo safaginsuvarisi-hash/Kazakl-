@@ -1,11 +1,11 @@
 name: edge-tts
 on:
   push:
-    branches: [mont4-c]
+    branches: [mont5-c]
     paths: [script.txt, synth.sh, voice.conf, clone.py, 'ref/**', .github/workflows/tts.yml]
   workflow_dispatch:
 concurrency:
-  group: tts-mont4-c
+  group: tts-mont5-c
   cancel-in-progress: false
 permissions:
   contents: write
