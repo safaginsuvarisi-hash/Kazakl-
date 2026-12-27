@@ -1,0 +1,7 @@
+1.0-3.0 -0.30  Abi, bir şey sorup çıkacağım.
+3.5-5.5 -0.30  Evladım, benim ocakta yemek var.
+7.0-8.5 -0.30  Biz beraberiz.
+11.5-15.0 -0.30  Lan yeter! Herkes sıraya. Koyun, sen de.
+17.5-18.5 -0.30  Buyurun.
+18.5-20.0 -0.30  Bir şey sorup çıkacağım.
+21.0-23.0 -0.30  Lan yeter!
