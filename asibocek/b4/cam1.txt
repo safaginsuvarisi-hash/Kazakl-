@@ -1,0 +1,14 @@
+e7c_0.wav 3.56s -0.38 Camı kırmayın, camı kırmayın.
+e7c_1.wav 3.00s -0.72 Cammı Kırmayın
+e7c_2.wav 3.36s -0.72 Camm-Kırmayın
+e7c_3.wav 3.32s -0.50 Cam kırmayın.
+e7c_4.wav 2.32s -0.38 Camı kırmayın, camı kırmayın.
+e7c_5.wav 3.48s -0.45 Camı kırmayın, camı kırmayın.
+e7c_6.wav 3.28s -0.50 Cema kırmayın. | -0.50 Cema kırmayın.
+e7f_0.wav 4.04s -0.35 Olsun, filmi yeni çektirdim.
+e7f_1.wav 3.76s -0.35 Olsun, filmi yeni çektirdim.
+e7f_2.wav 3.68s -0.33 Olsun. Filmi yeni çektirdim.
+e7f_3.wav 4.08s -0.38 Olsun, filmi yeni çektirdim.
+e7f_4.wav 3.44s -0.34 Olsun, filmi yeni çektirdin.
+e7f_5.wav 3.76s -0.27 Olsun, filmi yeni çektirdim.
+e7f_6.wav 4.28s -0.37 Olsun. Filmi yeni çektirdim.

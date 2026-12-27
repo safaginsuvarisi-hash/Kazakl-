@@ -1,0 +1,14 @@
+e7a_0.wav 4.08s -0.39 Lan yeter! Araba gitmiş, cam mı kaldı?
+e7a_1.wav 3.96s -0.44 Lan yeter, araba gitmiş, can mı kaldı?
+e7a_2.wav 4.08s -0.48 Lan yeter, araba gitmiş, can mı kaldı?
+e7a_3.wav 3.72s -0.40 Lan yeter! Araba gitmiş, can mı kaldı?
+e7a_4.wav 3.88s -0.38 Lan yeter! Araba gitmiş, can mı kaldı?
+e7a_5.wav 4.32s -0.43 Daha yeter. Araba gitmiş, can mı kaldı?
+e7a_6.wav 3.84s -0.36 Lan yeter, araba gitmiş, can mı kaldı?
+e7a_7.wav 4.40s -0.47 Lan yeter! | -0.47 Araba gitmiş can mı kaldı?
+e7b_0.wav 1.80s -0.42 Tamam, kırmıyoruz.
+e7b_1.wav 1.84s -0.38 Tamam, kırmıyoruz.
+e7b_2.wav 1.84s -0.41 Tamam, kırmıyoruz.
+e7b_3.wav 1.92s -0.43 Tamam, kırmıyoruz.
+e7b_4.wav 2.24s -0.39 Tamam, kırmıyoruz.
+e7b_5.wav 1.84s -0.37 Tamam, kırmıyoruz.

@@ -1,0 +1,14 @@
+e7k_0.wav 4.24s -0.48 Abi, daha taksiri bitmedi.
+e7k_1.wav 5.76s -0.51 Abi, daha taksidi bitmedi.
+e7k_2.wav 5.60s -0.49 Abi, daha taksili bitmedi.
+e7k_3.wav 4.40s -0.51 Abi, daha taksiti bitmedi.
+e7k_4.wav 4.28s -0.48 Abi, daha taksiti bitmedi.
+e7k_5.wav 4.72s -0.50 Abi, daha taksidi bitmedi.
+e7k_6.wav 4.04s -0.50 Abi, daha taksidi bitmedi.
+e7z_0.wav 1.44s -0.33 Çizilmemiş be!
+e7z_1.wav 1.48s -0.43 Çizilmemiş be!
+e7z_2.wav 1.48s -0.38 Çizilmemiş be!
+e7z_3.wav 1.44s -0.59 Çizinmemiş be!
+e7z_4.wav 1.48s -0.36 Çizilmemiş be!
+e7z_5.wav 1.36s -0.38 Çizilmemiş be!
+e7z_6.wav 1.40s -0.47 Çizilmemiş be!

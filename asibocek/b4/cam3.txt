@@ -1,0 +1,16 @@
+e7t_0.wav 2.76s -0.31 Dayan evladım çıkarıyoruz.
+e7t_1.wav 2.52s -0.28 Dayan evladım. Çıkarıyoruz.
+e7t_2.wav 2.76s -0.29 Dayan evladım. Çıkarıyoruz.
+e7t_3.wav 2.84s -0.39 Dayan evladım, çıkarıyoruz.
+e7t_4.wav 0.48s -0.42 Altyazı M.K.
+e7t_5.wav 2.72s -0.31 Dayan evladım. Çıkarıyoruz.
+e7t_6.wav 2.20s -0.28 Dayan evladım, çıkarıyoruz.
+e7u_0.wav 3.72s -0.24 Evladım, araba ters dönmüş.
+e7u_1.wav 2.80s -0.32 Evladım, araba ters dönmüş.
+e7u_2.wav 2.92s -0.37 Evladım, araba ters dönmüş.
+e7u_3.wav 3.28s -0.35 Evladım, araba ters dönmüş.
+e7u_4.wav 3.60s -0.27 Evladım, araba ters dönmüş.
+e7u_5.wav 3.04s -0.24 Evladım araba ters dönmüş.
+e7u_6.wav 2.92s -0.26 Evladım, araba ters dönmüş.
+e7y0.mp3 2.42s -0.53 Cemi kırıp alalım.
+e7y1.mp3 2.81s -0.37 Camı kıralım, öyle alalım.
