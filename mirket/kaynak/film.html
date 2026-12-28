@@ -1,11 +1,11 @@
 <!DOCTYPE html><meta charset=utf-8><style>body{margin:0;background:#000}</style><canvas id=k></canvas><script src=tim.js></script><script src=mirket.js></script><script src=dunya.js></script><script src=film.js></script><script>
 const CV=document.getElementById('k');let KS=1;function boyut(k){KS=k;CV.width=1920*k;CV.height=1080*k}boyut(1);const ANA=CV.getContext('2d');
 const BAS=SAHNE.map(([k],i)=>i?T[k]-.25:0);const GEC=.35;const SON=T.SON;
-const bolum=(k)=>{const L=ALT[k];if(!L)return[];const n=L.reduce((a,b)=>a+b.length,0);let t=T[k];return L.map(s=>{const d=DUR[k]*s.length/n,r=[t,t+d,s];t+=d;return r})};const AL=Object.keys(ALT).flatMap(bolum);
+const bolum=(k)=>{const L=ALT[k];if(!L)return[];const n=L.reduce((a,b)=>a+b.length,0);if(PAR[k].length===L.length-1){const b=[T[k],...PAR[k],T[k]+DUR[k]];return L.map((s,i)=>[b[i],b[i+1],s])}let t=T[k];return L.map(s=>{const d=DUR[k]*s.length/n,r=[t,t+d,s];t+=d;return r})};const AL=Object.keys(ALT).flatMap(bolum);
 function bir(i,t){const b=BAS[i],e=i+1<BAS.length?BAS[i+1]:SON,d=e-b;c.save();SAHNE[i][1](t-b,cl((t-b)/d),t*30,d);c.restore()}
 function ciz(fr){const t=fr/30;c=ANA;c.setTransform(KS,0,0,KS,0,0);let i=0;while(i+1<BAS.length&&t>=BAS[i+1])i++;bir(i,t);
  const u=t-BAS[i];if(i&&u<GEC){c.save();c.globalAlpha=1-sm(u/GEC);const kc=kes('gecis',1920,1080,()=>{});const e=c,al=c.globalAlpha;c=kc.getContext('2d');c.setTransform(1,0,0,1,0,0);c.clearRect(0,0,1920,1080);bir(i-1,t);c=e;c.globalAlpha=al;c.drawImage(kc,0,0);c.restore()}
- vinyet();const a=AL.find(q=>t>=q[0]-.05&&t<q[1]+.2);if(a){c.font='700 44px '+FONT;const w=c.measureText(a[2]).width;c.fillStyle='rgba(30,12,4,.62)';c.beginPath();c.roundRect(960-w/2-30,984,w+60,70,18);c.fill();yaz(a[2],960,1020,44,'#fff',{k:0,w:700})}
+ vinyet();const a=AL.filter(q=>t>=q[0]-.05&&t<q[1]+.2).pop();if(a){c.font='700 44px '+FONT;const w=c.measureText(a[2]).width;c.fillStyle='rgba(30,12,4,.62)';c.beginPath();c.roundRect(960-w/2-30,984,w+60,70,18);c.fill();yaz(a[2],960,1020,44,'#fff',{k:0,w:700})}
  if(t<.9)karart(1-t/.9);if(t>SON-1.6)karart(cl((t-SON+1.6)/1.4))}
 const FILM={N:Math.round(SON*30),ciz,st:[...BAS,SON],boyut,jpg:q=>CV.toDataURL('image/jpeg',q)};
 </script>

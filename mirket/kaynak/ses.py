@@ -7,16 +7,29 @@ def trim(x):
     i=np.where(np.abs(x)>np.abs(x).max()*.03)[0];return x[max(0,i[0]-int(.02*SR)):i[-1]+int(.06*SR)]
 # cümle arası boşluk; bazı yerlerde görüntüye nefes payı
 EK={'a4':1.5,'b5':.5,'c5':.3,'c6':.6,'c11':.5,'d4':.5,'e4':.4,'e5':.8,'f3':.8,'g4':.4,'g6':.6,'h2':.6,'h3':1.4}
-t=2.2;T={};D={};A={};P=[np.zeros(int(t*SR))];sus=lambda s:P.append(np.zeros(int(s*SR)))
+def durak(x,n):
+    if n<2: return []
+    w=int(.02*SR);e=np.array([np.sqrt(np.mean(x[i:i+w]**2)) for i in range(0,len(x)-w,w)]);q=e<e.max()*.035;G=[];i=0
+    while i<len(q):
+        if q[i]:
+            j=i
+            while j<len(q) and q[j]: j+=1
+            if i>5 and j<len(q)-5: G.append((j-i,(i+j)/2*w/SR,j*w/SR))
+            i=j
+        else: i+=1
+    return sorted(g[2]-.06 for g in sorted(G)[::-1][:n-1])
+PAR={};t=2.2;T={};D={};A={};P=[np.zeros(int(t*SR))];sus=lambda s:P.append(np.zeros(int(s*SR)))
 for i,(k,s) in enumerate(L):
     x=trim(dec(S+f'ses/{k}.mp3'))
     # cümle içi noktadaki boşluğa göre altyazı zamanını tahmin için uzunluk oranı yeterli
     T[k]=round(t,3);D[k]=round(len(x)/SR,3);P.append(x);t+=len(x)/SR;A[k]=[q.strip() for q in re.findall(r'[^.!]+[.!]+',s)]
+    PAR[k]=[round(t-len(x)/SR+u,3) for u in durak(x,len(A[k]))]
+    if len(PAR[k])!=len(A[k])-1: print('DURAK?',k)
     g=EK.get(k,0)+(.75 if i+1<len(L) and L[i+1][0][0]!=k[0] else .45)
     if i==len(L)-1: g=4.2
     sus(g);t+=g
 T['SON']=round(t,3);v=np.concatenate(P);N=len(v);json.dump([T,D],open('zaman.json','w'))
-open('tim.js','w').write(f'const T={json.dumps(T)},DUR={json.dumps(D)},ALT={json.dumps(A,ensure_ascii=False)};')
+open('tim.js','w').write(f'const T={json.dumps(T)},DUR={json.dumps(D)},ALT={json.dumps(A,ensure_ascii=False)},PAR={json.dumps(PAR)};')
 import wave
 def wr(p,x):
     x=np.atleast_2d(x);w=wave.open(p,'wb');w.setnchannels(x.shape[0]);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x,-1,1).T*32767).astype(np.int16).tobytes());w.close()
