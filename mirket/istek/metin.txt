@@ -1,0 +1,42 @@
+a1|Kalahari'de güneş doğuyor.
+a2|Kumda bir delik. Önce bir burun çıkıyor, sonra iki kara göz.
+a3|Aşağıda, koca bir aile uyanıyor.
+a4|Burası, mirketlerin yer altı şehri.
+b1|İsminin kökeninde kedi var, ama mirket kedi değil. Firavun faresinin akrabası.
+b2|Boyu bir cetvel kadar. Ağırlığı bir kiloyu bulmaz.
+b3|Gözündeki kara leke, güneşe karşı kalkanı.
+b4|Ayakta dururken kuyruğuna yaslanır. Tıpkı bisikletin ayağı gibi.
+b5|Sabah ilk iş, ince tüylü karnını güneşe verip ısınmak.
+c1|Şimdi, kumun altına inelim.
+c2|Girişler, kırk derecelik bir eğimle toprağa dalar.
+c3|Bir yuvanın ortalama on beş kapısı vardır. Doksan delikli olanı bile kayda geçmiş.
+c4|Tüneller, iki üç kat halinde aşağı iner.
+c5|Yatak odaları ayrı, tuvaleti ayrıdır.
+c6|Bilim insanları bir yuvayı radarla taradı. Küçücük bir alanın altından, yaklaşık yüz metre tünel çıktı.
+c7|Yazın yüzey kavrulurken, derinler yirmi üç derece civarında kalır.
+c8|Dışarının sıcağı, aşağıya sekiz saat gecikmeyle ulaşır.
+c9|Ama bir sır var. Bu evleri çoğu zaman mirketler kazmaz.
+c10|Yer sincabından, oklu kirpiden kalanı tamir edip yerleşirler.
+c11|Üstelik, ortalama üç gecede bir ev değiştirirler.
+d1|Isınan aile yola çıkar. Bölgeleri geniştir. Ortalama beş kilometrekare.
+d2|Günde beş ila sekiz saat, yiyecek ararlar.
+d3|Kazarken kulaklarını kapatırlar. İçine kum kaçmaz.
+d4|Menüde en çok böcek var. Akrep de cabası.
+e1|Herkesin başı kumdayken, biri yüksekte bekler. Nöbetçi.
+e2|Görev başında olduğunu özel bir sesle duyurur. Bilim insanları buna, nöbetçi şarkısı diyor.
+e3|Tehlike havadan gelirse, herkes yere siner.
+e4|Sonra, en yakın kaçış deliğine!
+e5|Yılan gelirse iş değişir. Kuyruklar dikilir, sürü hep birlikte üstüne yürür.
+f1|Bu düzenin başında, bir dişi var.
+f2|Yavruları genelde o doğurur. Rakip dişileri sürüden kovabilir.
+f3|Çölün en sevimli yüzlerinin, sert bir düzeni var.
+g1|Yavrular yaklaşık yüz gram doğar. İlk on altı günü yuvada geçirirler.
+g2|Büyükler avdayken, bir bakıcı başlarında kalır.
+g3|Sonra okul başlar. Dersin konusu, akrep.
+g4|Önce ölü av gelir. Sonra yaralı. En son, canlı.
+g5|Büyükler, yavrunun sesinden hangi sınıfta olduğunu anlar.
+g6|On iki haftalık olunca, kendi yemeğini kendi bulur.
+h1|Güneş batıyor. Aile eve dönüyor.
+h2|Birer birer iniyorlar.
+h3|Yukarıda çöl soğurken, aşağıda bir aile birbirine sokulup uyuyor.
+h4|Yarın sabah, kumda yine bir burun görünecek.
