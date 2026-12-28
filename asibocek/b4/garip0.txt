@@ -1,0 +1,10 @@
+ega_0.wav 3.96s -0.36 Lan yeter! Adam üşüyor. Siz ısınıyorsunuz.
+ega_1.wav 4.20s -0.31 Lan yeter, adam üşüyor, siz ısınıyorsunuz.
+ega_2.wav 3.64s -0.34 Lan yeter, adam üşüyor. Siz ısınıyorsunuz.
+ega_3.wav 3.92s -0.32 Lan yeter. Adam ışıyor. Siz ısınıyorsunuz.
+ega_4.wav 4.08s -0.31 Lan yeter, adam üşüyor, siz ısınıyorsunuz.
+ega_5.wav 4.24s -0.37 Lan yeter! Adam üşüyor, siz ısınıyorsunuz.
+ega_6.wav 4.12s -0.31 Lağın yeter. Adam üşüyor. Siz ısınıyorsunuz.
+ega_7.wav 3.88s -0.37 Daha yeter. Adam üşüyor. Siz ısınıyorsunuz.
+ega_8.wav 3.68s -0.34 Lan yeter. Adam üşüyor. Siz ısınıyorsunuz.
+ega_9.wav 5.28s -0.44 Lan yeter, adam üşüyor, siz ısınıyorsunuz.

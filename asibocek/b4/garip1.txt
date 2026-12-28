@@ -1,0 +1,15 @@
+egz_0.wav 3.90s -0.51 Oh be, ısındık.
+egz_1.wav 2.02s -0.56 Oh be! Zindik!
+egz_2.wav 2.74s -0.52 Oh be! Isındık!
+egz_3.wav 2.10s -0.53 A, B, ısındık!
+egz_4.wav 2.62s -0.48 O, B, ısındık!
+egz_5.wav 2.42s -0.44 Oh be, ısındık!
+egz_6.wav 3.42s -0.51 Oh be, ısındık!
+egz_7.wav 2.82s -0.53 O, B, Sındık!
+egq_0.wav 1.54s -0.41 Işıyor musun sen?
+egq_1.wav 1.58s -0.86 Üşüyor musun sen?
+egq_2.wav 1.50s -0.54 Üşüyor musun sen?
+egq_3.wav 1.46s -0.42 Işıyor musun sen?
+egq_4.wav 1.54s -0.42 Işıyor musun sen?
+egq_5.wav 2.26s -0.45 Işıyor musun sen?
+egq_6.wav 1.66s -0.42 Üşüyor musun sen?

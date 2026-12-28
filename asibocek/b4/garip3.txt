@@ -1,0 +1,8 @@
+egs_0.wav 3.98s -0.34 Abi burası biraz sıcak oldu.
+egs_1.wav 4.02s -0.29 Abi, burası biraz sıcak oldu.
+egs_2.wav 1.94s -0.32 Abi burası biraz sıcak oldu.
+egs_3.wav 3.86s -0.26 Abi burası biraz sıcak oldu.
+egs_4.wav 3.58s -0.38 Abi burası biraz sıcak oldu.
+egs_5.wav 4.30s -0.38 Abi burası biraz sıcak oldu.
+egs_6.wav 2.74s -0.39 Abi burası biraz sıcak oldu.
+egs_7.wav 4.10s -0.21 Abi burası biraz sıcak oldu.

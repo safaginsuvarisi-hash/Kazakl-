@@ -1,0 +1,14 @@
+egv_0.wav 2.18s -0.34 Vallahi ben de ısındım abi.
+egv_1.wav 2.26s -0.38 Vallahi ben de ısındım abi.
+egv_2.wav 2.58s -0.57 Vallahi ben değilsindim abi.
+egv_3.wav 2.18s -0.36 Vallahi ben de ısındım abi.
+egv_4.wav 1.94s -0.34 Vallahi ben de ısındım abi.
+egv_5.wav 2.22s -0.29 Vallahi ben de ısındım abi.
+egv_6.wav 2.14s -0.41 Vallahi ben de yasındım abi.
+egv_7.wav 2.34s -0.47 Vallahi ben de isindim, abi.
+egc_0.wav 1.86s -0.48 Çok yaşıyorum abi.
+egc_1.wav 2.42s -0.41 Çok üşüyorum abi, çok üşüyorum abi.
+egc_2.wav 1.54s -0.40 Çok üşüyorum abi.
+egc_3.wav 1.62s -0.49 Çok üşüyorum abi.
+egc_4.wav 2.58s -0.78 Tokşuyorum abi.
+egc_5.wav 2.30s -0.94 Çok sure mavi.
