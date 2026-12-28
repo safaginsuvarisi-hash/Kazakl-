@@ -1,6 +1,6 @@
 import numpy as np,subprocess,json,re,os,sys
 from scipy.signal import butter,sosfilt,fftconvolve
-SR=48000;S='/home/claude/repo/mirket/mirket/'
+SR=48000;S='/home/claude/repo/mirket/mirket/';C='c' in sys.argv[1:]
 L=[l.strip().split('|') for l in open(S+'istek/metin.txt') if '|' in l]
 def dec(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).astype(float)
 def trim(x):
@@ -20,7 +20,7 @@ def durak(x,n):
     return sorted(g[2]-.06 for g in sorted(G)[::-1][:n-1])
 PAR={};t=2.2;T={};D={};A={};P=[np.zeros(int(t*SR))];sus=lambda s:P.append(np.zeros(int(s*SR)))
 for i,(k,s) in enumerate(L):
-    x=trim(dec(S+f'ses/{k}.mp3'))
+    x=trim(dec(S+(f'ses_n/{k}.wav' if C else f'ses/{k}.mp3')))
     # cümle içi noktadaki boşluğa göre altyazı zamanını tahmin için uzunluk oranı yeterli
     T[k]=round(t,3);D[k]=round(len(x)/SR,3);P.append(x);t+=len(x)/SR;A[k]=[q.strip() for q in re.findall(r'[^.!]+[.!]+',s)]
     PAR[k]=[round(t-len(x)/SR+u,3) for u in durak(x,len(A[k]))]
@@ -35,6 +35,7 @@ def wr(p,x):
     x=np.atleast_2d(x);w=wave.open(p,'wb');w.setnchannels(x.shape[0]);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x,-1,1).T*32767).astype(np.int16).tobytes());w.close()
 wr('ham.wav',v)
 AF=('aresample=48000,equalizer=f=200:t=h:w=200:g=2,equalizer=f=3000:t=q:w=1.2:g=1,aexciter=amount=0.6:drive=4:blend=0:freq=8000:ceil=18000,aecho=0.9:0.6:24|41:0.12|0.07,highpass=f=70,deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=140:makeup=2,alimiter=limit=0.89')
+if C: AF=('aresample=48000,afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=2,equalizer=f=7500:t=q:w=1:g=-1,lowpass=f=11500,deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2:attack=10:release=160:makeup=2,alimiter=limit=0.89')
 subprocess.run(['ffmpeg','-y','-v','error','-i','ham.wav','-af',AF,'-ar','48000','voice.wav'],check=True)
 V=dec('voice.wav');V=np.pad(V,(0,max(0,N-len(V))))[:N];V/=np.abs(V).max()
 rng=np.random.default_rng(4);M=np.zeros((2,N+SR*4));X=np.zeros((2,N+SR*4))
