@@ -1,11 +1,19 @@
-On yumurtanın dokuzu, buzun üstünde kırıldı.
-Bakkal, on yumurtaya bir defter veriyordu.
-Komşunun on tavuğu vardı. Onlara bir sabah yeterdi.
-Bizim bir tavuğumuz vardı. O da iki günde bir yumurtlardı.
-Yirmi gün bekledim. Her yumurtayı samana sakladım, her gece yeniden saydım.
-Onuncuyu alınca, bakkala koştum. Delik lastiğim buzda kaydı.
-Ağlamadım. Sağlam kalan tek yumurtayı eve götürdüm, samana geri koydum.
-İki gün sonra, yanında bir tane daha vardı.
-"İki," dedim. Baştan saymaya başladım.
-Eskiler boşuna dememiş.
-Fukara tavuğu, bir yumurtlar.
+İki yazı. Aralarındaki tek fark, eşittir sıfır.
+Biri iki nokta çizer, öteki koca bir eğri.
+
+Önce denklem. İks kare, eksi iki iks, eksi dört, eşittir sıfır.
+Bu bir sorudur. Hangi iks, sonucu sıfır yapar?
+Eksi dördü karşıya atalım. Sonra iki tarafa da bir ekleyelim.
+İks eksi birin karesi, beş eder.
+Demek ki iks, bir artı kök beş, ya da bir eksi kök beş.
+Yani yaklaşık üç virgül yirmi dört, ve eksi bir virgül yirmi dört.
+Denklemin bütün cevabı, sayı doğrusundaki bu iki nokta.
+
+Şimdi eşittir sıfırı silelim, başına ef iks yazalım.
+Artık soru yok. Her iks için bir sonuç var.
+Sıfır koy, eksi dört çıkar. Bir koy, eksi beş. Üç koy, eksi bir.
+Noktalar çoğalır, birleşir ve bir parabol olur.
+
+Peki, o iki nokta nereye gitti?
+Hiçbir yere. Parabolün, iks eksenini kestiği yerdeler.
+Denklem, iki noktayı sorar. Fonksiyon, bütün yolu çizer.
