@@ -1,0 +1,42 @@
+a1 | Kalahari'de güneş doğuyor. | (-0.32) Kalahari de güneş doğuyor.
+a2 | Kumda bir delik. Önce bir burun çıkıyor, sonra iki kara göz. | (-0.37) Kumda bir delik. (-0.37) Önce bir burun çıkıyor, sonra iki kara göz.
+a3 | Aşağıda, koca bir aile uyanıyor. | (-0.29) Aşağıda koca bir aile uyanıyor.
+a4 | Burası, mirketlerin yer altı şehri. | (-0.47) Burası, merkezlerin yarı altı şehri.
+b1 | İsminin kökeninde kedi var, ama mirket kedi değil. Firavun faresinin akrabası. | (-0.38) İsminin kökeninde kedi var ama merket kedi değil. (-0.38) Hiravun Faresinin akrabası.
+b2 | Boyu bir cetvel kadar. Ağırlığı bir kiloyu bulmaz. | (-0.45) Boyu bir cetver kadar. (-0.45) Ağırlı bir kiloyu bulmaz.
+b3 | Gözündeki kara leke, güneşe karşı kalkanı. | (-0.42) Gözündeki kara leke güneşe karşı kalkanı.
+b4 | Ayakta dururken kuyruğuna yaslanır. Tıpkı bisikletin ayağı gibi. | (-0.27) ayakta dururken kuyruğuna yaslanır. (-0.27) tıpkı bisikletin ayağı gibi.
+b5 | Sabah ilk iş, ince tüylü karnını güneşe verip ısınmak. | (-0.22) Sabah ilk iş, ince tüylü karnılı güneşe verip ısınmak.
+c1 | Şimdi, kumun altına inelim. | (-0.31) Şimdi kumun altına inelim.
+c2 | Girişler, kırk derecelik bir eğimle toprağa dalar. | (-0.51) Girişler, 40 derecelik bir yeğimle toprağadalar.
+c3 | Bir yuvanın ortalama on beş kapısı vardır. Doksan delikli olanı bile kayda geçmiş. | (-0.24) Bir yuvanın ortalama 15 kapısı vardır. 90 delikli olanı bile kayda geçmiş.
+c4 | Tüneller, iki üç kat halinde aşağı iner. | (-0.29) Tüneller 2-3 kat halinde aşağı iner.
+c5 | Yatak odaları ayrı, tuvaleti ayrıdır. | (-0.30) Yatak odaları ayrı, tuvalete ayrıdır.
+c6 | Bilim insanları bir yuvayı radarla taradı. Küçücük bir alanın altından, yaklaşık yüz metre tünel çıktı. | (-0.33) Bilim insanları bir yuvayı radarlataradı. (-0.33) Küçücük bir alanın altından yaklaşık 100 metre tünel çıktı.
+c7 | Yazın yüzey kavrulurken, derinler yirmi üç derece civarında kalır. | (-0.25) Yazıl yüzey kavrulurken derinler 23 derece civarında kalır.
+c8 | Dışarının sıcağı, aşağıya sekiz saat gecikmeyle ulaşır. | (-0.25) Dışarının sıcağı aşağıya 8 saat gecikmeyle ulaşır.
+c9 | Ama bir sır var. Bu evleri çoğu zaman mirketler kazmaz. | (-0.34) Ama bir sır var. (-0.34) Bu evleri çoğu zaman merkezler kazmaz.
+c10 | Yer sincabından, oklu kirpiden kalanı tamir edip yerleşirler. | (-0.41) Yer sincabından, oklu kirpiden kalanı tamir edip yerleşirler.
+c11 | Üstelik, ortalama üç gecede bir ev değiştirirler. | (-0.26) Üstelik ortalama 3 gecede bir ev değiştirirler.
+d1 | Isınan aile yola çıkar. Bölgeleri geniştir. Ortalama beş kilometrekare. | (-0.37) ısınan aile yola çıkar. (-0.37) bölgeleri geniştir. (-0.37) ortalama 5 kilometre kare.
+d2 | Günde beş ila sekiz saat, yiyecek ararlar. | (-0.45) Günde 5 ila 8 saat yiyecek arerler.
+d3 | Kazarken kulaklarını kapatırlar. İçine kum kaçmaz. | (-0.36) Kazarken kulaklarını kapatırlar. (-0.36) İçine kum kaçmaz.
+d4 | Menüde en çok böcek var. Akrep de cabası. | (-0.45) Menü de en çok böcek var. (-0.45) Akrep de cabası.
+e1 | Herkesin başı kumdayken, biri yüksekte bekler. Nöbetçi. | (-0.44) Herkesin başı kumdayken, biri yüksek tebekler. (-0.44) Nöbetçi
+e2 | Görev başında olduğunu özel bir sesle duyurur. Bilim insanları buna, nöbetçi şarkısı diyor. | (-0.30) Görev başında olduğunu özel bir sesle duyurur. (-0.30) Bilim insanları buna nöbetçi şarkısı diyor.
+e3 | Tehlike havadan gelirse, herkes yere siner. | (-0.58) tehlike havadan gelirse,herkesi yere siner.
+e4 | Sonra, en yakın kaçış deliğine! | (-0.52) Sonra en yakın kaçış deliğine.
+e5 | Yılan gelirse iş değişir. Kuyruklar dikilir, sürü hep birlikte üstüne yürür. | (-0.31) Yılan gelirse iş değişir. (-0.31) Huyruklar dikilir, sürü hep birlikte üstüne yürür.
+f1 | Bu düzenin başında, bir dişi var. | (-0.24) Bu düzenin başında bir dişi var.
+f2 | Yavruları genelde o doğurur. Rakip dişileri sürüden kovabilir. | (-0.27) Yavruları genelde o doğurur. (-0.27) Rakip dişileri sürüden kovabilir.
+f3 | Çölün en sevimli yüzlerinin, sert bir düzeni var. | (-0.26) Çölün en sevimli yüzlerinin sert bir düzeni var.
+g1 | Yavrular yaklaşık yüz gram doğar. İlk on altı günü yuvada geçirirler. | (-0.32) Yavrular yaklaşık 100 gram doğar. (-0.32) İlk 16 günü yuvada geçirirler.
+g2 | Büyükler avdayken, bir bakıcı başlarında kalır. | (-0.25) Büyükler aldayken bir bakıcı başlarında kalır.
+g3 | Sonra okul başlar. Dersin konusu, akrep. | (-0.44) Sonra okul başlar. (-0.44) Dersin konusu akrep.
+g4 | Önce ölü av gelir. Sonra yaralı. En son, canlı. | (-0.38) Önce ölü av gelir. (-0.38) Sonra yaralı. (-0.38) En son canlı.
+g5 | Büyükler, yavrunun sesinden hangi sınıfta olduğunu anlar. | (-0.31) Büyüpler, yavrunun sesinden hangi sınıfta olduğunu anlar.
+g6 | On iki haftalık olunca, kendi yemeğini kendi bulur. | (-0.24) 12 haftalık olunca kendi yemeğini kendi bulur.
+h1 | Güneş batıyor. Aile eve dönüyor. | (-0.48) Güneş batıyor. (-0.48) Aile eve dönüyor.
+h2 | Birer birer iniyorlar. | (-0.23) Birer birer iniyorlar.
+h3 | Yukarıda çöl soğurken, aşağıda bir aile birbirine sokulup uyuyor. | (-0.25) Yukarıda çöl soğurken aşağıda bir aile birbirine sokulup uyuyor.
+h4 | Yarın sabah, kumda yine bir burun görünecek. | (-0.34) Yarın sabah, kum'da yine bir burun görünecek.
