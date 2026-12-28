@@ -1,0 +1,28 @@
+name: mirket-masalci-c
+on:
+  push:
+    branches: [mirket]
+    paths: ['mirket/istek_c/**']
+permissions: {contents: write}
+jobs:
+  ses:
+    runs-on: ubuntu-latest
+    timeout-minutes: 40
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.10'}
+      - run: |
+          sudo apt-get update -qq && sudo apt-get install -y -qq ffmpeg
+          pip install -q edge-tts
+          pip install -q torch==2.1.2 torchaudio==2.1.2 --index-url https://download.pytorch.org/whl/cpu
+          pip install -q "numpy<2" librosa==0.10.1 soundfile pydub eng_to_ipa inflect unidecode pypinyin cn2an jieba langid huggingface_hub
+          pip install -q --no-deps git+https://github.com/myshell-ai/OpenVoice.git
+          python clone.py
+          python mirket/istek_c/adla.py
+      - run: |
+          git config user.name "github-actions"; git config user.email "actions@github.com"
+          git add -A mirket/ses_c; git commit -m "voice output (Masalcı C)" && git pull -q --rebase --autostash && git push
+      - run: |
+          python -m venv /tmp/v && /tmp/v/bin/pip install -q faster-whisper && /tmp/v/bin/python mirket/istek_c/dinle.py
+          git add -A mirket/ses_c; git commit -m "ses denetimi" && git pull -q --rebase --autostash && git push
