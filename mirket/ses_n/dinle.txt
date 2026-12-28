@@ -1,0 +1,42 @@
+a1 lag35 klon 1.00 net 1.00 | Kalahari'de güneş doğuyor. | Kalahari'de güneş doğuyor.
+a2 lag4 klon 0.95 net 0.96 | Kunda bir delik.  Önce bir bulun çıkıyor, sonra iki karagöz. | Kumda bir delik.  Önce bir bulun çıkıyor, sonra iki karagöz.
+a3 lag-39 klon 0.90 net 1.00 | Aşağıda koca bir ayna uyanıyor. | Aşağıda koca bir aile uyanıyor.
+a4 lag-27 klon 0.94 net 0.94 | Burası, merkezlerin yer altı şehri. | Burası, merkezlerin yer altı şehri.
+b1 lag-18 klon 0.99 net 0.99 | İsminin kökeninde kedi var ama mirket kedi değil.  Firavun faresinin akrabası | İsminin kökeninde kedi var ama mirket kedi değil.  Firavun faresinin akrabası
+b2 lag-17 klon 0.90 net 0.90 | Boyu 1 cetvel kadar.  Ağırlığı 1 kiloyu bulmaz. | Boyu 1 cetvel kadar.  Ağırlığı 1 kiloyu bulmaz.
+b3 lag0 klon 1.00 net 1.00 | Gözündeki kara leke güneşe karşı kalkanı. | Gözündeki kara leke, güneşe karşı kalkanı.
+b4 lag0 klon 1.00 net 1.00 | Ayakta dururken kuyruğuna yaslanır, tıpkı bisikletin ayağı gibi. | Ayakta dururken kuyruğuna yaslanır, tıpkı bisikletin ayağı gibi.
+b5 lag-23 klon 1.00 net 1.00 | Sabah ilk iş, ince tüylü karnını güneşe verip ısınmak. | Sabah ilk iş, ince tüylü karnını güneşe verip ısınmak.
+c1 lag0 klon 0.91 net 1.00 | Şimdi kummanın altına inelim. | Şimdi kumun altına inelim.
+c2 lag0 klon 0.92 net 0.92 | Girişler 40 derecelik bir eğimle toprağadalar. | Girişler 40 derecelik bir eğimle toprağadalar.
+c3 lag-13 klon 0.89 net 0.89 | Bir yuvanın ortalama 15 kapısı vardır.  90 delikli olanı bile kayda geçmiş. | Bir yuvanın ortalama 15 kapısı vardır.  90 delikli olanı bile kayda geçmiş.
+c4 lag0 klon 0.89 net 0.89 | Tüneller 2-3 kat halinde aşağı iner. | Tüneller 2-3 kat halinde aşağı iner.
+c5 lag-7 klon 1.00 net 1.00 | Yatak odaları ayrı, tuvaleti ayrıdır. | Yatak odaları ayrı, tuvaleti ayrıdır.
+c6 lag-24 klon 0.97 net 0.97 | Bilim insanları bir yuvayı radarla taradı.  Küçücük bir alanın altından yaklaşık 100 metre tünel çıktı. | Bilim insanları bir yuvayı radarla taradı.  Küçücük bir alanın altından yaklaşık 100 metre tünel çıktı.
+c7 lag3 klon 0.88 net 0.92 | Yazın hüseyi kavrulurken derinler 23 derece civarında kalır. | Yazın yüzey kavrulurken derinler 23 derece civarında kalır.
+c8 lag-21 klon 0.91 net 0.91 | Dışarının sıcağı aşağıya 8 saat gecikme ile ulaşır. | Dışarının sıcağı aşağıya 8 saat gecikme ile ulaşır.
+c9 lag4 klon 0.97 net 0.97 | Ama bir sır var.  Bu evleri çoğu zaman nirketler kazmaz. | Ama bir sır var.  Bu evleri çoğu zaman nirketler kazmaz.
+c10 lag-15 klon 0.98 net 0.98 | Yer sincabından oklu kilpiden kalanı tamir edip yerleşirler. | Yer sincabından oklu kilpiden kalanı tamir edip yerleşirler.
+c11 lag-42 klon 0.95 net 0.92 | Üstelik, ortalama 3 gecede bir el değiştirirler. | Üstelik, ortalama 3 gecede 1 ev değiştirirler.
+d1 lag-21 klon 0.85 net 0.85 | ısınan aile yola çıkar.  Bölgeleri geniştir.  Ortalama 5 km² | ısınan aile yola çıkar.  bölgeleri geniştir.  Ortalama 5 km²
+d2 lag-3 klon 0.85 net 0.81 | Günde 5 ila 8 saat yiyecek aralar. | Dün de 5 ila 8 saat yiyecek aralar.
+d3 lag-17 klon 0.97 net 0.97 | Fazarken kulaklarını kapatırlar.  İçine kum kaçmaz. | Fazarken kulaklarını kapatırlar.  İçine kum kaçmaz.
+d4 lag9 klon 0.95 net 0.95 | Menüde en çok böcek var.  Akrepte cabası | Menüde en çok böcek var.  Akrepte cabası
+e1 lag-14 klon 0.97 net 0.97 | Herkesin başı kundayken biri yüksekte bekler.  Nöbetçi | Herkesin başı kundayken biri yüksekte bekler.  Nöbetçi
+e2 lag0 klon 0.99 net 0.99 | Görev başında olduğunu özel bir sesle duyurur.  Bilim insanları buna nöbetçi şarkısı diyor. | Görev başında olduğunu özel bir sesle duyurur.  Bilim insanları buna nöbetçi şarkısı diyor.
+e3 lag-5 klon 1.00 net 1.00 | Tehlike havadan gelirse, herkes yere siner. | Tehlike havadan gelirse, herkes yere siner.
+e4 lag0 klon 0.91 net 0.93 | Sonra en yakın kaçış deri ne. | Sonra en yakın kaçış derine.
+e5 lag-1 klon 0.99 net 0.99 | Yılan gelirse iş değişir.  Kuyruklar dikilir, sürü hep birlikte üstüne yürür. | Yılan gelirse iş değişir.  Kuyruklar dikilir, sürü hep birlikte üstüne yürür.
+f1 lag7 klon 0.97 net 1.00 | Bu dizenin başında bir dişi var. | Bu düzenin başında bir dişi var.
+f2 lag-15 klon 0.98 net 0.99 | Yavruları genelde o doğurur.  Fakip dişileri sürüden kovabilir. | Yavruları genelde o doğurur.  Rakip dişileri sürüden kovabilir.
+f3 lag-37 klon 0.98 net 0.98 | Çölün en sevimli yüzlerimin sert bir düzeni var. | Çölün en sevimli yüzlerimin sert bir düzeni var.
+g1 lag-7 klon 0.86 net 0.86 | Yavrular yaklaşık 100 gram doğar.  16 günü yuvada geçirirler. | Yavrular yaklaşık 100 gram doğar.  16 günü yuvada geçirirler.
+g2 lag2 klon 1.00 net 1.00 | Büyükler avdayken bir bakıcı başlarında kalır. | Büyükler avdayken bir bakıcı başlarında kalır.
+g3 lag-21 klon 0.96 net 0.99 | Sonra okul başlar.  Delsin konusu akrep. | Sonra okul başlar.  Dersin konusu akrep.
+g4 lag-34 klon 1.00 net 1.00 | Önce ölü av gelir, sonra yaralı, en son canlı. | Önce ölü av gelir, sonra yaralı, en son canlı.
+g5 lag-22 klon 1.00 net 1.00 | Büyükler yavrunun sesinden hangi sınıfta olduğunu anlar. | Büyükler yavrunun sesinden hangi sınıfta olduğunu anlar.
+g6 lag-52 klon 0.87 net 0.91 | 12 haftalık olunca kendi yemeğini kendim olur. | 12 haftalık olunca kendi yemeğini kendi bulur.
+h1 lag0 klon 0.98 net 0.98 | Güneş batıyor.  Aile eve dönüyor. | Güneş batıyor.  Aile eve dönüyor.
+h2 lag0 klon 0.90 net 1.00 | Birel birel iniyorlar. | birer birer iniyorlar.
+h3 lag-24 klon 1.00 net 1.00 | Yukarıda çöl soğurken aşağıda bir aile birbirine sokulup uyuyor. | Yukarıda çöl soğurken, aşağıda bir aile birbirine sokulup uyuyor.
+h4 lag0 klon 1.00 net 1.00 | Yarın sabah, kumda yine bir burun görünecek. | Yarın sabah, kumda yine bir burun görünecek.
