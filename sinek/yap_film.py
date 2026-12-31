@@ -15,5 +15,6 @@ i=yard.index("// toprağın altını");j=yard.index("// kamera");yard=yard[:i]+y
 i=yard.index("const yur=");yard=yard[:i]+"const tg=.1,bas=k=>T[k]-tg;\n"
 sah=open('sahneler.js').read()
 son=son.replace("k==='k16'","k==='k20'")
+son=son.replace('t<1?0:Math.max','true?0:Math.max').replace('SAHNE.length-1][0])/.5','SAHNE.length-2][0])/.5').replace('t>=SAHNE[SAHNE.length-1][0]&&f2','t>=SAHNE[SAHNE.length-2][0]&&f2')
 i=son.index("const VUR=");j=son.index("const ALT=");son=son[:i]+"const VUR=new Set('milimetrelik uçacak, tavanda kemik dışına zırh iki takım güçlü kas bağlamıyorsun! titretiyor, çırpıyor. yüz elli dengesi topuz jiroskop terlik dört bin mercek ağır çekimde üç küçük yapışkan tüylü yastıklar tat ayağına tadıyor! sünger sulandırıp emiyor. tırnağından sen'.split(' '));\n"+son[j:]
 open('film.js','w').write(yard+sah+son)

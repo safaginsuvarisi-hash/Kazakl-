@@ -7,7 +7,7 @@ def wr(p,x):
 AU='atempo=1.08,afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,lowpass=f=11500,deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=150:makeup=2,aresample=48000'
 
 K=[f'k{i:02d}' for i in range(1,21)];KM=json.load(open('../sinek/ses/kelime.json'));MT=dict(l.strip().split('|') for l in open('../sinek/metin.txt'));MT['k08']=MT['k08b']
-GAP=[.2,.4,.45,.6,.3,.35,.75,.7,.55,.75,.35,.8,.45,.5,.45,.7,.35,.4,.45,4.3]
+GAP=[.2,.4,.45,.6,.3,.35,.75,.7,.55,.75,.35,.8,.45,.5,.45,.7,.35,.4,.45,7.6]
 SEC={'k08':'k08b'}
 def ses(k):
     o=f'/tmp/w_{k}.wav';subprocess.run(['ffmpeg','-y','-v','error','-i',f'../sinek/ses/{SEC.get(k,k)}.mp3','-ac','1','-af',AU,o],check=True);x=dec(o);i=np.where(np.abs(x)>np.abs(x).max()*.03)[0];b0=max(0,i[0]-int(.02*SR));x=x[b0:i[-1]+int(.07*SR)];w=480
@@ -39,7 +39,7 @@ def ses(k):
     W=[[round(mp(q[0]),3),round(mp(q[1]),3),t] for q,t in zip(km,tw)]
     for a,b in kes[::-1]: x=np.concatenate([x[:a],x[b:]])
     a=np.abs(x);r=np.sqrt((x[a>.02*a.max()]**2).mean());x=x*.13/r;f=int(.008*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);return x,W
-T={};D={};KL={};S={};t=3.9
+T={};D={};KL={};S={};t=.25
 for k,g in zip(K,GAP): S[k],W=ses(k);T[k]=round(t,3);D[k]=round(len(S[k])/SR,3);KL[k]=[[round(t+a,3),round(t+b,3),w] for a,b,w in W];t+=len(S[k])/SR+g
 SON=round(t,2);N=int(SON*SR);V=np.zeros(N)
 for k in K: i=int(T[k]*SR);V[i:i+len(S[k])]+=S[k]
@@ -64,8 +64,8 @@ def koro(ns,d,at=.7):
 # müzik: ağır pad + yumuşak mallet + nabız; finalde koro
 AK=[[50,57,62,65],[46,58,62,65],[48,55,60,64],[45,57,61,64]];q=0.;b=0;BAR=3.2;FN=T['k20']-.1
 while q<T['k18']-.1:
-    c=AK[b%4];d=min(BAR+1.2,T['k18']+1.2-q);g=.5 if q>=3.6 else .75;put(M,q,koro([c[0],c[1]],d,.8),g*.8);put(M,q,koro(c[1:],d,.9),g*.42)
-    if q>=3.6:
+    c=AK[b%4];d=min(BAR+1.2,T['k18']+1.2-q);g=.5 if q>=0 else .75;put(M,q,koro([c[0],c[1]],d,.8),g*.8);put(M,q,koro(c[1:],d,.9),g*.42)
+    if q>=0:
         for z in range(8):
             put(M,q+z*BAR/8,mar(c[1+[0,1,2,1,0,2,1,2][z]]+12,.6),.17,(-1)**z*.35)
             if z%4==0: u=U(.4);put(M,q+z*BAR/8,np.sin(2*np.pi*(52*u+40*(1-np.exp(-u*30))/30))*np.exp(-u*9),.55)
@@ -93,7 +93,7 @@ def viz(s,d,g,f=190,k=None):
     u=U(d);v=f*(1+.05*np.sin(2*np.pi*5.3*u)+.03*np.sin(2*np.pi*11*u+1));v=v if k is None else v*np.interp(u,[0,d],k);ph=2*np.pi*np.cumsum(v)/SR;x=sum(np.sin(h*ph)/h**1.05 for h in range(1,11));e=np.minimum(1,u/.06)*np.minimum(1,(d-u)/.12);put(X,s,flt(x*e,'band',[160,3200]),g)
 def tik(s,n=6,d=.09,g=.1):
     for i in range(n): put(X,s+i*d,flt(gur(.03),'band',[1800,6500])*np.exp(-U(.03)*160),g,rng.uniform(-.4,.4))
-vus(3.45,.6,.5);tok(3.75,60,.8,.5);ting(w_('k01',1),93,.14);viz(w_('k02',1)-.05,.75,.17,190,[.9,1.15]);tik(w_('k02',3)-.1,9,.11,.12)
+ting(w_('k01',1),93,.14);viz(w_('k02',1)-.05,.75,.17,190,[.9,1.15]);tik(w_('k02',3)-.1,9,.11,.12)
 hop(w_('k03',2),500,200,.25,.16);tok(w_('k03',4)+.1,210,.6,.16);tok(w_('k03',6)+.05,240,.7,.16);ting(w_('k03',7)+.1,84,.24)
 for i in range(6): tok(w_('k04',2)-.1+i*.13,150-8*i,.45,.12);hop(w_('k04',2)-.1+i*.13,300,180,.09,.14)
 put(X,w_('k05',3),flt(gur(.18),'band',[600,3000])*np.exp(-U(.18)*22),.5);hop(w_('k05',3),420,160,.3,.24)
@@ -111,7 +111,7 @@ for i in range(4): hop(w_('k15',5)+i*.2,600,900+i*90,.12,.12)
 ting(w_('k15',7),93,.2);hop(w_('k16',2),420,170,.3,.2);slap(w_('k16',5),.5);tok(w_('k16',5),160,.6,.18)
 z=w_('k16',7)-.1
 while z<son('k16')+.45: hop(z,rng.uniform(190,260),rng.uniform(360,560),.11,.16);z+=.17
-vus(T['k17']-.15,.7,.4);ting(w_('k17',2),96,.18);viz(T['k18']+.3,.5,.08);vus(FN-.5,.6,.35);viz(FN+1.2,1.6,.05,200,[.9,1.2])
+vus(T['k17']-.15,.7,.4);ting(w_('k17',2),96,.18);viz(T['k18']+.3,.5,.08);vus(FN-.5,.6,.35);viz(FN+1.2,1.6,.05,200,[.9,1.2]);vus(son('k20')+1.9,.7,.3);ting(son('k20')+2.5,84,.14);ting(son('k20')+3.0,91,.10)
 M=M[:,:N];X=X[:,:N];rms=lambda x:np.sqrt((x**2)[np.abs(x)>1e-4].mean())
 env=np.convolve(np.abs(V),np.ones(SR//5)/(SR//5),'same');akt=np.clip(env/.03,0,1);h=np.hanning(SR//2);akt=np.convolve(akt,h/h.sum(),'same')
 vr=rms(V);M*=vr*10**(-13/20)/rms(M);M*=1+.6*(1-akt);X*=.68*np.abs(V).max()/np.abs(X).max()
