@@ -1,0 +1,20 @@
+k01|Yedi milimetrelik bir makine yapıyorsun.
+k02|Hem uçacak, hem tavanda yürüyecek.
+k03|İçine kemik sığmıyor. İskeletini, dışına giydiriyorsun, zırh gibi.
+k04|Göğsüne iki takım güçlü kas dolduruyorsun.
+k05|Ama kasları kanada bağlamıyorsun!
+k06|Kaslar göğsü titretiyor, göğüs kanadı çırpıyor.
+k07|Saniyede yüz elli kereye kadar!
+k08|Ama bu hızda, dengesi bozulur.
+k09|Kanatların arkasına, iki minik topuz takıyorsun. Uçaklardaki jiroskop gibi.
+k10|Peki terlik geliyor, nasıl kaçacak?
+k11|Her gözüne, dört bin mercek diziyorsun.
+k12|Senin elini, ağır çekimde görüyor!
+k13|Üstüne, üç küçük göz daha koyuyorsun.
+k14|Tavandan düşmesin diye, ayaklarına yapışkan tüylü yastıklar ekliyorsun.
+k15|Tat almayı da ayağına veriyorsun. Bastığı yeri tadıyor!
+k16|Ama dişi yok. Ağzına bir sünger takıyorsun. Yemeği sulandırıp emiyor.
+k17|Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun.
+k18|Peki, sen yapabilir misin?
+k19|Hayır.
+k20|Allah yarattı.
