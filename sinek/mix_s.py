@@ -21,7 +21,22 @@ def ses(k):
         else: j+=1
     def mp(t):
         z=max(0,t/TE*SR-b0);return max(0,z-sum(min(max(z-a,0),b-a) for a,b in kes))/SR
-    W=[[round(mp(a),3),round(mp(b),3),t] for (a,b,_),t in zip(KM[SEC.get(k,k)],MT[k].split())];assert len(KM[SEC.get(k,k)])==len(MT[k].split()),k
+    km=KM[SEC.get(k,k)];tw=MT[k].split()
+    if len(km)!=len(tw):
+        import difflib;nz=lambda q:q.lower().strip('.,!?');sm_=difflib.SequenceMatcher(None,[nz(q[2]) for q in km],[nz(q) for q in tw]);ye=[None]*len(tw)
+        for b_ in sm_.get_matching_blocks():
+            for z_ in range(b_.size): ye[b_.b+z_]=km[b_.a+z_][:2]
+        z_=0
+        while z_<len(tw):
+            if ye[z_] is None:
+                m_=z_
+                while m_<len(tw) and ye[m_] is None: m_+=1
+                t0_=ye[z_-1][1] if z_ else km[0][0];t1_=ye[m_][0] if m_<len(tw) else km[-1][1];L_=[len(q) for q in tw[z_:m_]];c_=np.cumsum([0]+L_)/sum(L_)
+                for g_ in range(z_,m_): ye[g_]=[t0_+(t1_-t0_)*c_[g_-z_],t0_+(t1_-t0_)*c_[g_-z_+1]]
+                z_=m_
+            else: z_+=1
+        print('hizalandı',k,[q[2] for q in km]);km=ye
+    W=[[round(mp(q[0]),3),round(mp(q[1]),3),t] for q,t in zip(km,tw)]
     for a,b in kes[::-1]: x=np.concatenate([x[:a],x[b:]])
     a=np.abs(x);r=np.sqrt((x[a>.02*a.max()]**2).mean());x=x*.13/r;f=int(.008*SR);x[:f]*=np.linspace(0,1,f);x[-f:]*=np.linspace(1,0,f);return x,W
 T={};D={};KL={};S={};t=3.9
