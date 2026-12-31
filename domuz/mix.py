@@ -28,7 +28,7 @@ def ses(k):
         if q[j]:
             m=j
             while m<len(q) and q[m]: m+=1
-            if j>8 and m<len(q)-8: best=max(best,(m-j,m*.01))
+            if j>8 and m<len(q)-8 and not(k=='c2' and best[0]>=12): best=max(best,(m-j,m*.01))
             j=m
         else: j+=1
     return x,best[1]
