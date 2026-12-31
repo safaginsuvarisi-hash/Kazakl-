@@ -1,0 +1,16 @@
+u1 | Ormanda yaşayacak. Yemeğini, toprağın altından bulacak. | (-0.31) Ormanda yaşayacak. (-0.31) Yemeğini toprağın altından bulacak.
+c1 | Toprağın altını nasıl görecek? | (-0.23) Toprağın altını nasıl görecek?
+u2 | Görmeyecek, koklayacak. Bin küsur koku geni koy. | (-0.57) Görmeyecek koklayacak. (-0.57) Bin fisur koku dini koy.
+c2 | Kokuyu aldı! Neyle kazacak, elleri yok! | (-0.48) Kokuyu aldı. (-0.48) Ne ile kazacak elleri yok.
+u3 | Burnuyla. | (-0.76) Bornoida
+c3 | Burun yumuşak, ezilir! | (-0.46) Borun yumuşak ezilir.
+u4 | Ucuna kıkırdak, içine kemik koy. Al sana kürek! | (-0.43) Ucuna kıkırdak. İçine kemik koy. (-0.43) Ağız sana küret.
+c4 | Usta, bu ısındı! Neredeyse hiç terlemiyor! | (-0.35) Usta bu ısındı. (-0.35) Neredeyse hiç terlemiyor.
+u5 | Çamura yatır. | (-0.63) Çamura yatır.
+c5 | Kirlenir ama? | (-0.43) Kirlenir ama.
+u6 | Kirlenmez, serinler. Üstelik, güneş kremi olur. | (-0.36) Kirlenmez serinler. (-0.36) Üstelik, Güneş Kremi olur.
+c6 | Yavruları, süt için birbirini ezer! | (-0.24) Yavruları süt için birbirine ezer.
+u7 | Herkesin yeri belli olsun. | (-0.37) Herkesin yeri belli olsun.
+c7 | Vay be! Bunu biz mi tasarladık? | (-0.57) Vay be, bunu biz mi tasarladık?
+u8 | Hayır. | (-0.92) Hayır.
+u9 | Allah yarattı. | (-0.42) Allah yarattı.
