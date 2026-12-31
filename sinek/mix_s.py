@@ -6,7 +6,7 @@ def wr(p,x):
     x=np.atleast_2d(x);w=wave.open(p,'wb');w.setnchannels(x.shape[0]);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x,-1,1).T*32767).astype(np.int16).tobytes());w.close()
 AU='atempo=1.08,afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,lowpass=f=11500,deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=150:makeup=2,aresample=48000'
 
-K=[f'k{i:02d}' for i in range(1,21)];KM=json.load(open('../sinek/ses/kelime.json'));MT=dict(l.strip().split('|') for l in open('../sinek/metin.txt'))
+K=[f'k{i:02d}' for i in range(1,21)];KM=json.load(open('../sinek/ses/kelime.json'));MT=dict(l.strip().split('|') for l in open('../sinek/metin.txt'));MT['k08']=MT['k08b']
 GAP=[.2,.4,.45,.6,.3,.35,.75,.7,.55,.75,.35,.8,.45,.5,.45,.7,.35,.4,.45,4.3]
 SEC={'k08':'k08b'}
 def ses(k):
