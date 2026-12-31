@@ -1,20 +1,21 @@
-k01 | Yedi milimetrelik bir makine yapıyorsun. | (-0.23) Yedi milimetrelik bir makine yapıyorsun.
-k02 | Hem uçacak, hem tavanda yürüyecek. | (-0.24) Hem uçacak, hem tavanda yürüyecek.
+k01 | Yedi milimetrelik bir makine yapıyorsun. | (-0.26) Yedi milimetrelik bir makine yapıyorsun.
+k02 | Hem uçacak, hem tavanda yürüyecek. | (-0.22) Hem uçacak, hem tavanda yürüyecek.
 k03 | İçine kemik sığmıyor. İskeletini, dışına giydiriyorsun, zırh gibi. | (-0.22) İçine kemik sığmıyor. (-0.22) İskeletini, dışına giydiriyorsun, zırh gibi.
-k04 | Göğsüne iki takım güçlü kas dolduruyorsun. | (-0.34) Göğsüne iki takım güçlü kas dolduruyorsun.
-k05 | Ama kasları kanada bağlamıyorsun! | (-0.33) Ama kasları kanada bağlamıyorsun!
-k06 | Kaslar göğsü titretiyor, göğüs kanadı çırpıyor. | (-0.18) Kaslar göğsü titretiyor, göğüs kanadı çırpıyor.
-k07 | Saniyede yüz elli kereye kadar! | (-0.22) Saniyede yüz elli kereye kadar!
-k08 | Ama bu hızda, dengesi bozulur. | (-0.47) Ma bul hızda dengesi bozulur.
-k09 | Kanatların arkasına, iki minik topuz takıyorsun. Uçaklardaki jiroskop gibi. | (-0.24) Kanatların arkasına, iki minik topuz takıyorsun. (-0.24) Uçaklardaki jiroskop gibi.
-k10 | Peki terlik geliyor, nasıl kaçacak? | (-0.28) Peki terlik geliyor, nasıl kaçacak?
-k11 | Her gözüne, dört bin mercek diziyorsun. | (-0.30) Her gözüne, dört bin mercek diziyorsun.
+k04 | Göğsüne iki takım güçlü kas dolduruyorsun. | (-0.35) Göğsüne iki takım güçlü kas dolduruyorsun.
+k05 | Ama kasları kanada bağlamıyorsun! | (-0.36) Ama kasları kanada bağlamıyorsun!
+k06 | Kaslar göğsü titretiyor, göğüs kanadı çırpıyor. | (-0.21) Kaslar göğsü titretiyor, göğüs kanadı çırpıyor.
+k07 | Saniyede yüz elli kereye kadar! | (-0.24) Saniyede yüz elli kereye kadar!
+k08 | Ama bu hızda, dengesi bozulur. | (-0.49) Bu hızda, dengesi bozulur.
+k09 | Kanatların arkasına, iki minik topuz takıyorsun. Uçaklardaki jiroskop gibi. | (-0.28) Kanatların arkasına, iki minik topuz takıyorsun. (-0.28) Uçaklardaki jiroskop gibi.
+k10 | Peki terlik geliyor, nasıl kaçacak? | (-0.30) Peki terlik geliyor, nasıl kaçacak?
+k11 | Her gözüne, dört bin mercek diziyorsun. | (-0.27) Her gözüne, dört bin mercek diziyorsun.
 k12 | Senin elini, ağır çekimde görüyor! | (-0.23) Senin elini, ağır çekimde görüyor!
-k13 | Üstüne, üç küçük göz daha koyuyorsun. | (-0.29) Üstüne, üç küçük göz daha koyuyorsun.
-k14 | Tavandan düşmesin diye, ayaklarına yapışkan tüylü yastıklar ekliyorsun. | (-0.14) Tavandan düşmesin diye, ayaklarına yapışkan tüylü yastıklar ekliyorsun.
+k13 | Üstüne, üç küçük göz daha koyuyorsun. | (-0.31) Üstüne, üç küçük göz daha koyuyorsun.
+k14 | Tavandan düşmesin diye, ayaklarına yapışkan tüylü yastıklar ekliyorsun. | (-0.17) Tavandan düşmesin diye, ayaklarına yapışkan tüylü yastıklar ekliyorsun.
 k15 | Tat almayı da ayağına veriyorsun. Bastığı yeri tadıyor! | (-0.26) Tat almayı da ayağına veriyorsun. Bastığı yeri tadıyor!
-k16 | Ama dişi yok. Ağzına bir sünger takıyorsun. Yemeği sulandırıp emiyor. | (-0.18) Ama dişi yok. Ağzına bir sünger takıyorsun. (-0.18) Yemeği sulandırıp emiyor.
-k17 | Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun. | (-0.29) Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun.
-k18 | Peki, sen yapabilir misin? | (-0.36) Peki, sen yapabilir misin?
-k19 | Hayır. | (-0.44) Hayır.
-k20 | Allah yarattı. | (-0.35) Allah yarattı.
+k16 | Ama dişi yok. Ağzına bir sünger takıyorsun. Yemeği sulandırıp emiyor. | (-0.19) Ama dişi yok. Ağzına bir sünger takıyorsun. (-0.19) Yemeği sulandırıp emiyor.
+k17 | Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun. | (-0.33) Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun.
+k18 | Peki, sen yapabilir misin? | (-0.33) Peki, sen yapabilir misin?
+k19 | Hayır. | (-0.46) Hayır.
+k20 | Allah yarattı. | (-0.38) Allah yarattı.
+k08b | Ama, bu hızda dengesi bozulur. | (-0.34) Bu hızda dengesi bozulur.
