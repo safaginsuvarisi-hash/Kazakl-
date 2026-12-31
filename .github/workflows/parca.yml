@@ -1,0 +1,27 @@
+name: domuz-parca
+on: {push: {branches: [allah-yaratti], paths: ['uc_b/parca.py','uc_b/sec.txt']}}
+permissions: {contents: write}
+concurrency: {group: parca, cancel-in-progress: true}
+jobs:
+  r:
+    runs-on: ubuntu-22.04
+    timeout-minutes: 90
+    strategy: {fail-fast: false, matrix: {i: [0,1,2,3,4,5,6,7,8,9,10,11,12,13]}}
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/setup-python@v5
+        with: {python-version: '3.11'}
+      - run: sudo apt-get update -q && sudo apt-get install -yq libxi6 libxxf86vm1 libxfixes3 libxrender1 libgl1 libegl1 libsm6 libxkbcommon0 && pip install -q bpy==4.2.0 scikit-image pillow "numpy<2" --extra-index-url https://download.blender.org/pypi/
+      - run: rm -rf domuz2/parca; set -o pipefail; SEC="$(cat uc_b/sec.txt 2>/dev/null)" python uc_b/parca.py ${{matrix.i}} 14 2>&1 | grep -vE '^(Fra:|Saved|Time)'
+      - uses: actions/upload-artifact@v4
+        if: always()
+        with: {name: 'p${{matrix.i}}', path: domuz2/parca, if-no-files-found: ignore}
+  t:
+    needs: r
+    if: always()
+    runs-on: ubuntu-22.04
+    steps:
+      - uses: actions/checkout@v4
+      - uses: actions/download-artifact@v4
+        with: {path: domuz2/parca, merge-multiple: true}
+      - run: git config user.name bot && git config user.email bot@users.noreply.github.com && git add -A domuz2 && git commit -qm "Domuz parcalari [skip ci]" && git pull -q --rebase && git push -q

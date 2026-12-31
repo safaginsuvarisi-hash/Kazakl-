@@ -40,7 +40,8 @@ def deri_mat():
 def duz(ad,c,r=.5,**k):s=N(ad);s.p(Base_Color=(*c,1),Roughness=r,**k);return s.m
 km,ka,de=kemik_mat(),kas_mat(),deri_mat()
 kf,dis=M.kafatasi();G={}
-G['iskelet']=[ob('iskelet',M.iskelet(),km),ob('kafa',kf,km),ob('dis',dis,duz('dis',(.72,.66,.50),.25))]
+isg,isb=M.iskelet(True)
+G['iskelet']=[ob('iskelet',isg,km),ob('isbacak',isb,km),ob('kafa',kf,km),ob('dis',dis,duz('dis',(.72,.66,.50),.25))]
 G['burun']=[ob('bkemik',M.burun_kemigi(),km),ob('kikirdak',M.kikirdak(),duz('kik',(.10,.42,.60),.25,Subsurface_Weight=.5,Subsurface_Scale=.02))]
 kv,kt=M.kas();yon,uc=M.kas_yon(kv);G['kas']=[ob('kas',(kv,kt),ka,attr={'yon':('FLOAT_VECTOR',yon),'uc':('FLOAT',uc)})]
 dv,dt=M.deri();ey=N('goz');ey.p(Base_Color=(.035,.016,.008,1),Roughness=.04,Coat_Weight=1.)
@@ -51,7 +52,7 @@ def killar(n=60000):
     tr=dv[dt];cr=np.cross(tr[:,1]-tr[:,0],tr[:,2]-tr[:,0]);al=np.linalg.norm(cr,axis=1);c=tr.mean(1);w=al*np.where((c[:,0]>.93),.05,1.)*np.where(c[:,2]>.70,1.8,1.);i=rng.choice(len(al),n,p=w/w.sum());r1,r2=rng.random(n),rng.random(n);q=np.sqrt(r1);P=(1-q)[:,None]*tr[i,0]+(q*(1-r2))[:,None]*tr[i,1]+(q*r2)[:,None]*tr[i,2];nn=cr[i]/al[i][:,None]
     if (nn*(P-[P[:,0].mean(),0,.5])).sum(1).mean()<0:nn=-nn
     t=np.array([-1,0,-.45])+rng.normal(0,.22,(n,3));t-=(t*nn).sum(1)[:,None]*nn;t/=np.linalg.norm(t,axis=1)[:,None];L=rng.uniform(.006,.015,n)[:,None]*np.where(P[:,0:1]>.62,.5,1)
-    cu=bpy.data.hair_curves.new('kil');cu.add_curves([4]*n);pt=np.stack([P,P+(nn*.45+t*.6)*L*.4,P+(nn*.5+t*1.3)*L*.7,P+(nn*.5+t*2.)*L],1);cu.points.foreach_set('position',pt.astype(np.float32).ravel());cu.points.foreach_set('radius',np.tile([.00034,.0003,.0002,.00005],n).astype(np.float32));o=bpy.data.objects.new('kil',cu);h=duz('kil',(.60,.43,.29),.4);cu.materials.append(h);sc.collection.objects.link(o);return o
+    global KIL;KIL=None;cu=bpy.data.hair_curves.new('kil');cu.add_curves([4]*n);pt=np.stack([P,P+(nn*.45+t*.6)*L*.4,P+(nn*.5+t*1.3)*L*.7,P+(nn*.5+t*2.)*L],1);cu.points.foreach_set('position',pt.astype(np.float32).ravel());cu.points.foreach_set('radius',np.tile([.00034,.0003,.0002,.00005],n).astype(np.float32));o=bpy.data.objects.new('kil',cu);h=duz('kil',(.60,.43,.29),.4);cu.materials.append(h);sc.collection.objects.link(o);return o
 G['deri'].append(killar())
 # --- orman
 def zemin_z(x,y):
@@ -81,7 +82,7 @@ for (x,y,r) in yer:
     h=rng.uniform(7,10);z0=float(zemin_z(np.array(x),np.array(y)));K=np.linspace(0,1,16);e=rng.normal(0,.25,2);P=np.stack([x+e[0]*K**2*2,y+e[1]*K**2*2,z0-.1+K*h],1);AG.append(M.tube(P,r*(1-.62*K)*(1+.75*np.exp(-K*28)),18))
     for q in range(9):
         t=rng.uniform(.36,.98);b=P[int(t*15)];a=rng.uniform(0,2*np.pi);L=rng.uniform(1.,2.3)*(1.25-t*.6);u=np.linspace(0,1,7);D=np.stack([b[0]+np.cos(a)*L*u,b[1]+np.sin(a)*L*u,b[2]+L*(.42*u+.1*np.sin(u*4))],1);AG.append(M.tube(D,r*.28*(1-.8*u)+.008,7));m=560;c=D[rng.integers(3,7,m)];yp.append(c+rng.normal(0,.42,(m,3)))
-ob('govde',M.merge(AG),kb.m);yaprak(np.concatenate(yp),.16,.7,yes,'yapraklar')
+ob('agacg',M.merge(AG),kb.m);yaprak(np.concatenate(yp),.16,.7,yes,'yapraklar')
 m=9000;c=np.array([(rng.uniform(-10,10),rng.uniform(4.5,13)) for _ in range(42)])[rng.integers(0,42,m)];q=c+rng.normal(0,.33,(m,2));yaprak(np.stack([q[:,0],q[:,1],zemin_z(q[:,0],q[:,1])+abs(rng.normal(.22,.22,m))],1),.11,.7,yes,'cali')
 # ışık, sis, kamera
 w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;t=w.node_tree;bg=t.nodes['Background'];sk=t.nodes.new('ShaderNodeTexSky');sk.sky_type='NISHITA';sk.sun_disc=False;sk.sun_elevation=math.radians(48);sk.sun_rotation=math.radians(215);sk.dust_density=.8;t.links.new(sk.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.34

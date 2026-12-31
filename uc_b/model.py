@@ -82,8 +82,8 @@ def kemik(a,b,r,k1,k2,h=.0035,yk=None):
         return s
     P=np.stack([a,b]);g=max(k1,k2)*2+.02;return mesh(f,P.min(0)-g,P.max(0)+g,h)
 def omurga(n=200):return cr([(-.60,0,.655),(-.50,0,.685),(-.38,0,.70),(-.15,0,.725),(.08,0,.72),(.28,0,.695),(.42,0,.665),(.54,0,.67),(.635,0,.70)],n)
-def iskelet():
-    L=[];C=omurga(600);T=np.gradient(C,axis=0);T/=np.linalg.norm(T,axis=1)[:,None];N=34
+def iskelet(ayri=False):
+    L=[];B=[];C=omurga(600);T=np.gradient(C,axis=0);T/=np.linalg.norm(T,axis=1)[:,None];N=34
     for i in range(N):
         j=int((i+.5)/N*599);p,t=C[j],T[j];up=np.cross(t,[0,1,0]);up=-up if up[2]<0 else up;x=p[0];s=.62 if x<-.47 else 1.
         sp=.026+.062*np.exp(-((x-.26)/.12)**2)+(.022 if -.42<x<.1 else 0)
@@ -102,23 +102,23 @@ def iskelet():
         def kurek(p):
             R=rot('y',24);d=el(p,(.325,.128,.60),(.068,.010,.135),R);d=smin(d,rc(p,(.29,.125,.70),(.355,.137,.50),.004,.009),.012);return smin(d,el(p,(.365,.132,.478),(.024,.02,.022)),.03)
         L.append(M(mesh(kurek,(.2,.08,.42),(.46,.18,.76),.004)))
-        L.append(M(kemik((.365,.13,.462),(.315,.128,.315),.0155,.025,.021)));L.append(M(kemik((.318,.128,.300),(.345,.126,.185),.0125,.018,.016)));L.append(M(kemik((.285,.130,.345),(.330,.134,.185),.009,.011,.010)))
-        L.append(M(mesh(lambda p:np.minimum.reduce([el(p,(.345+a,.126+b,.163+c),(.0125,.012,.0105)) for a in(-.011,.011) for b in(-.012,.012) for c in(-.009,.010)]),(.31,.09,.13),(.38,.16,.20),.003)))
+        B.append(M(kemik((.365,.13,.462),(.315,.128,.315),.0155,.025,.021)));B.append(M(kemik((.318,.128,.300),(.345,.126,.185),.0125,.018,.016)));B.append(M(kemik((.285,.130,.345),(.330,.134,.185),.009,.011,.010)))
+        B.append(M(mesh(lambda p:np.minimum.reduce([el(p,(.345+a,.126+b,.163+c),(.0125,.012,.0105)) for a in(-.011,.011) for b in(-.012,.012) for c in(-.009,.010)]),(.31,.09,.13),(.38,.16,.20),.003)))
         def parmak(X,z1):
             for y in(.115,.139):
-                L.append(M(kemik((X,y,z1),(X-.005,y,.082),.0085,.0105,.0105,.003)));L.append(M(kemik((X-.003,y,.070),(X+.006,y,.040),.0085,.0100,.0085,.003)));L.append(M(mesh(lambda p,y=y:rc(p,(X+.008,y,.030),(X+.026,y,.010),.0105,.006),(X-.02,y-.02,-.01),(X+.05,y+.02,.05),.003)))
-            for y in(.101,.153):L.append(M(tube([(X-.018,y,z1-.01),(X-.026,y,.085),(X-.03,y,.066)],[.005,.0045,.005],8)))
+                B.append(M(kemik((X,y,z1),(X-.005,y,.082),.0085,.0105,.0105,.003)));B.append(M(kemik((X-.003,y,.070),(X+.006,y,.040),.0085,.0100,.0085,.003)));B.append(M(mesh(lambda p,y=y:rc(p,(X+.008,y,.030),(X+.026,y,.010),.0105,.006),(X-.02,y-.02,-.01),(X+.05,y+.02,.05),.003)))
+            for y in(.101,.153):B.append(M(tube([(X-.018,y,z1-.01),(X-.026,y,.085),(X-.03,y,.066)],[.005,.0045,.005],8)))
         parmak(.345,.142)
         def legen(p):
             d=el(p,(-.355,.075,.675),(.085,.011,.045),rot('y',18)@rot('x',25));d=smin(d,rc(p,(-.40,.078,.635),(-.545,.07,.575),.016,.014),.02);d=smin(d,rc(p,(-.44,.08,.60),(-.45,.012,.525),.013,.011),.02);d=smin(d,rc(p,(-.45,.012,.525),(-.54,.05,.555),.010,.012),.014);return smin(d,el(p,(-.425,.09,.61),(.026,.018,.026)),.015)
         L.append(M(mesh(legen,(-.6,0,.48),(-.24,.13,.76),.004)))
-        L.append(M(kemik((-.425,.108,.595),(-.345,.132,.385),.0165,.024,.027)));L.append(M(mesh(lambda p:el(p,(-.313,.135,.375),(.010,.013,.018)),(-.34,.1,.34),(-.29,.17,.41),.003)))
-        L.append(M(kemik((-.350,.132,.352),(-.470,.130,.205),.0135,.024,.017)));L.append(M(tube(cr([(-.365,.156,.34),(-.42,.155,.27),(-.468,.147,.205)],14),.0055,8)))
-        L.append(M(mesh(lambda p:smin(rc(p,(-.475,.13,.19),(-.525,.13,.235),.015,.012),el(p,(-.468,.13,.175),(.017,.022,.018)),.02),(-.56,.09,.14),(-.43,.17,.27),.003)))
+        B.append(M(kemik((-.425,.108,.595),(-.345,.132,.385),.0165,.024,.027)));B.append(M(mesh(lambda p:el(p,(-.313,.135,.375),(.010,.013,.018)),(-.34,.1,.34),(-.29,.17,.41),.003)))
+        B.append(M(kemik((-.350,.132,.352),(-.470,.130,.205),.0135,.024,.017)));B.append(M(tube(cr([(-.365,.156,.34),(-.42,.155,.27),(-.468,.147,.205)],14),.0055,8)))
+        B.append(M(mesh(lambda p:smin(rc(p,(-.475,.13,.19),(-.525,.13,.235),.015,.012),el(p,(-.468,.13,.175),(.017,.022,.018)),.02),(-.56,.09,.14),(-.43,.17,.27),.003)))
         parmak(-.455,.150)
     k=np.linspace(0,1,9)
     for u in k:L.append(mesh(lambda p,c=A([-.61-.07*u,0,.65-.045*u*u]),r=.0085*(1-.55*u):el(p,c,(r*1.05,r,r)),A([-.61-.07*u,0,.65-.045*u*u])-.015,A([-.61-.07*u,0,.65-.045*u*u])+.015,.002))
-    return merge(L)
+    return (merge(L),merge(B)) if ayri else merge(L+B)
 def kafatasi():
     def f(p):
         q=p.copy();q[...,1]=np.abs(q[...,1])
@@ -189,6 +189,26 @@ def kas_yon(v):
             d=rc(q,P[i],P[i+1],r*.6,r*.6);m=d<best;t=P[i+1]-P[i];h=np.clip(((q-P[i])@t)/(t@t),0,1);best[m]=d[m];yon[m]=t/np.linalg.norm(t);uc[m]=np.abs((i+h[m])/6*2-1)
     yon[:,1]*=np.where(v[:,1]<0,-1,1);return yon,uc
 def deri():return mesh(deri_f,(-.70,-.28,.03),(1.06,.28,1.0),.005)
+def ss(x,a,b):t=np.clip((x-a)/(b-a),0,1);return t*t*(3-2*t)
+def don(v,w,px,pz,a):
+    a=w*a;c,s=np.cos(a),np.sin(a);x,z=v[:,0]-px,v[:,2]-pz;o=v.copy();o[:,0]=px+x*c+z*s;o[:,2]=pz-x*s+z*c;return o
+def poz(v,bas=0.,yur=None,gen=.30,bacak=False,yavru=False):
+    # bas: derece, + aşağı; yur: 0..1 yürüyüş evresi
+    v=np.array(v,float);r=v
+    if yur is not None:
+        r=v.copy()
+        for x0,zp,kz,on in((.345,.47,.175,1),(-.42,.52,.20,0)):
+            for sg in(1,-1):
+                m=(v[:,1]*sg>0.02)&(abs(v[:,0]-(x0+(0 if on else .0)))<(.13 if on else .17))&(v[:,2]<zp+.06)
+                w=(ss(zp+.04-v[:,2],0,.12) if bacak else ss(.42-v[:,2],0,.17))*m*ss(abs(v[:,1]),.02,.07)
+                f=2*np.pi*(yur+(0 if (sg>0)==(on==1) else .5)+(.0 if on else .22));a=-gen*np.sin(f);k=max(0,np.cos(f))*.75*gen/.30
+                q=don(r,ss(kz+.03-v[:,2],0,.06)*m*(w>0),x0+(.0 if on else -.05),kz,k if on else k*.6);r=don(q,w,x0,zp,a)
+        r[:,2]+=.008*np.cos(4*np.pi*yur)
+    if bas:
+        w=ss(v[:,0],.34,.66)*(v[:,2]>.30);t=np.radians(bas);r=don(r,w*.8,.42,.64,t);p=don(np.array([[.66,0,.62]]),np.array([.8]),.42,.64,t)[0];r=don(r,ss(v[:,0],.60,.72)*(v[:,2]>.30),p[0],p[2],t*.22)
+    if yavru:
+        h=ss(r[:,0],.45,.65)[:,None];c=np.array([.60,0,.62]);r=r+h*(r-c)*.38;r[:,0]=np.where(r[:,0]<.45,.45+(r[:,0]-.45)*.86,r[:,0]);r[:,1]*=.94
+    return r
 if __name__=='__main__':
     import sys
     from PIL import Image

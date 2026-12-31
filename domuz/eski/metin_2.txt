@@ -1,0 +1,17 @@
+u1|Ormanda yaşayacak. Yemeğini, toprağın altından bulacak.
+c1|Peki, toprağın altını nasıl görecek?
+u2|Görmesin, koklasın. Binden fazla koku geni koyalım.
+c2|Kokuyu aldı! Ama neyle kazacak? Elleri yok!
+u3|O zaman, burnuyla kazsın.
+c3|Ama burun yumuşak, ezilir!
+u4|Ucuna kıkırdak, içine kemik koyalım. Al sana kürek!
+c4|Bu sefer de ısındı! Çünkü, neredeyse hiç terlemiyor.
+u5|O zaman, çamura yatıralım.
+u6|Kirlenir ama, serinler. Üstelik, güneş kremi olur.
+c6|Yavrular, süt için birbirini eziyor!
+u7|Herkesin yeri belli olsun.
+c7|Vay be! Bunu biz mi tasarladık?
+u8|Hayır.
+u9|Allah yarattı.
+u8b|Hayır!
+u3b|O zaman burnuyla kazsın!

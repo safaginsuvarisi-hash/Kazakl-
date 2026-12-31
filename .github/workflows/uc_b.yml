@@ -1,5 +1,5 @@
 name: uc-b-deneme
-on: {push: {branches: [allah-yaratti], paths: ['uc_b/**.py']}}
+on: {push: {branches: [allah-yaratti], paths: ['uc_b/deneme.py']}}
 permissions: {contents: write}
 concurrency: {group: uc-b, cancel-in-progress: true}
 jobs:

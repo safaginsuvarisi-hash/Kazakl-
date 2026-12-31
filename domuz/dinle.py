@@ -1,3 +1,6 @@
 from faster_whisper import WhisperModel
-m=WhisperModel('small',compute_type='int8')
-open('domuz/ses/dinle.txt','w').write('\n'.join(f"{k} | {t} | "+' '.join(f'({x.avg_logprob:.2f}){x.text}' for x in m.transcribe(f'domuz/ses/{k}.mp3',language='tr')[0]) for k,t in (l.strip().split('|') for l in open('domuz/metin.txt') if '|' in l)))
+import json
+m=WhisperModel('small',compute_type='int8');O=[];K={}
+for k,t in (l.strip().split('|') for l in open('domuz/metin.txt') if '|' in l):
+    s=list(m.transcribe(f'domuz/ses/{k}.mp3',language='tr',word_timestamps=True,initial_prompt=t)[0]);O.append(f"{k} | {t} | "+' '.join(f'({x.avg_logprob:.2f}){x.text}' for x in s));K[k]=[[round(w.start,2),round(w.end,2),w.word.strip()] for x in s for w in x.words]
+open('domuz/ses/dinle.txt','w').write('\n'.join(O));json.dump(K,open('domuz/ses/kelime.json','w'),ensure_ascii=False)
