@@ -31,7 +31,7 @@ function domuz(o){const f=o.f||0,nf=Math.sin(f*.09)*(o.hiz||1),S=o.sic||0;
   if(o.cam>.02){const h=lp(-40,-300,o.cam);c.beginPath();c.moveTo(-220,0);for(let x=-220;x<=220;x+=20)c.lineTo(x,h+Math.sin(x*.045+1)*16+Math.sin(x*.11)*8);c.lineTo(220,0);c.closePath();c.fillStyle='#7a4a28';c.fill();c.strokeStyle='#5a321a';c.lineWidth=4;c.stroke();
    for(let i=0;i<16;i++){const x=-160+R(i+7)*320,y=lp(h+30,-50,R(i+31));el(x,y,8+R(i)*14,5+R(i+3)*6,i%2?'#946038':'#653a1e')}el(-40,-232,80*o.cam,12,'rgba(255,230,190,.25)')}});
  c.restore();
- bacak(-118,0,0);bacak(66,0,2);
+ bacak(-118,0,0);if(o.pati)yer(66,-78,1,-.75+Math.sin(f*.3)*.16,()=>yer(-66,78,1,0,()=>bacak(66,0,2)));else bacak(66,0,2);
  // baş
  yer(150,-190+by*1.3,o.kafa||1,o.br||0,()=>{
   // arka kulak

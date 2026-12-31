@@ -1,16 +1,16 @@
 import numpy as np,subprocess,json,os,wave
 from scipy.signal import butter,sosfilt,fftconvolve
 os.chdir(os.path.dirname(os.path.abspath(__file__)));SR=48000
-K=['u1','c1','u2','c2','u3','c3','u4','c4','u5','c5','u6','c6','u7','c7','u8','u9'];DOS={}
+K=['u1','c1','u2','c2','u3','c3','u4','c4','u5','u6','c6','u7','c7','u8','u9'];DOS={}
 if os.path.exists('secim.json'): DOS=json.load(open('secim.json'))
-GAP=dict(u1=.22,c1=.2,u2=.45,c2=.25,u3=.95,c3=.35,u4=1.75,c4=.3,u5=1.25,c5=.25,u6=.75,c6=.45,u7=1.2,c7=.65,u8=.95,u9=5.3)
+GAP=dict(u1=.3,c1=.3,u2=.45,c2=.3,u3=1.0,c3=.35,u4=1.75,c4=.35,u5=1.3,u6=.75,c6=.45,u7=1.2,c7=.6,u8=.8,u9=4.6)
 def dec(p): return np.frombuffer(subprocess.run(['ffmpeg','-v','error','-i',p,'-ac','1','-ar',str(SR),'-f','f32le','-'],capture_output=True,check=True).stdout,np.float32).astype(float)
 def wr(p,x):
     x=np.atleast_2d(x);w=wave.open(p,'wb');w.setnchannels(x.shape[0]);w.setsampwidth(2);w.setframerate(SR);w.writeframes((np.clip(x,-1,1).T*32767).astype(np.int16).tobytes());w.close()
-AU='afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,lowpass=f=11500,deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=150:makeup=2,aresample=48000'
+AU='atempo=1.07,afftdn=nr=6:nf=-50,highpass=f=70,equalizer=f=180:t=h:w=200:g=1.5,equalizer=f=3200:t=q:w=1.2:g=2.5,lowpass=f=11500,deesser=i=0.25:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=8:release=150:makeup=2,aresample=48000'
 AC='highpass=f=95,equalizer=f=3000:t=q:w=1.2:g=1.5,deesser=i=0.3:m=0.5:f=0.5,acompressor=threshold=-20dB:ratio=2.3:attack=6:release=130:makeup=2,aresample=48000'
 def ses(k):
-    p=f'ses/{DOS.get(k,k)}.mp3';o=f'/tmp/v_{k}.wav';subprocess.run(['ffmpeg','-y','-v','error','-i',p,'-ac','1','-af',AU if k[0]=='u' else AC,o],check=True);x=dec(o);i=np.where(np.abs(x)>np.abs(x).max()*.03)[0];x=x[max(0,i[0]-int(.02*SR)):i[-1]+int(.07*SR)]
+    p=f'ses/{DOS.get(k,k)}.mp3';o=f'/tmp/v_{k}.wav';subprocess.run(['ffmpeg','-y','-v','error','-i',p,'-ac','1','-af',AU,o],check=True);x=dec(o);i=np.where(np.abs(x)>np.abs(x).max()*.03)[0];x=x[max(0,i[0]-int(.02*SR)):i[-1]+int(.07*SR)]
     # cümle arası uzun boşluğu 0.32 sn'ye indir
     w=480;e=np.array([np.sqrt(np.mean(x[j:j+w]**2)) for j in range(0,len(x)-w,w)]);q=e<e.max()*.03;j=0;kes=[]
     while j<len(q):
@@ -42,7 +42,7 @@ for q,x in W.items():
 open('tim.js','w').write(f'const T={json.dumps(T)},DUR={json.dumps(D)},BOL={json.dumps(BOL)},SON={SON},AG={json.dumps(AG)};')
 # olay zamanları (film.js ile aynı)
 son=lambda k:T[k]+D[k];a_=lambda k,q:T[k]+D[k]*q
-pat=son('u3')+.16;kaz=son('u4')+.08;cam=son('u5')+.1;zipla=cam+.45;isik=T['u9']-.1;atla=son('u9')+1.15;iner=atla+.62;silk=iner+.45;bit=silk+.95
+pat=son('u3')+.16;kaz=son('u4')+.08;cam=son('u5')+.1;zipla=cam+.45;isik=T['u9']-.1;atla=son('u9')+.95;iner=atla+.5;silk=iner+.3;bit=silk+.95
 rng=np.random.default_rng(5);M=np.zeros((2,N+SR*4));X=np.zeros((2,N+SR*4));f0=lambda n:440*2**((n-69)/12);U=lambda d:np.arange(int(d*SR))/SR
 def put(B,s,x,g=1,pan=0):
     i=int(s*SR)
@@ -93,7 +93,7 @@ for i in range(3): honk(T['u2']+.25+i*.3-.1,.11,120,.1)
 u0=a_('u2',.42);n=int((a_('u2',.9)-u0)/.06)
 for i in range(n): put(X,u0+i*.06,mar(84+i%5,.08),.06)
 ting(a_('u2',.9),96,.16);honk(T['c2']-.18,.16,190,.2)
-vus(pat-.26,.3,.35);pat_(pat,1);hop(pat+.06,700,180,.35,.3)
+vus(pat-.4,.42,.35);pat_(pat,1);hop(pat+.06,700,180,.35,.3)
 for i in range(3): hop(T['c3']+.35+i*.57,520,190,.2,.2)
 hop(a_('u4',.13),900,300,.25,.13);tok(a_('u4',.26),240,.5,.14);ting(a_('u4',.27),79,.14);hop(a_('u4',.4),700,240,.25,.13);tok(a_('u4',.55),180,.6,.16);ting(a_('u4',.78),100,.22);ting(a_('u4',.84),103,.16)
 z=kaz
@@ -108,7 +108,6 @@ z=T['c6']-.05
 while z<son('c6')+.35: put(X,z,flt(gur(.07),'band',[400,2400])*np.hanning(int(.07*SR)),.24,rng.uniform(-.6,.6));honk(z+.04,.08,rng.uniform(330,520),.09,);z+=.13
 for i in range(6): put(X,son('c6')+.38+.12+i*.13,mar([72,74,76,79,81,84][i],.4),.3,(i-2.5)*.2)
 honk(son('u7')+.3,.3,120,.2)
-tok(son('u8')+.42,260,.4,.1)
 hop(atla-.02,240,900,.35,.4);vus(atla,.6,.4);honk(atla+.08,.4,230,.42);tok(iner,60,1.3,.6);pat_(iner,.7);slap(iner+.02,.5)
 z=silk
 while z<bit: vus(z,.09,.42);slap(z,.2);z+=.085
