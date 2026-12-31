@@ -18,3 +18,4 @@ k17|Bütün bunları, tırnağından küçük bir gövdeye sığdırıyorsun.
 k18|Peki, sen yapabilir misin?
 k19|Hayır.
 k20|Allah yarattı.
+k08b|Ama, bu hızda dengesi bozulur.

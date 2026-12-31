@@ -64,7 +64,7 @@ DAM=[[(0,.0),(.25,.035),(.55,.045),(.85,.03),(.99,-.02)],[(0,0),(.3,.012),(.62,.
 def kanat(s,aci=None):
     # aci None: dinlenme; sayı: uçuşta kaldırma açısı (derece)
     b=A([.075,s*.148,.545]);
-    if aci is None:d=A([-.905,s*.40,-.075]);ch=A([.36,s*.86,.05]);bo=.80
+    if aci is None:d=A([-.90,s*.36,-.02]);ch=A([.34,s*.74,-.52]);bo=.80
     else:t=np.radians(aci);d=A([-.16,s*np.cos(t),np.sin(t)]);ch=A([.93,0,.28*np.cos(t*1.4)]);bo=.86
     d/=np.linalg.norm(d);ch-=d*(ch@d);ch/=np.linalg.norm(ch);n=np.cross(d,ch);n=n if n[2]>0 else -n;X,Y,Z,on,ar,u=kanat_yerel();W=lambda x,y,z:b+(np.asarray(x)[...,None]*d+np.asarray(y)[...,None]*ch+np.asarray(z)[...,None]*n)*bo
     V=W(X,Y,Z).reshape(-1,3);k,m=X.shape;I=np.arange(k*m).reshape(k,m);F=np.stack([I[:-1,:-1],I[1:,:-1],I[1:,1:],I[:-1,1:]],-1).reshape(-1,4);F=np.concatenate([F[:,:3],F[:,[0,2,3]]]);L=[]
