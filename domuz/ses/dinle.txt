@@ -1,0 +1,16 @@
+k01 | Öyle bir hayvan yapıyorsun ki, yemeğini toprağın altından bulacak. | (-0.32) Böyle bir hayvan yapıyorsun ki, yemeğini toprağın altından bulacak.
+k02 | Ama toprağın altını göremiyor. | (-0.28) Ama toprağın altını göremiyor.
+k03 | Burnuna, binden fazla koku geni koyuyorsun. | (-0.51) Burnuna, binden fazla koku geni koyuyorsun.
+k04 | Kokuyu aldı! Ama kazacak eli yok. | (-0.41) Kokuyu aldı! Ama kazacak eli yok.
+k05 | Burnunu, kürek yapıyorsun. | (-0.54) Burnunu, kürek yapıyorsun.
+k06 | Yumuşak burun, toprakta ezilir. | (-0.22) Yumuşak burun, toprakta ezilir.
+k07 | Ucuna kıkırdak bir disk, arkasına özel bir kemik takıyorsun. | (-0.22) Ucuna kıkırdak bir disk, arkasına özel bir kemik takıyorsun.
+k08 | Ensesine de kalın kaslar. Artık toprağı saban gibi sürüyor! | (-0.18) Ensesine de kalın kaslar. Artık toprağı saban gibi sürüyor!
+k09 | Ama ısındı. Üstelik, neredeyse hiç terlemiyor. | (-0.20) Ama ısındı. Üstelik, neredeyse hiç terlemiyor.
+k10 | Çamura yatırıyorsun. İki derece serinliyor. | (-0.33) Çamura yatırıyorsun. İki derece serinliyor.
+k11 | Üstünde kalan çamur da, güneş kremi oluyor. | (-0.20) Üstünde kalan çamur da, güneş kremi oluyor.
+k12 | Derken yavrular geliyor. Süt için birbirini eziyor. | (-0.20) Derken yavrular geliyor. Süt için birbirini eziyor.
+k13 | Her birine, ayrı bir yer veriyorsun. | (-0.26) Her birine, ayrı bir yer veriyorsun.
+k14 | Peki, bütün bunları sen mi yaptın? | (-0.33) Peki, bütün bunları sen mi yaptın?
+k15 | Hayır. | (-0.48) Hayır.
+k16 | Allah yarattı. | (-0.41) Allah yarattı.
