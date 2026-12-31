@@ -2,7 +2,7 @@
 let c;const TAU=Math.PI*2,cl=(x,a=0,b=1)=>Math.max(a,Math.min(b,x)),lp=(a,b,t)=>a+(b-a)*t,sm=x=>{x=cl(x);return x*x*(3-2*x)},eo=x=>1-(1-cl(x))**3;
 const bk=x=>{x=cl(x);const k=1.9;return 1+(k+1)*(x-1)**3+k*(x-1)**2};
 const R=i=>{const s=Math.sin(i*127.1+311.7)*43758.5453;return s-Math.floor(s)};
-const INK='#3a1d2b',FONT='"Baloo 2","Nunito","DejaVu Sans",sans-serif';
+const INK='#3a1d2b',FONT='"Poppins","DejaVu Sans",sans-serif';
 const P=d=>typeof d==='string'?new Path2D(d):d;
 function sek(d,f,s=INK,w=6){const p=P(d);if(f){c.fillStyle=f;c.fill(p)}if(s&&w){c.strokeStyle=s;c.lineWidth=w;c.lineJoin=c.lineCap='round';c.stroke(p)}return p}
 function cz(d,s=INK,w=6){c.strokeStyle=s;c.lineWidth=w;c.lineCap=c.lineJoin='round';c.stroke(P(d))}
@@ -18,7 +18,7 @@ const mix=(a,b,t)=>{const h=q=>[1,3,5].map(i=>parseInt(q.slice(i,i+2),16)),A=h(a
 // o: burun 0 sivri-yumuşak..1 yassı disk, ez burun ezilme, sic sıcaklık, cam çamur 0..1, br baş dönüşü, f kare, yur yürüme, goz 0..1, mut mutlu, ag ağız, xr röntgen 0..1, yavru
 function domuz(o){const f=o.f||0,nf=Math.sin(f*.09)*(o.hiz||1),S=o.sic||0;
  const T0=mix('#ffc2c4','#ff7a5e',S),T1=mix('#f79aa6','#ea4a3a',S),T2=mix('#e27a8c','#c4302c',S);
- const bacak=(x,far,ph)=>{const a=(o.yur?Math.sin(f*.35+ph)*.45*o.yur:0),l=o.otur?.45:1;yer(x,-78*l,1,a,()=>{const q=`M-27 -30L-22 ${66*l}Q0 ${74*l} 22 ${66*l}L27 -30`,p=sek(q,far?T2:gr(0,-34,0,40,T1,far?T2:T0),null);cz(q.replace('M-27 -30','M-26 6').replace('L27 -30','L26 6'),INK,6);sek(`M-22 ${56*l}L-24 ${78*l}L-3 ${78*l}L0 ${64*l}L3 ${78*l}L24 ${78*l}L22 ${56*l}Z`,'#6b3a44',INK,5);if(o.cam>.05)kirpik(p,()=>{c.fillStyle='#7a4a28';c.fillRect(-40,66*l-110*o.cam,80,140)})})};
+ const bacak=(x,far,ph)=>{const a=(o.yur?Math.sin(f*.35+ph)*.45*o.yur:0),l=o.otur?.45:1;yer(x,-78*l,1,a,()=>{const q=`M-27 -30L-22 ${66*l}Q0 ${74*l} 22 ${66*l}L27 -30`,p=sek(q,far?T2:gr(0,-34,0,40,T1,far?T2:T0),null);cz(q.replace('M-27 -30','M-26 6').replace('L27 -30','L26 6'),INK,6);sek(`M-22 ${56*l}L-24 ${78*l}L-3 ${78*l}L0 ${64*l}L3 ${78*l}L24 ${78*l}L22 ${56*l}Z`,'#6b3a44',INK,5);if(o.cam>.05)kirpik(p,()=>{c.fillStyle='#7a4a28';c.fillRect(-40,66*l-190*o.cam,80,240)})})};
  if(!o.gizGolge)el(10,4,190,18,'rgba(50,20,20,.22)');
  bacak(-88,1,1.6);bacak(98,1,3.6);
  // kuyruk
