@@ -1,0 +1,17 @@
+u1 | Ormanda yaşayacak. Yemeğini, toprağın altından bulacak. | (-0.31) Ormanda yaşayacak. (-0.31) Yemeğini toprağın altından bulacak.
+c1 | Peki, toprağın altını nasıl görecek? | (-0.42) ...deki toprağın altını nasıl görecek?
+u2 | Görmesin, koklasın. Binden fazla koku geni koyalım. | (-0.33) Görmesin koklasın. (-0.33) Binden fazla koku geni koyalım.
+c2 | Kokuyu aldı! Ama neyle kazacak? Elleri yok! | (-0.54) Hokuya aldı. (-0.54) Ama neyle kazacak? (-0.54) Elleri yok.
+u3 | O zaman, burnuyla kazsın. | (-0.41) O zaman burnuyla kalsın.
+c3 | Ama burun yumuşak, ezilir! | (-0.37) Ama bunun yumuşak ezilir.
+u4 | Ucuna kıkırdak, içine kemik koyalım. Al sana kürek! | (-0.33) Ucuna kıkırdak, içine kemik koyalım. (-0.33) Al sana küret.
+c4 | Bu sefer de ısındı! Çünkü, neredeyse hiç terlemiyor. | (-0.36) Bu sefer de ısındı çünkü neredeyse hiç terlemiyor.
+u5 | O zaman, çamura yatıralım. | (-0.52) O zaman çamlına yatıralım.
+u6 | Kirlenir ama, serinler. Üstelik, güneş kremi olur. | (-0.37) Kirlenir ama serinler. (-0.37) Üstelik, Güneş Breme olur.
+c6 | Yavrular, süt için birbirini eziyor! | (-0.33) Yavrular süt için birbirine izliyor.
+u7 | Herkesin yeri belli olsun. | (-0.33) Herkesin yeri belli olsun.
+c7 | Vay be! Bunu biz mi tasarladık? | (-0.44) Vay be, bunu biz mi tasarladık?
+u8 | Hayır. | (-0.79) Hayır.
+u9 | Allah yarattı. | (-0.43) Allah yarattı.
+u8b | Hayır! | (-0.66) Hayır.
+u3b | O zaman burnuyla kazsın! | (-0.44) O zaman bununla kalsın.
