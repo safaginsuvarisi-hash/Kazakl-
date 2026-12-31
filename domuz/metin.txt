@@ -14,3 +14,6 @@ u7|Herkesin yeri belli olsun.
 c7|Vay be! Bunu biz mi tasarladık?
 u8|Hayır.
 u9|Allah yarattı.
+u3b|Burnuyla!
+u3c|Burnuyla kazacak.
+u2b|Görmeyecek, koklayacak. Bin küsur, koku geni koy.
