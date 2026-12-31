@@ -1,0 +1,20 @@
+Saved: '/home/runner/work/Kazakl-/Kazakl-/uc_b/cikti/1_iskelet.jpg'
+Time: 01:04.67 (Saving: 00:00.12)
+
+SURE 1_iskelet 64.7
+Saved: '/home/runner/work/Kazakl-/Kazakl-/uc_b/cikti/2_kas.jpg'
+Time: 01:02.69 (Saving: 00:00.04)
+
+SURE 2_kas 62.7
+Saved: '/home/runner/work/Kazakl-/Kazakl-/uc_b/cikti/3_burun.jpg'
+Time: 01:01.80 (Saving: 00:00.04)
+
+SURE 3_burun 61.8
+Saved: '/home/runner/work/Kazakl-/Kazakl-/uc_b/cikti/4_deri.jpg'
+Time: 01:12.10 (Saving: 00:00.04)
+
+SURE 4_deri 72.1
+Saved: '/home/runner/work/Kazakl-/Kazakl-/uc_b/cikti/5_yuz.jpg'
+Time: 01:21.34 (Saving: 00:00.04)
+
+SURE 5_yuz 81.4
