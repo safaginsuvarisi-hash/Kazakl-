@@ -29,29 +29,29 @@ class N:
         if al:s.l(al,q.inputs['Normal'])
         return q.outputs['Normal']
 def kemik_mat():
-    s=N('kemik');s.l(s.ramp(s.gur(16),(.3,(.62,.47,.29)),(.52,(.86,.77,.60)),(.75,(.93,.87,.74))),s.b.inputs['Base Color']);s.p(Roughness=.48,Subsurface_Weight=.12,Subsurface_Scale=.01);s.l(s.bump(s.gur(170,d=6),.35,.0015),s.b.inputs['Normal']);return s.m
+    s=N('kemik');s.l(s.ramp(s.gur(16),(.3,(.36,.25,.13)),(.52,(.60,.50,.35)),(.75,(.72,.64,.50))),s.b.inputs['Base Color']);s.p(Roughness=.48,Subsurface_Weight=.12,Subsurface_Scale=.01);s.l(s.bump(s.gur(170,d=6),.35,.0015),s.b.inputs['Normal']);return s.m
 def kas_mat():
     s=N('kas');y=s.n('Attribute',attribute_name='yon').outputs['Vector'];u=s.n('Attribute',attribute_name='uc').outputs['Fac'];p=s.n('TexCoord').outputs['Object']
     d=s.n('VectorMath',operation='DOT_PRODUCT');s.l(p,d.inputs[0]);s.l(y,d.inputs[1]);k=s.n('VectorMath',operation='SCALE');s.l(y,k.inputs[0]);k2=s.n('Math',operation='MULTIPLY');s.l(d.outputs['Value'],k2.inputs[0]);k2.inputs[1].default_value=.965;s.l(k2.outputs[0],k.inputs['Scale']);v=s.n('VectorMath',operation='SUBTRACT');s.l(p,v.inputs[0]);s.l(k.outputs[0],v.inputs[1]);lif=s.gur(150,v.outputs[0],5,.6)
     et=s.ramp(lif,(.30,(.13,.006,.006)),(.50,(.40,.022,.018)),(.70,(.60,.075,.055)));a=s.n('Math',operation='MULTIPLY_ADD');s.l(lif,a.inputs[0]);a.inputs[1].default_value=.55;s.l(u,a.inputs[2]);kr=s.ramp(a.outputs[0],(.98,(0,0,0)),(1.22,(1,1,1)))
     x=s.n('Mix',data_type='RGBA');s.l(kr,x.inputs['Factor']);s.l(et,x.inputs[6]);x.inputs[7].default_value=(.80,.66,.56,1);s.l(x.outputs[2],s.b.inputs['Base Color']);s.p(Roughness=.33,Subsurface_Weight=.12,Subsurface_Scale=.008,Coat_Weight=.35,Coat_Roughness=.22);s.b.inputs['Subsurface Radius'].default_value=(1,.2,.1);s.l(s.bump(lif,.55,.0022),s.b.inputs['Normal']);return s.m
 def deri_mat():
-    s=N('deri');s.l(s.ramp(s.gur(5,d=5),(.28,(.62,.27,.21)),(.55,(.78,.43,.35)),(.8,(.86,.55,.46))),s.b.inputs['Base Color']);s.p(Roughness=.52,Subsurface_Weight=.28,Subsurface_Scale=.02);s.b.inputs['Subsurface Radius'].default_value=(1,.35,.2);v=s.n('TexVoronoi');v.inputs['Scale'].default_value=130;s.l(s.n('TexCoord').outputs['Object'],v.inputs['Vector']);s.l(s.bump(v.outputs['Distance'],.22,.002,s.bump(s.gur(38,d=6),.3,.005)),s.b.inputs['Normal']);return s.m
+    s=N('deri');s.l(s.ramp(s.gur(5,d=5),(.28,(.42,.135,.10)),(.55,(.58,.24,.185)),(.8,(.66,.33,.26))),s.b.inputs['Base Color']);s.p(Roughness=.52,Subsurface_Weight=.28,Subsurface_Scale=.02);s.b.inputs['Subsurface Radius'].default_value=(1,.35,.2);v=s.n('TexVoronoi');v.inputs['Scale'].default_value=130;s.l(s.n('TexCoord').outputs['Object'],v.inputs['Vector']);s.l(s.bump(v.outputs['Distance'],.22,.002,s.bump(s.gur(38,d=6),.3,.005)),s.b.inputs['Normal']);return s.m
 def duz(ad,c,r=.5,**k):s=N(ad);s.p(Base_Color=(*c,1),Roughness=r,**k);return s.m
 km,ka,de=kemik_mat(),kas_mat(),deri_mat()
 kf,dis=M.kafatasi();G={}
-G['iskelet']=[ob('iskelet',M.iskelet(),km),ob('kafa',kf,km),ob('dis',dis,duz('dis',(.92,.88,.76),.25))]
-G['burun']=[ob('bkemik',M.burun_kemigi(),km),ob('kikirdak',M.kikirdak(),duz('kik',(.30,.62,.72),.25,Subsurface_Weight=.5,Subsurface_Scale=.02))]
+G['iskelet']=[ob('iskelet',M.iskelet(),km),ob('kafa',kf,km),ob('dis',dis,duz('dis',(.72,.66,.50),.25))]
+G['burun']=[ob('bkemik',M.burun_kemigi(),km),ob('kikirdak',M.kikirdak(),duz('kik',(.10,.42,.60),.25,Subsurface_Weight=.5,Subsurface_Scale=.02))]
 kv,kt=M.kas();yon,uc=M.kas_yon(kv);G['kas']=[ob('kas',(kv,kt),ka,attr={'yon':('FLOAT_VECTOR',yon),'uc':('FLOAT',uc)})]
 dv,dt=M.deri();ey=N('goz');ey.p(Base_Color=(.035,.016,.008,1),Roughness=.04,Coat_Weight=1.)
 G['deri']=[ob('deri',(dv,dt),de),ob('kuyruk',M.kuyruk(),de),ob('goz',M.goz(),ey.m)]
 G['toynak']=[ob('toynak',M.toynak(),duz('toynak',(.055,.032,.022),.42))]
 # kıllar
-def killar(n=52000):
+def killar(n=60000):
     tr=dv[dt];cr=np.cross(tr[:,1]-tr[:,0],tr[:,2]-tr[:,0]);al=np.linalg.norm(cr,axis=1);c=tr.mean(1);w=al*np.where((c[:,0]>.93),.05,1.)*np.where(c[:,2]>.70,1.8,1.);i=rng.choice(len(al),n,p=w/w.sum());r1,r2=rng.random(n),rng.random(n);q=np.sqrt(r1);P=(1-q)[:,None]*tr[i,0]+(q*(1-r2))[:,None]*tr[i,1]+(q*r2)[:,None]*tr[i,2];nn=cr[i]/al[i][:,None]
     if (nn*(P-[P[:,0].mean(),0,.5])).sum(1).mean()<0:nn=-nn
-    t=np.array([-1,0,-.45])+rng.normal(0,.22,(n,3));t-=(t*nn).sum(1)[:,None]*nn;t/=np.linalg.norm(t,axis=1)[:,None];L=rng.uniform(.012,.026,n)[:,None]*np.where(P[:,0:1]>.62,.5,1)
-    cu=bpy.data.hair_curves.new('kil');cu.add_curves([4]*n);pt=np.stack([P,P+(nn*.45+t*.6)*L*.4,P+(nn*.5+t*1.3)*L*.7,P+(nn*.5+t*2.)*L],1);cu.points.foreach_set('position',pt.astype(np.float32).ravel());cu.points.foreach_set('radius',np.tile([.00034,.0003,.0002,.00005],n).astype(np.float32));o=bpy.data.objects.new('kil',cu);h=duz('kil',(.82,.66,.50),.4);cu.materials.append(h);sc.collection.objects.link(o);return o
+    t=np.array([-1,0,-.45])+rng.normal(0,.22,(n,3));t-=(t*nn).sum(1)[:,None]*nn;t/=np.linalg.norm(t,axis=1)[:,None];L=rng.uniform(.006,.015,n)[:,None]*np.where(P[:,0:1]>.62,.5,1)
+    cu=bpy.data.hair_curves.new('kil');cu.add_curves([4]*n);pt=np.stack([P,P+(nn*.45+t*.6)*L*.4,P+(nn*.5+t*1.3)*L*.7,P+(nn*.5+t*2.)*L],1);cu.points.foreach_set('position',pt.astype(np.float32).ravel());cu.points.foreach_set('radius',np.tile([.00034,.0003,.0002,.00005],n).astype(np.float32));o=bpy.data.objects.new('kil',cu);h=duz('kil',(.60,.43,.29),.4);cu.materials.append(h);sc.collection.objects.link(o);return o
 G['deri'].append(killar())
 # --- orman
 def zemin_z(x,y):
@@ -84,15 +84,15 @@ for (x,y,r) in yer:
 ob('govde',M.merge(AG),kb.m);yaprak(np.concatenate(yp),.16,.7,yes,'yapraklar')
 m=9000;c=np.array([(rng.uniform(-10,10),rng.uniform(4.5,13)) for _ in range(42)])[rng.integers(0,42,m)];q=c+rng.normal(0,.33,(m,2));yaprak(np.stack([q[:,0],q[:,1],zemin_z(q[:,0],q[:,1])+abs(rng.normal(.22,.22,m))],1),.11,.7,yes,'cali')
 # ışık, sis, kamera
-w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;t=w.node_tree;bg=t.nodes['Background'];sk=t.nodes.new('ShaderNodeTexSky');sk.sky_type='NISHITA';sk.sun_disc=False;sk.sun_elevation=math.radians(32);sk.sun_rotation=math.radians(215);sk.dust_density=2.2;t.links.new(sk.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.34
+w=bpy.data.worlds.new('w');sc.world=w;w.use_nodes=True;t=w.node_tree;bg=t.nodes['Background'];sk=t.nodes.new('ShaderNodeTexSky');sk.sky_type='NISHITA';sk.sun_disc=False;sk.sun_elevation=math.radians(48);sk.sun_rotation=math.radians(215);sk.dust_density=.8;t.links.new(sk.outputs[0],bg.inputs[0]);bg.inputs[1].default_value=.34
 def gunes(az,elv,g,c,a=1.2):
     L=bpy.data.lights.new('g','SUN');L.energy=g;L.color=c;L.angle=math.radians(a);o=bpy.data.objects.new('g',L);d=Vector((math.cos(az)*math.cos(elv),math.sin(az)*math.cos(elv),math.sin(elv)));o.rotation_euler=d.to_track_quat('Z','Y').to_euler();sc.collection.objects.link(o);return o
-gunes(math.radians(-62),math.radians(40),4.6,(1,.90,.74));gunes(math.radians(120),math.radians(34),2.2,(1,.82,.6),3)
+gunes(math.radians(-62),math.radians(40),5.2,(1,.88,.68));gunes(math.radians(120),math.radians(34),2.2,(1,.82,.6),3)
 cd=bpy.data.cameras.new('k');cam=bpy.data.objects.new('k',cd);sc.collection.objects.link(cam);sc.camera=cam;cd.sensor_fit='VERTICAL';cd.sensor_height=36
 def kamera(p,h,f,ap=4.):cam.location=p;cam.rotation_euler=(Vector(h)-Vector(p)).to_track_quat('-Z','Y').to_euler();cd.lens=f;cd.dof.use_dof=True;cd.dof.focus_distance=(Vector(h)-Vector(p)).length;cd.dof.aperture_fstop=ap
 def goster(*g):
     for k,L in G.items():
         for o in L:o.hide_render=k not in g
-sc.render.engine='CYCLES';sc.cycles.samples=int(os.environ.get('ORNEK','64'));sc.cycles.use_denoising=True;sc.cycles.max_bounces=6;sc.cycles.adaptive_threshold=.03;sc.render.resolution_x,sc.render.resolution_y=720,1280;sc.render.resolution_percentage=int(os.environ.get('YUZDE','75'));sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - Medium High Contrast';sc.view_settings.exposure=.15
-sc.view_layers[0].use_pass_mist=True;w.mist_settings.start=5;w.mist_settings.depth=26;sc.use_nodes=True;T=sc.node_tree;rl=T.nodes['Render Layers'] if 'Render Layers' in T.nodes else T.nodes.new('CompositorNodeRLayers');co=T.nodes['Composite'] if 'Composite' in T.nodes else T.nodes.new('CompositorNodeComposite');mx=T.nodes.new('CompositorNodeMixRGB');cv=T.nodes.new('CompositorNodeMath');cv.operation='MULTIPLY';cv.inputs[1].default_value=.72;T.links.new(rl.outputs['Mist'],cv.inputs[0]);T.links.new(cv.outputs[0],mx.inputs[0]);T.links.new(rl.outputs['Image'],mx.inputs[1]);mx.inputs[2].default_value=(.72,.78,.70,1);T.links.new(mx.outputs[0],co.inputs[0])
+sc.render.engine='CYCLES';sc.cycles.samples=int(os.environ.get('ORNEK','64'));sc.cycles.use_denoising=True;sc.cycles.max_bounces=6;sc.cycles.adaptive_threshold=.03;sc.render.resolution_x,sc.render.resolution_y=720,1280;sc.render.resolution_percentage=int(os.environ.get('YUZDE','75'));sc.view_settings.view_transform='AgX';sc.view_settings.look='AgX - High Contrast';sc.view_settings.exposure=-.30
+sc.view_layers[0].use_pass_mist=True;w.mist_settings.start=5;w.mist_settings.depth=26;sc.use_nodes=True;T=sc.node_tree;rl=T.nodes['Render Layers'] if 'Render Layers' in T.nodes else T.nodes.new('CompositorNodeRLayers');co=T.nodes['Composite'] if 'Composite' in T.nodes else T.nodes.new('CompositorNodeComposite');mx=T.nodes.new('CompositorNodeMixRGB');cv=T.nodes.new('CompositorNodeMath');cv.operation='MULTIPLY';cv.inputs[1].default_value=.55;T.links.new(rl.outputs['Mist'],cv.inputs[0]);T.links.new(cv.outputs[0],mx.inputs[0]);T.links.new(rl.outputs['Image'],mx.inputs[1]);mx.inputs[2].default_value=(.50,.68,.86,1);T.links.new(mx.outputs[0],co.inputs[0])
 sc.render.image_settings.file_format='JPEG';sc.render.image_settings.quality=93
